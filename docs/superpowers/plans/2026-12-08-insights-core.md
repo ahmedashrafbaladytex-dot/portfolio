@@ -122,7 +122,7 @@ test('oversized and malformed bodies', async () => {
   assert.equal((await get('/api/products/nope')).status, 404);
 });
 ```
-(`P = {code:'BR-001', factory_code:'Modern 5079', name:'طقم ورد هادي', price:850, attrs:SAMPLE}`)
+(`P = {code:'LH-001', factory_code:'Modern 5079', name:'طقم ورد هادي', price:850, attrs:SAMPLE}`)
 
 - [ ] **Step 2:** `npm test` → FAIL.
 - [ ] **Step 3:** Implement `db.js` and `server.js` per interfaces.
@@ -153,8 +153,8 @@ test('oversized and malformed bodies', async () => {
 
 ```js
 test('consented events stored, unconsented dropped', async () => {
-  assert.equal((await post('/api/events', { consent: true, type: 'view', session_id: 's1', product_code: 'BR-001', source: 'facebook' })).status, 204);
-  assert.equal((await post('/api/events', { consent: false, type: 'view', session_id: 's2', product_code: 'BR-001' })).status, 204);
+  assert.equal((await post('/api/events', { consent: true, type: 'view', session_id: 's1', product_code: 'LH-001', source: 'facebook' })).status, 204);
+  assert.equal((await post('/api/events', { consent: false, type: 'view', session_id: 's2', product_code: 'LH-001' })).status, 204);
   assert.equal(countEvents(), 1);
 });
 test('invalid type and missing session rejected', async () => {
@@ -303,11 +303,11 @@ test('events outside both windows ignored', () => { /* seed 9 weeks ago → tota
 
 ```js
 test('report sections, new marker, no factory code', () => {
-  const md = renderReport(FIXTURE_TRENDS, { now: NOW, weeks: 4 }, () => ['BR-001', 'BR-007']);
+  const md = renderReport(FIXTURE_TRENDS, { now: NOW, weeks: 4 }, () => ['LH-001', 'LH-007']);
   for (const h of ['## ملخص', '## الأنماط الصاعدة', '## الأنماط النازلة', '## ملاحظة الثقة']) assert.ok(md.includes(h));
   assert.ok(md.indexOf('## الأنماط الصاعدة') < md.indexOf('## الأنماط النازلة'));
   assert.ok(md.includes('جديد'));
-  assert.ok(md.includes('BR-001'));
+  assert.ok(md.includes('LH-001'));
   assert.ok(!md.includes('Modern 5079'));
   assert.ok(!/NaN|Infinity|undefined/.test(md));
 });
