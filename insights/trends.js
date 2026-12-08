@@ -84,7 +84,8 @@ function computeTrends(db, { now, weeks }) {
     ...g,
     viewGrowth: g.prev.views === 0 ? null : (g.cur.views - g.prev.views) / g.prev.views,
     cartRate: g.cur.views === 0 ? 0 : g.cur.carts / g.cur.views,
-    confidence: confidenceOf(g.cur)
+    // الثقة على حجم البيانات في الفترتين، عشان النزول الحقيقي ميتحسبش ضعيف لمجرد إن الأرقام قلت
+    confidence: confidenceOf({ views: Math.max(g.cur.views, g.prev.views), purchases: Math.max(g.cur.purchases, g.prev.purchases) })
   });
   const all = [...groups.values()].filter(g => g.cur.views > 0 || g.prev.views > 0).map(finish);
   return {

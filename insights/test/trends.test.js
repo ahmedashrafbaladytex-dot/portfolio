@@ -89,3 +89,13 @@ test('pattern that dropped to zero views is reported as declining', () => {
   assert.ok(r, 'row exists');
   assert.equal(r.viewGrowth, -1);
 });
+
+test('a big real decline is not marked weak just because current volume fell', () => {
+  const db = freshDb();
+  seed(db, { product: A, prevViews: 2000, curViews: 900 });
+  addOrder(db, { code: A.code, day: '2026-10-20', qty: 60 });
+  addOrder(db, { code: A.code, day: CUR_DAY, qty: 25 });
+  const r = find(computeTrends(db, { now: NOW, weeks: 4 }), 'ورد صغير');
+  assert.equal(r.viewGrowth, -0.55);
+  assert.equal(r.confidence, 'high');
+});

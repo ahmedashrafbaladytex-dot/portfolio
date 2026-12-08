@@ -8,16 +8,17 @@ const { openDb, cairoDay } = require('./db.js');
 const { validateAttributes, priceBand } = require('./taxonomy.js');
 
 const MAX_BODY = 16 * 1024;
+const MAX_WEBHOOK_BODY = 1024 * 1024; // أوردرات Shopify الحقيقية ممكن تعدّي 16KB
 const EVENT_TYPES = ['view', 'image_click', 'add_to_cart', 'search'];
 const TRACK_JS = path.join(__dirname, 'public', 'track.js');
 const str = (v, max) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : null);
 
 class HttpError extends Error { constructor(status, body) { super(String(status)); this.status = status; this.body = body; } }
 
-function readBody(req) {
+function readBody(req, max = MAX_BODY) {
   return new Promise((resolve, reject) => {
     const chunks = []; let size = 0; let tooBig = false;
-    req.on('data', c => { size += c.length; if (size > MAX_BODY) tooBig = true; else chunks.push(c); });
+    req.on('data', c => { size += c.length; if (size > max) tooBig = true; else chunks.push(c); });
     req.on('end', () => tooBig ? reject(new HttpError(413, { error: 'الطلب كبير جدًا' })) : resolve(Buffer.concat(chunks)));
     req.on('error', reject);
   });
@@ -116,7 +117,7 @@ function createServer({ db, adminToken, shopifySecret, allowedOrigins = [] }) {
     }
 
     if (req.method === 'POST' && p === '/webhooks/shopify/orders') {
-      const raw = await readBody(req);
+      const raw = await readBody(req, MAX_WEBHOOK_BODY);
       if (!verifyShopify(raw, req.headers['x-shopify-hmac-sha256'])) throw new HttpError(401, { error: 'توقيع غير صالح' });
       saveShopifyOrder(parseJson(raw));
       return send(res, 200, { ok: true });

@@ -48,3 +48,10 @@ test('signed but malformed order rejected', async () => {
   const body = JSON.stringify({ id: 3 });
   assert.equal((await webhook(body, sign(body))).status, 400);
 });
+
+test('large realistic shopify payload (~100 KB) accepted', async () => {
+  const big = { ...ORDER, id: 99, line_items: Array.from({ length: 40 }, (_, i) => ({ sku: 'LH-001', quantity: 1, price: '850.00', properties: [], tax_lines: [], price_set: { shop_money: { amount: '850.00', currency_code: 'EGP' } }, title: 'طقم ورد هادي '.repeat(80) + i })) };
+  const body = JSON.stringify(big);
+  assert.ok(Buffer.byteLength(body) > 50000);
+  assert.equal((await webhook(body, sign(body))).status, 200);
+});

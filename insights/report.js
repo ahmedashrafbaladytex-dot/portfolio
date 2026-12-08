@@ -27,7 +27,7 @@ const views = Object.fromEntries(db.prepare(`SELECT product_code c, COUNT(*) n F
   .all(start, end).map(r => [r.c, r.n]));
 const products = db.prepare('SELECT code, price, attrs FROM products').all().map(p => ({ ...p, attrs: JSON.parse(p.attrs) }));
 const topCodes = (combo, band) => products
-  .filter(p => comboKey(p.attrs) === combo && priceBand(p.price) === band)
+  .filter(p => comboKey(p.attrs) === combo && priceBand(p.price) === band && ((sales[p.code] || 0) > 0 || (views[p.code] || 0) > 0))
   .sort((a, b) => (sales[b.code] || 0) - (sales[a.code] || 0) || (views[b.code] || 0) - (views[a.code] || 0))
   .map(p => p.code);
 

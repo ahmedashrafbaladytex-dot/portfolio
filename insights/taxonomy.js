@@ -24,7 +24,7 @@ function validateAttributes(attrs) {
     if (v === undefined || v === null || v === '') errors.push(`${key}: مطلوب (${def.label})`);
     else if (!def.values.includes(v)) errors.push(`${key}: قيمة غير معروفة "${v}"`);
   }
-  for (const key of Object.keys(attrs)) if (!(key in ATTRIBUTES)) errors.push(`${key}: مواصفة غير معروفة`);
+  for (const key of Object.keys(attrs)) if (!Object.hasOwn(ATTRIBUTES, key)) errors.push(`${key}: مواصفة غير معروفة`);
   return { ok: errors.length === 0, errors };
 }
 

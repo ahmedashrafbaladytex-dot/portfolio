@@ -45,3 +45,8 @@ test('oversized and malformed bodies', async () => {
 test('cairoDay uses Cairo calendar', () => {
   assert.equal(cairoDay(new Date('2026-12-07T23:30:00Z')), '2026-12-08');
 });
+test('inherited object keys like constructor are rejected (no factory code leak)', async () => {
+  const r = await s.req('/api/products', { method: 'POST', body: { ...P, code: 'LH-009', attrs: { ...SAMPLE, constructor: 'F-1' } }, token: TOKEN });
+  assert.equal(r.status, 400);
+  assert.ok(r.data.errors.some(e => e.includes('constructor')));
+});

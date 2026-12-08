@@ -52,3 +52,26 @@ test('cli writes dated file', () => {
   assert.match(path.basename(printed), /^\d{4}-\d{2}-\d{2}\.md$/);
   assert.ok(fs.readFileSync(printed, 'utf8').startsWith('# تقرير الاتجاهات'));
 });
+test('falling list puts confident declines before tiny-sample ones', () => {
+  const rows = [
+    { attribute: 'style', value: 'ريفي', priceBand: '<600', cur: { views: 0, carts: 0, purchases: 0 }, prev: { views: 1, carts: 0, purchases: 0 }, viewGrowth: -1, cartRate: 0, confidence: 'low' },
+    { attribute: 'style', value: 'فندقي', priceBand: '<600', cur: { views: 900, carts: 0, purchases: 25 }, prev: { views: 2000, carts: 0, purchases: 60 }, viewGrowth: -0.55, cartRate: 0, confidence: 'high' }
+  ];
+  const md = renderReport({ rows, combos: [], unknownCodes: 0, totals: { views: 900, carts: 0, purchases: 25, orders: 1 } }, { now: NOW, weeks: 4 }, () => []);
+  assert.ok(md.indexOf('فندقي') < md.indexOf('ريفي'));
+});
+test('cli lists only models with sales or views as successful', () => {
+  const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cli-data-'));
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'cli-out-'));
+  const db = openDb(path.join(dataDir, 'insights.db'));
+  seed(db, { product: A, curViews: 10 });
+  seed(db, { product: { ...A, code: 'LH-050', factory_code: 'X' } });
+  const now = new Date();
+  // أحداث بتاريخ النهارده عشان الـ CLI بيستخدم الوقت الحقيقي
+  const { cairoDay } = require('../db.js');
+  db.prepare("UPDATE events SET day = ?").run(cairoDay(now));
+  const file = execFileSync(process.execPath, [path.join(__dirname, '..', 'report.js'), '--out', out], { env: { ...process.env, DATA_DIR: dataDir } }).toString().trim();
+  const md = fs.readFileSync(file, 'utf8');
+  assert.ok(md.includes('[LH-001]'));
+  assert.ok(!md.includes('LH-050'));
+});

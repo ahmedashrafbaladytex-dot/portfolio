@@ -5,6 +5,7 @@ const { ATTRIBUTES, PRICE_BANDS } = require('./taxonomy.js');
 const { cairoDay } = require('./db.js');
 
 const CONF_AR = { high: 'عالية', medium: 'متوسطة', low: 'ضعيفة' };
+const CONF_RANK = { high: 2, medium: 1, low: 0 };
 const BAND_AR = { '<600': 'أقل من 600 ج', '600-1000': '600–1000 ج', '1000-1500': '1000–1500 ج', '>1500': 'أكتر من 1500 ج' };
 const pct = x => `${Math.round(x * 100)}%`;
 const growth = g => (g === null ? 'جديد' : `${g > 0 ? '+' : ''}${Math.round(g * 100)}%`);
@@ -47,7 +48,7 @@ function renderReport(trends, { now, weeks }, topCodes = () => []) {
   out.push('');
 
   out.push('## الأنماط النازلة');
-  const falling = trends.rows.filter(r => r.viewGrowth !== null && r.viewGrowth < 0).sort((a, b) => a.viewGrowth - b.viewGrowth).slice(0, 5);
+  const falling = trends.rows.filter(r => r.viewGrowth !== null && r.viewGrowth < 0).sort((a, b) => CONF_RANK[b.confidence] - CONF_RANK[a.confidence] || a.viewGrowth - b.viewGrowth).slice(0, 5);
   if (falling.length) {
     out.push('| المواصفة | القيمة | الفئة السعرية | التغير في المشاهدات | الثقة |');
     out.push('|---|---|---|---|---|');
