@@ -1,0 +1,38 @@
+[
+  {
+    "code": "LH-101", "factory_code": "Modern 5079", "name": "طقم سرير «سكون»", "name_en": "Sukoon Bed Set",
+    "description": "طقم سرير قطن بألوان هادية تريّح العين، لأوضة نوم هادية ومرتبة.\nالطقم: 1 ملاية • 2 خدادية • 1 مخدة.",
+    "price": null, "review": true,
+    "attrs": { "product_type": "طقم سرير", "size": "دبل", "pattern_type": "سادة", "pattern_scale": "صغيرة", "main_color": "بيج", "color_tone": "هادية", "color_count": "لون واحد", "material": "قطن 100%", "style": "مودرن" }
+  },
+  {
+    "code": "LH-102", "factory_code": "COT-LINE 7029", "name": "طقم سرير «فراشة»", "name_en": "Farasha Bed Set",
+    "description": "طقم سرير كبير بتصميم فراشات رقيق، يجمع بين النعومة والشياكة.\nالطقم: 1 ملاية • 2 خدادية • 1 مخدة.",
+    "price": null, "review": true,
+    "attrs": { "product_type": "طقم سرير", "size": "كينج", "pattern_type": "تجريدي", "pattern_scale": "متوسطة", "main_color": "وردي", "color_tone": "هادية", "color_count": "متعدد", "material": "قطن مخلوط", "style": "مودرن" }
+  },
+  {
+    "code": "LH-201", "factory_code": "Lava 24", "name": "كوفرتة أطفال «وردة»", "name_en": "Warda Kids Comforter",
+    "description": "ألوان هادية ورسومات ورد رقيقة، بتصميم مبهج لأوضة طفلك.\nالطقم: 2 كوفرتة 220×240 سم • 2 ملاية 220×255 سم • 2 خدادية 60×80 سم • 2 مخدة 45×120 سم.",
+    "price": null, "review": true,
+    "attrs": { "product_type": "أطقم أطفال", "size": "أطفال", "pattern_type": "ورد صغير", "pattern_scale": "صغيرة", "main_color": "وردي", "color_tone": "هادية", "color_count": "متعدد", "material": "قطن مخلوط", "style": "أطفال" }
+  },
+  {
+    "code": "LH-202", "factory_code": "Lava 801", "name": "طقم أطفال «نسمة»", "name_en": "Nesma Kids Set",
+    "description": "تصميم رقيق وهادي بنقوش الورد، يضيف لمسة رقة وبهجة لأوضة طفلك.\nالطقم: 2 ملاية 220×255 سم • 2 خدادية 60×80 سم • 2 مخدة 45×120 سم.",
+    "price": null, "review": true,
+    "attrs": { "product_type": "أطقم أطفال", "size": "أطفال", "pattern_type": "ورد صغير", "pattern_scale": "صغيرة", "main_color": "أبيض", "color_tone": "هادية", "color_count": "لونين", "material": "قطن 100%", "style": "أطفال" }
+  },
+  {
+    "code": "LH-301", "factory_code": "Episson S2065", "name": "طقم فوط «كلاسيك»", "name_en": "Classic Towel Set",
+    "description": "طقم فوط بتصميم كلاسيك وألوان هادية، لمسة راقية لتفاصيل بيتك.\nالطقم: 4 فوط 60×120 سم.",
+    "price": null, "review": true,
+    "attrs": { "product_type": "فوط", "size": "سنجل", "pattern_type": "كلاسيك", "pattern_scale": "صغيرة", "main_color": "بيج", "color_tone": "هادية", "color_count": "لونين", "material": "قطن 100%", "style": "كلاسيك" }
+  },
+  {
+    "code": "LH-302", "factory_code": "Episson H123", "name": "بشكير «تفاصيل»", "name_en": "Tafaseel Bath Towel",
+    "description": "بشكير بتصميم كلاسيكي مميز وتفاصيل راقية.\nالمقاس: 100×170 سم.",
+    "price": null, "review": true,
+    "attrs": { "product_type": "فوط", "size": "سنجل", "pattern_type": "كلاسيك", "pattern_scale": "صغيرة", "main_color": "أبيض", "color_tone": "هادية", "color_count": "لون واحد", "material": "قطن 100%", "style": "فندقي" }
+  }
+]
