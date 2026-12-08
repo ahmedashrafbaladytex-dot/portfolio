@@ -32,7 +32,7 @@ function windowStats(db, from, to) {
     get(r.code)[r.type === 'view' ? 'views' : 'carts'] += r.n;
   }
   for (const r of db.prepare(`SELECT l.product_code code, SUM(l.qty) n FROM order_lines l JOIN orders o ON o.id = l.order_id
-      WHERE o.day BETWEEN ? AND ? GROUP BY l.product_code`).all(from, to)) {
+      WHERE o.day BETWEEN ? AND ? AND o.status = 'active' GROUP BY l.product_code`).all(from, to)) {
     get(r.code).purchases += r.n;
   }
   return stats;
@@ -61,7 +61,7 @@ function computeTrends(db, { now, weeks }) {
   const prev = windowStats(db, prevStart, prevEnd);
 
   const unknownCodes = Object.keys(cur).filter(c => !products[c]).length;
-  const totals = { views: 0, carts: 0, purchases: 0, orders: db.prepare('SELECT COUNT(*) n FROM orders WHERE day BETWEEN ? AND ?').get(start, end).n };
+  const totals = { views: 0, carts: 0, purchases: 0, orders: db.prepare("SELECT COUNT(*) n FROM orders WHERE day BETWEEN ? AND ? AND status = 'active'").get(start, end).n };
   for (const s of Object.values(cur)) { totals.views += s.views; totals.carts += s.carts; totals.purchases += s.purchases; }
 
   const groups = new Map();

@@ -11,6 +11,8 @@ const MAX_BODY = 16 * 1024;
 const MAX_WEBHOOK_BODY = 1024 * 1024; // أوردرات Shopify الحقيقية ممكن تعدّي 16KB
 const EVENT_TYPES = ['view', 'image_click', 'add_to_cart', 'search'];
 const TRACK_JS = path.join(__dirname, 'public', 'track.js');
+// أي رقم طويل (6 أرقام أو أكتر، عربي أو إنجليزي، حتى لو بينهم مسافات أو شَرط) بيتشال: غالبًا تليفون.
+const redactQuery = q => q.replace(/[0-9٠-٩](?:[\s-]*[0-9٠-٩]){5,}/g, '[رقم]');
 const str = (v, max) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : null);
 
 class HttpError extends Error { constructor(status, body) { super(String(status)); this.status = status; this.body = body; } }
@@ -53,15 +55,20 @@ function createServer({ db, adminToken, shopifySecret, allowedOrigins = [] }) {
     const created = o && new Date(o.created_at);
     if (!o || o.id == null || !lines || !lines.length || !created || isNaN(created)) throw new HttpError(400, { error: 'أوردر ناقص' });
     const shopifyId = String(o.id);
-    if (db.prepare('SELECT 1 FROM orders WHERE shopify_id = ?').get(shopifyId)) return; // Shopify بيعيد الإرسال
+    const status = o.cancelled_at ? 'cancelled' : 'active';
+    if (db.prepare('SELECT 1 FROM orders WHERE shopify_id = ?').get(shopifyId)) {
+      // نفس الأوردر اتبعت تاني (إعادة إرسال، أو تحديث، أو إلغاء): بنحدّث الحالة بس
+      if (status === 'cancelled') db.prepare("UPDATE orders SET status = 'cancelled' WHERE shopify_id = ?").run(shopifyId);
+      return;
+    }
     const gateways = Array.isArray(o.payment_gateway_names) ? o.payment_gateway_names.join(' ') : '';
     const payment = /cash|cod|الدفع عند الاستلام/i.test(gateways) ? 'cod' : 'online';
     let source = null;
     try { source = str(new URL(o.landing_site || '/', 'http://x').searchParams.get('utm_source'), 64); } catch {}
     db.exec('BEGIN');
     try {
-      const { lastInsertRowid } = db.prepare('INSERT INTO orders (shopify_id, day, total, payment, source) VALUES (?, ?, ?, ?, ?)')
-        .run(shopifyId, cairoDay(created), Number(o.total_price) || 0, payment, source);
+      const { lastInsertRowid } = db.prepare('INSERT INTO orders (shopify_id, day, total, payment, source, status) VALUES (?, ?, ?, ?, ?, ?)')
+        .run(shopifyId, cairoDay(created), Number(o.total_price) || 0, payment, source, status);
       const ins = db.prepare('INSERT INTO order_lines (order_id, product_code, qty, price) VALUES (?, ?, ?, ?)');
       for (const l of lines) ins.run(lastInsertRowid, String(l.sku || ''), Number(l.quantity) || 0, Number(l.price) || 0);
       db.exec('COMMIT');
@@ -79,6 +86,8 @@ function createServer({ db, adminToken, shopifySecret, allowedOrigins = [] }) {
     const url = new URL(req.url, 'http://x');
     const p = url.pathname;
 
+    if (p === '/health' && req.method === 'GET') return send(res, 200, { ok: true });
+
     if (p === '/track.js' && req.method === 'GET') {
       res.writeHead(200, { 'Content-Type': 'application/javascript; charset=utf-8', 'Cache-Control': 'public, max-age=3600' });
       return res.end(fs.readFileSync(TRACK_JS));
@@ -88,11 +97,12 @@ function createServer({ db, adminToken, shopifySecret, allowedOrigins = [] }) {
       const cors = corsHeaders(req);
       if (req.method === 'OPTIONS') return send(res, 204, undefined, cors);
       if (req.method !== 'POST') throw new HttpError(405, { error: 'POST فقط' });
+      if (allowedOrigins.length && !allowedOrigins.includes(req.headers.origin)) throw new HttpError(403, { error: 'مصدر غير مسموح' });
       const b = parseJson(await readBody(req)) || {};
       if (b.consent !== true) return send(res, 204, undefined, cors); // من غير موافقة: مفيش تسجيل
       if (!EVENT_TYPES.includes(b.type)) throw new HttpError(400, { error: 'type غير معروف' });
       if (typeof b.session_id !== 'string' || !b.session_id || b.session_id.length > 64) throw new HttpError(400, { error: 'session_id مطلوب (64 حرف بحد أقصى)' });
-      const query = str(b.query, 100);
+      const query = b.query ? str(redactQuery(String(b.query)), 100) : null;
       if (b.type === 'search' && !query) throw new HttpError(400, { error: 'query مطلوب للبحث' });
       const now = new Date();
       db.prepare('INSERT INTO events (type, product_code, session_id, source, campaign, query, day, ts) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
@@ -142,7 +152,7 @@ function createServer({ db, adminToken, shopifySecret, allowedOrigins = [] }) {
   });
 }
 
-module.exports = { createServer };
+module.exports = { createServer, redactQuery };
 
 if (require.main === module) {
   const DATA_DIR = process.env.DATA_DIR || path.join(__dirname, 'data');

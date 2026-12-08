@@ -22,7 +22,7 @@ const trends = computeTrends(db, { now, weeks });
 // أكواد البراند الأكتر مبيعًا (وبعدين مشاهدة) جوه نفس التركيبة والفئة السعرية.
 const { start, end } = trends.period;
 const sales = Object.fromEntries(db.prepare(`SELECT l.product_code c, SUM(l.qty) n FROM order_lines l JOIN orders o ON o.id = l.order_id
-  WHERE o.day BETWEEN ? AND ? GROUP BY l.product_code`).all(start, end).map(r => [r.c, r.n]));
+  WHERE o.day BETWEEN ? AND ? AND o.status = 'active' GROUP BY l.product_code`).all(start, end).map(r => [r.c, r.n]));
 const views = Object.fromEntries(db.prepare(`SELECT product_code c, COUNT(*) n FROM events WHERE type = 'view' AND day BETWEEN ? AND ? GROUP BY product_code`)
   .all(start, end).map(r => [r.c, r.n]));
 const products = db.prepare('SELECT code, price, attrs FROM products').all().map(p => ({ ...p, attrs: JSON.parse(p.attrs) }));

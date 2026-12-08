@@ -47,6 +47,8 @@ CREATE TABLE IF NOT EXISTS order_lines (
   price REAL NOT NULL
 );
 `);
+  const cols = db.prepare('PRAGMA table_info(orders)').all().map(c => c.name);
+  if (!cols.includes('status')) db.exec("ALTER TABLE orders ADD COLUMN status TEXT NOT NULL DEFAULT 'active'");
   return db;
 }
 

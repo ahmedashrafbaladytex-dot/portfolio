@@ -5,7 +5,7 @@ const { startServer, ORIGIN } = require('./helpers.js');
 
 let s;
 const count = (where = '1=1') => s.db.prepare(`SELECT COUNT(*) n FROM events WHERE ${where}`).get().n;
-const ev = body => s.req('/api/events', { method: 'POST', body });
+const ev = body => s.req('/api/events', { method: 'POST', body, headers: { Origin: ORIGIN } });
 test.before(async () => { s = await startServer(); });
 test.after(() => s.close());
 
