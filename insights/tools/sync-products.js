@@ -24,10 +24,11 @@ if (require.main === module) {
   const { INSIGHTS_URL, ADMIN_TOKEN } = process.env;
   if (!INSIGHTS_URL || !ADMIN_TOKEN) { console.error('لازم INSIGHTS_URL و ADMIN_TOKEN'); process.exit(1); }
   const src = process.argv[2] || path.join(__dirname, '..', '..', 'brand', 'catalog.json');
-  const { ready, missingPrice } = loadCatalog(src);
+  const { ready, missingPrice, awaitingReview } = loadCatalog(src);
   syncProducts(ready, INSIGHTS_URL, ADMIN_TOKEN).then(r => {
     console.log(`اترفع: ${r.ok.join(', ') || '—'}`);
     if (r.failed.length) console.log(`فشل: ${r.failed.join(', ')}`);
+    if (awaitingReview.length) console.log(`مستني مراجعة: ${awaitingReview.join(', ')}`);
     if (missingPrice.length) console.log(`من غير سعر: ${missingPrice.join(', ')}`);
     process.exit(r.failed.length ? 1 : 0);
   }).catch(e => { console.error(e.message); process.exit(1); });

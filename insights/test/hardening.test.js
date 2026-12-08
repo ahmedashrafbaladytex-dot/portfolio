@@ -48,3 +48,9 @@ test('health', async () => {
   assert.equal(r.status, 200);
   assert.deepEqual(r.data, { ok: true });
 });
+test('redaction covers dots, slashes, underscores, persian digits and emails', () => {
+  for (const q of ['010.0111.2233', '010/0111/2233', '010_0111_2233', '(010) 0111 2233', '۰۱۰۰۱۱۱۲۲۳۳'])
+    assert.equal(redactQuery('رقمي ' + q), 'رقمي [رقم]', q);
+  assert.equal(redactQuery('mona.ali@gmail.com ملاية'), '[إيميل] ملاية');
+  assert.equal(redactQuery('مقاس 220 × 240'), 'مقاس 220 × 240');
+});

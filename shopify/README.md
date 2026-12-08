@@ -33,5 +33,6 @@ Settings ← Notifications ← **Webhooks** ← Create webhook، 3 مرات بن
 انسخ الـ **signing secret** اللي Shopify بيظهره تحت الجدول وحطه في `SHOPIFY_WEBHOOK_SECRET` على السيرفر.
 
 ## 6. فيسبوك وإنستجرام
+- فعّل **Settings ← Customer privacy ← Cookie banner** في Shopify عشان بيكسل Meta يشتغل على حسب موافقة الزبونة (ده اللي مكتوب في سياسة الخصوصية).
 - نزّل تطبيق **Facebook & Instagram** من Shopify واربطه بصفحات Lina Home: الكتالوج بيتزامن لوحده ويبقى فيه زرار شراء على البوستات.
 - في كل لينك إعلان أو بايو استخدم `?utm_source=instagram&utm_campaign=<اسم الحملة>` (أو facebook) عشان التحليل يعرف الشريحة.

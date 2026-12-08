@@ -30,9 +30,10 @@ if (require.main === module) {
   const src = process.argv[2] || path.join(root, 'brand', 'catalog.json');
   const out = process.argv[3] || path.join(root, 'brand', 'shopify-products.csv');
   try {
-    const { ready, missingPrice } = loadCatalog(src);
+    const { ready, missingPrice, awaitingReview } = loadCatalog(src);
     fs.writeFileSync(out, toShopifyCsv(ready));
     console.log(`اتكتب ${ready.length} منتج في ${out}`);
+    if (awaitingReview.length) console.log(`منتجات مستنية مراجعة المواصفات (review: false): ${awaitingReview.join(', ')}`);
     if (missingPrice.length) console.log(`منتجات من غير سعر (اتسابت): ${missingPrice.join(', ')}`);
   } catch (e) {
     console.error('خطأ في الكتالوج: ' + e.message);

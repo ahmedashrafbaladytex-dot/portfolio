@@ -11,7 +11,7 @@ const { startServer, TOKEN } = require('./helpers.js');
 const { SAMPLE } = require('./fixtures.js');
 
 const REAL = path.join(__dirname, '..', '..', 'brand', 'catalog.json');
-const item = (o = {}) => ({ code: 'LH-001', factory_code: 'Modern 5079', name: 'طقم', name_en: 'Set', description: 'وصف', price: 900, attrs: SAMPLE, review: true, ...o });
+const item = (o = {}) => ({ code: 'LH-001', factory_code: 'Modern 5079', name: 'طقم', name_en: 'Set', description: 'وصف', price: 900, attrs: SAMPLE, review: false, ...o });
 const write = items => { const f = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'cat-')), 'c.json'); fs.writeFileSync(f, JSON.stringify(items)); return f; };
 
 test('real brand catalog loads', () => {
@@ -56,4 +56,16 @@ test('sync posts ready products', async () => {
     assert.deepEqual(r, { ok: ['LH-001', 'LH-002'], failed: [] });
     assert.equal((await s.req('/api/products/LH-002')).status, 200);
   } finally { await s.close(); }
+});
+test('factory brand names from any factory code are rejected as whole words', () => {
+  const cat = [item(), item({ code: 'LH-002', factory_code: 'Lava 24' })];
+  assert.throws(() => loadCatalog(write([cat[0], { ...cat[1], description: 'قطن Lava الأصلي' }])), /LH-002/);
+  assert.throws(() => loadCatalog(write([{ ...cat[0], name_en: 'Episson-like' }, { ...cat[1], factory_code: 'Episson H123' }])), /LH-001/);
+  assert.throws(() => loadCatalog(write([{ ...cat[0], description: 'تابعونا @baladytextile' }])), /LH-001/);
+  assert.doesNotThrow(() => loadCatalog(write([{ ...cat[0], description: 'ستايل مودرن هادي' }])));
+});
+test('items not reviewed are held back even with a price', () => {
+  const c = loadCatalog(write([item({ review: false }), item({ code: 'LH-002', review: true }), item({ code: 'LH-003' , review: undefined })]));
+  assert.deepEqual(c.ready.map(i => i.code), ['LH-001']);
+  assert.deepEqual(c.awaitingReview, ['LH-002', 'LH-003']);
 });

@@ -16,3 +16,11 @@ test('track.js drains the queue stub and survives blocked storage', () => {
   assert.ok(t.includes('linaTrack.q'));
   assert.ok(/try\s*{/.test(t));
 });
+test('consent bar hides via style.display, not the hidden attribute', () => {
+  const s = fs.readFileSync(SNIP, 'utf8');
+  const div = s.match(/<div id="lina-consent"[^>]*>/)[0];
+  assert.ok(!/\shidden[\s>]/.test(div), 'no hidden attribute fighting inline display');
+  assert.match(div, /display:none/);
+  assert.match(s, /bar\.style\.display = 'flex'/);
+  assert.match(s, /bar\.style\.display = 'none'/);
+});

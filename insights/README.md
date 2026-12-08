@@ -19,6 +19,7 @@ ADMIN_TOKEN=كلمة-سر-طويلة SHOPIFY_WEBHOOK_SECRET=... ALLOWED_ORIGINS=
 
 ## النشر على Railway
 1. New Project ← Deploy from GitHub repo ← اختار الريبو، وفي **Settings ← Root Directory** اكتب `insights`.
+   وفي **Settings ← Config-as-code** حط المسار `/insights/railway.json` (عشان فحص `/health` يشتغل).
 2. ضيف **Volume** واربطه على المسار `/data` (هنا قاعدة البيانات، من غيره البيانات بتضيع مع كل نشر).
 3. في **Variables** حط: `ADMIN_TOKEN` (كلمة سر طويلة عشوائية)، `SHOPIFY_WEBHOOK_SECRET`، `ALLOWED_ORIGINS` (عنوان المتجر).
 4. Settings ← Networking ← **Generate Domain**. العنوان ده هو `INSIGHTS_URL` في سنيبت Shopify.

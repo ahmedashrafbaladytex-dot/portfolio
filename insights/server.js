@@ -11,8 +11,10 @@ const MAX_BODY = 16 * 1024;
 const MAX_WEBHOOK_BODY = 1024 * 1024; // أوردرات Shopify الحقيقية ممكن تعدّي 16KB
 const EVENT_TYPES = ['view', 'image_click', 'add_to_cart', 'search'];
 const TRACK_JS = path.join(__dirname, 'public', 'track.js');
-// أي رقم طويل (6 أرقام أو أكتر، عربي أو إنجليزي، حتى لو بينهم مسافات أو شَرط) بيتشال: غالبًا تليفون.
-const redactQuery = q => q.replace(/[0-9٠-٩](?:[\s-]*[0-9٠-٩]){5,}/g, '[رقم]');
+// الإيميلات وأي رقم طويل (6 أرقام أو أكتر، عربي أو فارسي أو إنجليزي، حتى لو بينهم مسافات أو . - / _ أو أقواس) بيتشالوا: غالبًا بيانات شخصية.
+const redactQuery = q => q
+  .replace(/[^\s@]+@[^\s@]+\.[^\s@]+/g, '[إيميل]')
+  .replace(/\(?[0-9٠-٩۰-۹](?:[\s\-./_()]*[0-9٠-٩۰-۹]){5,}\)?/g, '[رقم]');
 const str = (v, max) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : null);
 
 class HttpError extends Error { constructor(status, body) { super(String(status)); this.status = status; this.body = body; } }
@@ -102,7 +104,7 @@ function createServer({ db, adminToken, shopifySecret, allowedOrigins = [] }) {
       if (b.consent !== true) return send(res, 204, undefined, cors); // من غير موافقة: مفيش تسجيل
       if (!EVENT_TYPES.includes(b.type)) throw new HttpError(400, { error: 'type غير معروف' });
       if (typeof b.session_id !== 'string' || !b.session_id || b.session_id.length > 64) throw new HttpError(400, { error: 'session_id مطلوب (64 حرف بحد أقصى)' });
-      const query = b.query ? str(redactQuery(String(b.query)), 100) : null;
+      const query = typeof b.query === 'string' ? str(redactQuery(b.query), 100) : null;
       if (b.type === 'search' && !query) throw new HttpError(400, { error: 'query مطلوب للبحث' });
       const now = new Date();
       db.prepare('INSERT INTO events (type, product_code, session_id, source, campaign, query, day, ts) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')

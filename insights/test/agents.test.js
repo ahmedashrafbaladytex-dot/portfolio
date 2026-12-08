@@ -30,3 +30,9 @@ test('no factory name in agents or brand docs', () => {
     }
   }
 });
+test('privacy policy names Shopify and Meta and says phone numbers', () => {
+  const p = fs.readFileSync(path.join(ROOT, 'brand', 'policies.md'), 'utf8');
+  assert.ok(p.includes('Shopify'));
+  assert.ok(p.includes('Meta'));
+  assert.ok(!p.includes('أي أرقام بتتكتب'));
+});
