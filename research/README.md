@@ -7,5 +7,7 @@
 - **البراندات:** [brands.md](brands.md)
 - **تقييماتك:** [feedback.md](feedback.md). الملف ده أهم حاجة عشان الفريق يتعلم ويتحسن.
 - **سجل الأفكار:** [ideas-log.md](ideas-log.md)
+- **سجل المشاهدات:** [observations.md](observations.md)
+- **سيرفاي الألوان:** [colors.md](colors.md)
 - **التقارير:** [reports/](reports/)
 - **البرومبتات:** [prompts/](prompts/)
