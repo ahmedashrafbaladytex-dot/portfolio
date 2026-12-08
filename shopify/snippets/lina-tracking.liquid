@@ -1,0 +1,55 @@
+{%- comment -%}
+  Lina Home — شريط الموافقة + كود تتبع الذوق.
+  التركيب: في layout/theme.liquid قبل </body> مباشرة اكتب:  {% render 'lina-tracking' %}
+  غيّر INSIGHTS_URL تحت لعنوان سيرفر التحليل بعد رفعه.
+{%- endcomment -%}
+<div id="lina-consent" dir="rtl" hidden
+  style="position:fixed;inset:auto 12px 12px 12px;z-index:9999;background:#fff;border:1px solid #e5e0d8;border-radius:14px;padding:14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.08);font-size:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between">
+  <span>نستخدم بيانات تصفح مجهولة لتحسين التصميمات. موافقة؟ <a href="/policies/privacy-policy" style="color:#6b7a5a">سياسة الخصوصية</a></span>
+  <span style="display:flex;gap:8px">
+    <button type="button" data-lina-consent="yes" style="background:#6b7a5a;color:#fff;border:0;border-radius:10px;padding:8px 16px;cursor:pointer">موافقة</button>
+    <button type="button" data-lina-consent="no" style="background:transparent;color:#555;border:1px solid #ccc;border-radius:10px;padding:8px 16px;cursor:pointer">لا شكرًا</button>
+  </span>
+</div>
+<script>
+  (function () {
+    var INSIGHTS_URL = 'https://CHANGE-ME.up.railway.app';
+    // طابور مؤقت: أي استدعاء قبل ما track.js يحمّل بيتحفظ ويتبعت بعدين
+    window.linaTrack = window.linaTrack || function () { (window.linaTrack.q = window.linaTrack.q || []).push(arguments); };
+
+    var bar = document.getElementById('lina-consent');
+    var choice = null;
+    try { choice = localStorage.getItem('consent'); } catch (e) {}
+    if (!choice) bar.hidden = false;
+    bar.addEventListener('click', function (e) {
+      var v = e.target.getAttribute('data-lina-consent');
+      if (!v) return;
+      try { localStorage.setItem('consent', v); } catch (err) {}
+      bar.hidden = true;
+      if (v === 'yes') trackPage();
+    });
+
+    function trackPage() {
+      {%- if template.name == 'product' %}
+      linaTrack('view', { product_code: {{ product.selected_or_first_available_variant.sku | json }} });
+      {%- endif %}
+      {%- if template.name == 'search' and search.performed %}
+      linaTrack('search', { query: {{ search.terms | json }} });
+      {%- endif %}
+    }
+    trackPage();
+
+    document.addEventListener('submit', function (e) {
+      var f = e.target;
+      if (!f.action || f.action.indexOf('/cart/add') === -1) return;
+      {%- if template.name == 'product' %}
+      linaTrack('add_to_cart', { product_code: {{ product.selected_or_first_available_variant.sku | json }} });
+      {%- endif %}
+    }, true);
+
+    var s = document.createElement('script');
+    s.src = INSIGHTS_URL + '/track.js';
+    s.defer = true;
+    document.head.appendChild(s);
+  })();
+</script>
