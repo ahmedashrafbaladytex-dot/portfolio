@@ -17,13 +17,17 @@ ADMIN_TOKEN=كلمة-سر-طويلة SHOPIFY_WEBHOOK_SECRET=... ALLOWED_ORIGINS=
 | `SHOPIFY_WEBHOOK_SECRET` | سر توقيع webhook الأوردرات من Shopify | (من غيره الأوردرات بتترفض) |
 | `ALLOWED_ORIGINS` | دومين المتجر المسموح له يبعت مشاهدات (مفصولة بفاصلة) | فاضي |
 
-## النشر على Railway
-1. New Project ← Deploy from GitHub repo ← اختار الريبو، وفي **Settings ← Root Directory** اكتب `insights`.
-   وفي **Settings ← Config-as-code** حط المسار `/insights/railway.json` (عشان فحص `/health` يشتغل).
-2. ضيف **Volume** واربطه على المسار `/data` (هنا قاعدة البيانات، من غيره البيانات بتضيع مع كل نشر).
-3. في **Variables** حط: `ADMIN_TOKEN` (كلمة سر طويلة عشوائية)، `SHOPIFY_WEBHOOK_SECRET`، `ALLOWED_ORIGINS` (عنوان المتجر).
-4. Settings ← Networking ← **Generate Domain**. العنوان ده هو `INSIGHTS_URL` في سنيبت Shopify.
-5. اتأكد إن `https://<العنوان>/health` بيرجع `{"ok":true}`.
+## النشر على Railway (شغال)
+- **المشروع:** `lina-home` على Railway (منفصل تمامًا عن مشروع المصنع) • **الخدمة:** `insights`.
+- **العنوان:** https://insights-production-bb063d6a.up.railway.app — ده `INSIGHTS_URL` في سنيبت Shopify.
+- **المصدر:** الريبو ده، **Root Directory** = `insights`، والبناء من `Dockerfile`.
+- **قاعدة البيانات:** Volume متركب على `/data`.
+- **الإعدادات على الخدمة نفسها** (Railway وقّف دعم railway.json): فحص الصحة `/health`، وإعادة التشغيل لو وقع.
+- **المتغيرات:**
+  - `ADMIN_TOKEN`: كلمة سر عشوائية اتعملت وقت النشر. تلاقيها في Railway ← insights ← Variables.
+  - `ALLOWED_ORIGINS`: مؤقتًا عنوان وهمي، فالمشاهدات مقفولة لحد ما المتجر يتفتح. **غيّره** لعنوان المتجر.
+  - `SHOPIFY_WEBHOOK_SECRET`: **فاضي**، فالأوردرات بتترفض لحد ما تحطه من Shopify.
+- بعد ما الفرع يتدمج في `main`، غيّر الفرع اللي الخدمة بتنشر منه لـ `main`.
 
 ## الواجهات
 - `POST /api/products` (بـ `Authorization: Bearer <ADMIN_TOKEN>`): إضافة/تعديل منتج بكود البراند وكود المصنع والمواصفات (القاموس في `taxonomy.js`).
