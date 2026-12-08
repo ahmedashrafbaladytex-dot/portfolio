@@ -47,6 +47,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 <header class="hero"><div class="band">
   <h1>قماش «جنينة صغيرة» المطبوع</h1>
   <p class="lead">ده القماش المطبوع اللي بنستخدمه لما طقم كوفرتة يحتاج ملاية أو كفر مطبوع. الكوفرتات نفسها بتتصمم لوحدها. اختار اللون، والقطع المطبوعة والخداديات هتتغير معاه.</p>
+  <p class="lead"><b>هنبدأ بالأوف وايت والمنت.</b> باقي الألوان مؤجلة.</p>
   <div class="ways" id="ways"></div>
 </div></header>
 <main>
@@ -71,14 +72,14 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 <script>
 {
 const W=[
- {k:'kafe',n:'كافيه',g:'#D0C0B0',dark:true},{k:'offwhite',n:'أوف وايت',g:'#F5EDDD'},{k:'powder',n:'بدي',g:'#D8B8A8',dark:true},
- {k:'cashmere',n:'كشمير',g:'#ECD0C8'},{k:'olive',n:'زيتوني',g:'#ACB49C',dark:true},{k:'mint',n:'منت',g:'#D0D8BC'},{k:'grey',n:'رصاصي',g:'#BCC0CC'}];
+ {k:'kafe',n:'كافيه',g:'#D0C0B0',dark:true},{k:'offwhite',n:'أوف وايت',g:'#F5EDDD',go:1},{k:'powder',n:'بدي',g:'#D8B8A8',dark:true},
+ {k:'cashmere',n:'كشمير',g:'#ECD0C8'},{k:'olive',n:'زيتوني',g:'#ACB49C',dark:true},{k:'mint',n:'منت',g:'#D0D8BC',go:1},{k:'grey',n:'رصاصي',g:'#BCC0CC'}];
 const CREAM='#F3E2B0',PEACH='#E5B9A0',SAGE='#8E9B78',INK='#5A4E44',IVORY='#F5EDDD';
 const mix=(a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));const A=p(a),B=p(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('').toUpperCase()};
 const flower=(x,y,r,fill,stroke)=>`<g transform="translate(${x} ${y})">${[0,72,144,216,288].map(a=>`<ellipse cx="0" cy="${-r*.55}" rx="${r*.32}" ry="${r*.5}" transform="rotate(${a})" fill="${fill}"${stroke?` stroke="${stroke}" stroke-width="${r*.06}"`:''}/>`).join('')}<circle r="${r*.18}" fill="${PEACH}"/></g>`;
 const leaf=(x,y,s,rot)=>`<ellipse cx="${x}" cy="${y}" rx="${s*.28}" ry="${s*.7}" transform="rotate(${rot} ${x} ${y})" fill="${SAGE}"/>`;
 const fly=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="-.9" cy="-.5" rx=".9" ry="1.1" fill="${PEACH}" transform="rotate(-25 -.9 -.5)"/><ellipse cx=".9" cy="-.5" rx=".9" ry="1.1" fill="${PEACH}" transform="rotate(25 .9 -.5)"/><ellipse cx="-.7" cy=".9" rx=".6" ry=".7" fill="${PEACH}"/><ellipse cx=".7" cy=".9" rx=".6" ry=".7" fill="${PEACH}"/><path d="M0 -1.4V1.6" stroke="${INK}" stroke-width=".18"/></g>`;
-let cur=W[3];try{cur=W.find(w=>w.k===localStorage.getItem('dg-way'))||cur}catch(e){}
+let cur=W[1];try{cur=W.find(w=>w.k===localStorage.getItem('dg-way'))||cur}catch(e){}
 const bed=(fill,extra='')=>`<svg viewBox="-6 -6 252 282"><rect x="2" y="2" width="240" height="260" rx="2" fill="#0000001a"/><rect width="240" height="260" rx="2" fill="${fill}" stroke="#0002" stroke-width=".6"/>${extra}</svg>`;
 const fringe=c=>`<g stroke="${c}" stroke-width=".5">${Array.from({length:60},(_,i)=>`<path d="M${2+i*4} 260v7"/>`).join('')}</g>`;
 function draw(){
@@ -88,7 +89,7 @@ function draw(){
   document.getElementById('c0').setAttribute('fill',IVORY);document.getElementById('c1').setAttribute('fill',deep);document.getElementById('c2').setAttribute('fill',deep);
   document.getElementById('j0').setAttribute('fill',g);
   document.getElementById('j1').innerHTML=flower(3,3.5,2.6,light)+flower(9,10.5,2.6,light);
-  document.getElementById('ways').innerHTML=W.map(w=>`<button class="way" data-k="${w.k}" aria-pressed="${w===cur}"><i style="background-image:url(${w.k}.jpg)"></i>${w.n}</button>`).join('');
+  document.getElementById('ways').innerHTML=W.map(w=>`<button class="way" data-k="${w.k}" aria-pressed="${w===cur}"><i style="background-image:url(${w.k}.jpg)"></i>${w.n}${w.go?' <small>نبدأ بيه</small>':''}</button>`).join('');
   document.getElementById('wname').textContent=cur.n;
   const band=(w,y,s)=>{let o='';for(let x=5;x<w;x+=10){o+=flower(x,y,s*2,thread);o+=leaf(x+3.6,y-1.6,s*1.6,40)+leaf(x+3.6,y+1.6,s*1.6,140)}return o};
   const C=[
