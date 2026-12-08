@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كوفرتات النسيج – أول 3 موديلات</title>
+<meta name="claude:search" content="ثلاثة موديلات كوفرتات نسيج جاكار بوحدة متكررة على الكوفرتة كلها، بلونين أو تلاتة، ولكل موديل معاينة على السرير ولقطة قريبة للوحدة ومواصفات وتقييم ذوق وبرومبت صورة. شكلها زي كتالوج عينات قماش. Woven jacquard bedspread repeats, coverlet design board.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: هادي ودقيق، كتالوج عينات لصاحب مصنع
+   IDEA: دفتر عينات النسيج: كل صفحة فيها القطعة على السرير وجنبها قصاصة مكبّرة من القماش
+   PICTURE: الكوفرتة متفرودة على سرير من فوق، والوحدة المتكررة مرسومة فعلًا بالـ SVG
+   COLOUR and TYPE: أرضية كتان فاتح، حبر فحمي، وألوان كل موديل هي اللي بتلوّن صفحته. Readex Pro
+   LAYOUT: عنوان، ملخص في سطرين، وبعدين كل موديل في باند: الصورة الكبيرة والقصاصة والمواصفات */
+:root{color-scheme:light dark;--bg:light-dark(#f7f5f0,#141513);--card:light-dark(#fff,#1d1f1c);--ink:light-dark(#1d1e1b,#ecebe5);--mute:light-dark(#67685f,#a2a39a);--line:light-dark(#e2dfd6,#30332f);--acc:light-dark(#3d5a40,#9cc49f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:auto}
+h1{font-size:clamp(30px,5.5vw,46px);line-height:1.1;margin:0 0 10px;text-wrap:balance}
+h2{font-size:clamp(24px,4vw,32px);line-height:1.15;margin:0 0 4px}
+.lead{max-width:68ch;color:var(--mute);margin:0}
+.rules{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.rules span{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:4px 12px;font-size:14px}
+.model{border-top:1px solid var(--line)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.score{font-size:15px;color:var(--mute)}.score b{font-size:26px;color:var(--ink)}
+.views{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.view{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.view svg{display:block;width:100%;height:auto}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{color:var(--mute);width:34%;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.sw{display:flex;gap:6px;flex-wrap:wrap}.sw i{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:13px;direction:ltr}
+.sw i::before{content:"";width:18px;height:18px;border-radius:4px;background:var(--c);border:1px solid var(--line)}
+.side{display:flex;flex-direction:column;gap:12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.box h3{font-size:15px;margin:0 0 6px}
+.box p{margin:0;font-size:15px}
+.bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;font-size:13px;align-items:center}
+.bar div{height:6px;background:var(--line);border-radius:3px}.bar div i{display:block;height:100%;background:var(--acc);border-radius:3px}
+pre{white-space:pre-wrap;direction:ltr;text-align:left;font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0 0;max-height:220px;overflow:auto}
+.copy{font:inherit;font-size:14px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;margin-top:8px}
+.copy:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ask ol{margin:8px 0 0;padding-inline-start:22px}
+@media(max-width:760px){.views,.info{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band">
+  <h1>كوفرتات النسيج: أول 3 موديلات بوحدة متكررة</h1>
+  <p class="lead">3 اتجاهات لكوفرتة كبار جاكار، الرسمة فيها متكررة على القطعة كلها ومفيش طابلوه. مقاسات الوحدات هنا مبدئية، وهتتظبط على عدد الخطاطيف وعرض المشط أول ما مواصفات النول توصل.</p>
+  <div class="rules"><span>تكرار على الكوفرتة كلها</span><span>2–3 ألوان بالكتير</span><span>المعاينة على 240×260 سم</span><span>مقاس الوحدة يتأكد على النول</span></div>
+</header>
+<main id="models"></main>
+<section class="band model ask">
+  <h2>محتاجين منك عشان نثبّت المقاسات</h2>
+  <ol>
+    <li>نوع النول وماكينة الجاكار، وعدد الخطاطيف.</li>
+    <li>عرض المشط وأقصى عرض قماش.</li>
+    <li>عدد فتل السدا واللحمة في السنتي.</li>
+    <li>الخامات ونمر الخيوط، وفيه فتلة لامعة ولا لأ.</li>
+    <li>الـ 2–3 ألوان بيتوزعوا إزاي بين السدا واللحمة.</li>
+    <li>أقصى مقاس تكرار، ومين بيعمل الكارتة.</li>
+    <li>مقاسات الكوفرتة اللي بتنتجوها وتشطيب الحرف.</li>
+  </ol>
+</section>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- A: شبكة المشربية، تكرار مستقيم 10×10 سم -->
+    <pattern id="pA" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#EFE9DD"/>
+      <path d="M0 5H10M5 0V10" stroke="#DCCFB9" stroke-width=".35"/>
+      <g fill="#DCCFB9" transform="translate(5 5)"><rect x="-1.5" y="-1.5" width="3" height="3"/><rect x="-1.5" y="-1.5" width="3" height="3" transform="rotate(45)"/></g>
+      <circle cx="5" cy="5" r=".55" fill="#EFE9DD"/>
+      <g fill="#DCCFB9"><circle cx="0" cy="0" r=".6"/><circle cx="10" cy="0" r=".6"/><circle cx="0" cy="10" r=".6"/><circle cx="10" cy="10" r=".6"/></g>
+    </pattern>
+    <!-- B: سنابل، نص نقلة 16×20 سم -->
+    <g id="sprig">
+      <path d="M0 6 C .6 2 .4 -2 0 -6" stroke="#A8957A" stroke-width=".35" fill="none"/>
+      <g fill="#F7F3EA" stroke="#A8957A" stroke-width=".18">
+        <ellipse cx="0" cy="-6.6" rx=".8" ry="1.6"/><ellipse cx="-1.2" cy="-4" rx=".7" ry="1.5" transform="rotate(-28 -1.2 -4)"/><ellipse cx="1.3" cy="-3.2" rx=".7" ry="1.5" transform="rotate(28 1.3 -3.2)"/><ellipse cx="-1.1" cy="-1" rx=".7" ry="1.5" transform="rotate(-28 -1.1 -1)"/><ellipse cx="1.2" cy=".2" rx=".7" ry="1.5" transform="rotate(28 1.2 .2)"/>
+      </g>
+    </g>
+    <pattern id="pB" width="16" height="20" patternUnits="userSpaceOnUse">
+      <rect width="16" height="20" fill="#E3DACB"/>
+      <use href="#sprig" x="4" y="7"/><use href="#sprig" x="12" y="17"/><use href="#sprig" x="12" y="-3"/>
+    </pattern>
+    <!-- C: تموّج النيل، أوجي مراية 20×30 سم -->
+    <pattern id="pC" width="20" height="30" patternUnits="userSpaceOnUse">
+      <rect width="20" height="30" fill="#A7B39E"/>
+      <path d="M10 0 C 18 7.5 18 7.5 10 15 C 2 22.5 2 22.5 10 30 M10 0 C 2 7.5 2 7.5 10 15 C 18 22.5 18 22.5 10 30" stroke="#F1EDE3" stroke-width=".6" fill="none"/>
+      <path d="M0 0 C 8 7.5 8 7.5 0 15 M20 0 C 12 7.5 12 7.5 20 15 M0 15 C 8 22.5 8 22.5 0 30 M20 15 C 12 22.5 12 22.5 20 30" stroke="#F1EDE3" stroke-width=".6" fill="none"/>
+      <g fill="#CFC5B0"><path d="M10 5.5 L12 7.5 L10 9.5 L8 7.5Z"/><path d="M0 20.5 L2 22.5 L0 24.5 L-2 22.5Z"/><path d="M20 20.5 L22 22.5 L20 24.5 L18 22.5Z"/></g>
+    </pattern>
+  </defs>
+</svg>
+<script>
+{
+const M=[
+ {id:'A',p:'pA',name:'شبكة المشربية',sub:'هندسي صغير لون في لون',rep:'مستقيم (Block)، 10 × 10 سم',colors:[['#EFE9DD','أرضية: عاجي'],['#DCCFB9','الموتيف: رملي فاتح']],nc:2,
+  desc:'شبكة رفيعة، وفي كل تقاطع نجمة ثمانية صغيرة. قريب جدًا من اللون في اللون، فالرسمة بتبان من ملمس النسيج أكتر من اللون.',
+  why:'أقرب لروح Frette والخط الفاخر: الخامة هي البطلة، والرسمة مابتظهرش غير من قريب.',
+  fix:'لو النول يسمح، الموتيف بفتلة لامعة على أرضية مطفية، فيبقى «Parlak» زي اللي ظاهر في أسماء English Home.',
+  s:[5,5,5,4,5,5,4]},
+ {id:'B',p:'pB',name:'سنابل',sub:'فروع صغيرة متفرقة',rep:'نص نقلة (Half-drop)، 16 × 20 سم',colors:[['#E3DACB','أرضية: حجر'],['#F7F3EA','السنبلة: أبيض لبني'],['#A8957A','الساق: بيج غامق']],nc:3,
+  desc:'سنبلة صغيرة طولها حوالي 13 سم، متوزعة بنص نقلة عشان مايبانش صفوف ولا خطوط مستقيمة على السرير.',
+  why:'قريب من الطابع الريفي الهادي اللي في الألوان المحايدة عند Kaşmir Home (Karaca)، ورمز مصري (القمح) من غير ما يبقى فولكلور.',
+  fix:'لو عايزين أهدى، نشيل لون الساق ونخليه لونين بس (حجر وأبيض لبني).',
+  s:[4,5,4,4,4,5,4]},
+ {id:'C',p:'pC',name:'تموّج النيل',sub:'شبكة موج متقاطع بخط رفيع',rep:'مراية (Mirror)، 20 × 30 سم',colors:[['#A7B39E','أرضية: Sage'],['#F1EDE3','الخطوط: لبني'],['#CFC5B0','المعين: رملي']],nc:3,
+  desc:'خطوط موج رفيعة بتتقاطع وتعمل خلايا زي السلسلة، وفي قلب الخلايا معين صغير. Sage من الألوان اللي ظاهرة في الكوفرتات التركي (Adaçayı).',
+  why:'شكل كلاسيكي بيعيش سنين، بس الأرضية الملونة بتخليه أقل «هدوء» من الاتنين التانيين.',
+  fix:'نجرب نسخة على أرضية عاجي وخط Sage، فتبقى أهدى وتتباع لجمهور أوسع.',
+  s:[4,4,4,4,4,5,3]}
+];
+const L=['الهدوء','تناغم الألوان','النِسَب والمقاس','التفاصيل والتشطيب','صدق الخامة','يعيش سنين','مناسب للبراند والسوق'];
+const prompt=m=>`Woven jacquard bedspread, ${m.nc} colours only (${m.colors.map(c=>c[0]).join(', ')}), all-over repeating pattern "${m.name}" (${m.sub}), ${m.id==='A'?'fine geometric lattice with tiny eight-point stars at each crossing, straight repeat 10x10 cm':m.id==='B'?'small wheat-sprig motif about 13 cm tall, half-drop repeat 16x20 cm':'thin interlacing wave-line lattice forming chain-like cells with a small diamond inside, mirror repeat 20x30 cm'}, the pattern repeats evenly over the whole bedspread, size 240x260 cm, thick cotton jacquard weave texture visible, matte ground, plain hemmed edge.
+Shot 1: king bed in a calm, airy bedroom, soft daylight, bedspread smoothly draped, two pillows, quiet luxury styling, neutral linen walls.
+Shot 2: macro close-up of the weave showing warp and weft threads and the woven motif structure.
+Negative: no printed fabric look, no embroidery, no central medallion or tableau, no large single motif, no more than ${m.nc} colours, no shiny polyester satin, no fringe, no cartoon, no text.`;
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('models').innerHTML=M.map(m=>{const t=m.s.reduce((a,b)=>a+b,0);return `
+<section class="band model" id="model-${m.id.toLowerCase()}">
+ <div class="top"><div><h2>${m.id}. ${esc(m.name)}</h2><div class="score">${esc(m.sub)}</div></div><div class="score">تقييم الذوق <b>${t}</b> من 35</div></div>
+ <div class="views">
+  <div class="view"><svg viewBox="-10 -40 260 320" role="img" aria-label="${esc(m.name)} على سرير 240 في 260 سم">
+   <rect x="-10" y="-40" width="260" height="320" fill="none"/>
+   <rect x="2" y="-34" width="236" height="22" rx="4" fill="#00000014"/>
+   <rect x="0" y="-36" width="236" height="22" rx="4" fill="#8a7a66"/>
+   <rect x="18" y="-8" width="92" height="34" rx="9" fill="#F4F1EA" stroke="#00000020" stroke-width=".6"/><rect x="130" y="-8" width="92" height="34" rx="9" fill="#F4F1EA" stroke="#00000020" stroke-width=".6"/>
+   <rect x="3" y="33" width="240" height="230" rx="3" fill="#00000018"/>
+   <rect x="0" y="30" width="240" height="230" rx="3" fill="url(#${m.p})" stroke="#00000026" stroke-width=".6"/>
+   <rect x="0" y="30" width="240" height="30" fill="#ffffff22"/><path d="M0 60H240" stroke="#00000022" stroke-width=".5"/>
+  </svg><div class="cap">الكوفرتة من فوق بنفس المقياس: 240 × 230 سم ظاهرين على السرير، والوحدة بمقاسها الحقيقي.</div></div>
+  <div class="view"><svg viewBox="0 0 40 40" role="img" aria-label="لقطة قريبة للوحدة"><rect width="40" height="40" fill="url(#${m.p})"/></svg><div class="cap">قصاصة 40 × 40 سم: كده الوحدة بتبان من قريب.</div></div>
+ </div>
+ <div class="info">
+  <table><tbody>
+   <tr><td>الفكرة</td><td>${esc(m.desc)}</td></tr>
+   <tr><td>التكرار</td><td>${esc(m.rep)}، <b>مبدئي ويتأكد على النول</b></td></tr>
+   <tr><td>الألوان (${m.nc} من 3)</td><td><div class="sw">${m.colors.map(c=>`<i style="--c:${c[0]}">${c[0]} ${esc(c[1])}</i>`).join('')}</div></td></tr>
+   <tr><td>القطعة</td><td>كوفرتة كبار + 2 كيس مخدة بنفس النسيج. المقاس النهائي يتأكد من المصنع</td></tr>
+   <tr><td>الحرف</td><td>سادة بلون الأرضية، 3–4 سم</td></tr>
+  </tbody></table>
+  <div class="side">
+   <div class="box"><h3>تقييم الذوق بالبنود</h3><div class="bar">${m.s.map((v,i)=>`<span>${L[i]}</span><div><i style="width:${v*20}%"></i></div><b>${v}</b>`).join('')}</div></div>
+   <div class="box"><h3>أقرب لروح</h3><p>${esc(m.why)}</p></div>
+   <div class="box"><h3>تعديل يرفعه درجة</h3><p>${esc(m.fix)}</p></div>
+   <div class="box"><h3>برومبت الصورة (ChatGPT)</h3><pre>${esc(prompt(m))}</pre><button class="copy" data-i="${m.id}">انسخ البرومبت</button></div>
+  </div>
+ </div>
+</section>`}).join('');
+document.addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;const m=M.find(x=>x.id===b.dataset.i);try{await navigator.clipboard.writeText(prompt(m));b.textContent='اتنسخ'}catch(err){b.textContent='حدّد النص وانسخه بإيدك'}});
+}
+</script>
+</body>
+</html>
