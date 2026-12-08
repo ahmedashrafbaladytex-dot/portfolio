@@ -46,14 +46,19 @@ pre{white-space:pre-wrap;direction:ltr;text-align:left;font:13px/1.5 ui-monospac
 .copy{font:inherit;font-size:14px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;margin-top:8px}
 .copy:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .ask ol{margin:8px 0 0;padding-inline-start:22px}
+.set{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.set h3{margin:0 0 4px;font-size:18px}.set .f{color:var(--mute);font-size:14px;margin:0 0 12px}
+.pieces{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.piece svg{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+.piece b{display:block;font-size:14px;margin-top:6px}.piece span{font-size:13px;color:var(--mute)}
 @media(max-width:760px){.views,.info{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <header class="band">
-  <h1>كوفرتات النسيج: أول 3 موديلات بوحدة متكررة</h1>
+  <h1>كوفرتات النسيج: أول 3 موديلات وأطقمها</h1>
   <p class="lead">3 اتجاهات لكوفرتة كبار جاكار، الرسمة فيها متكررة على القطعة كلها ومفيش طابلوه. مقاسات الوحدات هنا مبدئية، وهتتظبط على عدد الخطاطيف وعرض المشط أول ما مواصفات النول توصل.</p>
-  <div class="rules"><span>تكرار على الكوفرتة كلها</span><span>2–3 ألوان بالكتير</span><span>المعاينة على 240×260 سم</span><span>مقاس الوحدة يتأكد على النول</span></div>
+  <div class="rules"><span>تكرار على الكوفرتة كلها</span><span>2–3 ألوان بالكتير</span><span>المعاينة على 240×260 سم</span><span>مقاس الوحدة يتأكد على النول</span><span>كل كوفرتة معاها طقم</span></div>
 </header>
 <main id="models"></main>
 <section class="band model ask">
@@ -96,6 +101,19 @@ pre{white-space:pre-wrap;direction:ltr;text-align:left;font:13px/1.5 ui-monospac
       <path d="M0 0 C 8 7.5 8 7.5 0 15 M20 0 C 12 7.5 12 7.5 20 15 M0 15 C 8 22.5 8 22.5 0 30 M20 15 C 12 22.5 12 22.5 20 30" stroke="#F1EDE3" stroke-width=".6" fill="none"/>
       <g fill="#CFC5B0"><path d="M10 5.5 L12 7.5 L10 9.5 L8 7.5Z"/><path d="M0 20.5 L2 22.5 L0 24.5 L-2 22.5Z"/><path d="M20 20.5 L22 22.5 L20 24.5 L18 22.5Z"/></g>
     </pattern>
+    <pattern id="pB2" width="8" height="10" patternUnits="userSpaceOnUse">
+      <rect width="8" height="10" fill="#F5F0E6"/>
+      <g transform="translate(2 3.5) scale(.45)"><use href="#sprig"/></g><g transform="translate(6 8.5) scale(.45)"><use href="#sprig"/></g><g transform="translate(6 -1.5) scale(.45)"><use href="#sprig"/></g>
+    </pattern>
+    <pattern id="pC2" width="24" height="12" patternUnits="userSpaceOnUse">
+      <rect width="24" height="12" fill="#EEEBE2"/>
+      <path d="M0 2 Q6 0 12 2 T24 2" stroke="#A7B39E" stroke-width="1.4" fill="none"/>
+      <path d="M0 4.6 Q6 2.6 12 4.6 T24 4.6" stroke="#CFC5B0" stroke-width="1" fill="none"/>
+      <path d="M0 7 Q6 5 12 7 T24 7" stroke="#7E8F78" stroke-width="1.6" fill="none"/>
+      <path d="M0 9.6 Q6 7.6 12 9.6 T24 9.6" stroke="#C9D2BE" stroke-width="1" fill="none"/>
+      <path d="M0 11.4 Q6 9.4 12 11.4 T24 11.4" stroke="#B59F80" stroke-width=".6" fill="none"/>
+    </pattern>
+    <g id="star8"><rect x="-1" y="-1" width="2" height="2"/><rect x="-1" y="-1" width="2" height="2" transform="rotate(45)"/></g>
   </defs>
 </svg>
 <script>
@@ -117,6 +135,27 @@ const M=[
   fix:'نجرب نسخة على أرضية عاجي وخط Sage، فتبقى أهدى وتتباع لجمهور أوسع.',
   s:[4,4,4,4,4,5,3]}
 ];
+
+const SETS={
+ A:{f:'ط1: كوفرتة نسيج + طقم ملاية مطرز + خداديات مطرزة',why:'الكوفرتة لون في لون، والتطريز بيكرر الموتيف بنفس الهدوء.',p:[
+  ['قلبة الملاية وكيس المخدة','بيركال أبيض، شريط 7 سم: نجمة 40 مم كل 100 مم (4 في تكرار الـ 400 مم على ماكينة الـ 40)، ساتان + خطين Triple Run. لونين من 8',
+   '<svg viewBox="0 0 60 16"><rect width="60" height="16" fill="#fff"/><path d="M0 4.5H60M0 11.5H60" stroke="#B9A88E" stroke-width=".35"/><g fill="#DCCFB9">'+[5,15,25,35,45,55].map(x=>'<use href="#star8" transform="translate('+x+' 8) scale(1.45)"/>').join('')+'</g></svg>'],
+  ['خدادية 45×45','عاجي، 3 نجوم 46 مم في النص جوه مربع Run رفيع. لونين',
+   '<svg viewBox="0 0 45 45"><rect width="45" height="45" fill="#EFE9DD"/><rect x="14" y="6" width="17" height="33" fill="none" stroke="#B9A88E" stroke-width=".3"/><g fill="#DCCFB9">'+[13,22.5,32].map(y=>'<use href="#star8" transform="translate(22.5 '+y+') scale(1.65)"/>').join('')+'</g></svg>']]},
+ B:{f:'ط2: كوفرتة نسيج + ملاية مطبوعة + خدادية أبيض سادة مطرزة بروح النسيج',why:'الخدادية البيضا بتفصل بين نسيج الكوفرتة والطباعة، فالطقم مايبقاش زحمة.',p:[
+  ['الملاية المطبوعة (برة)','عاجي، سنابل صغيرة 6–7 سم بنص نقلة. للقطن: ريأكتيف أو بيجمنت',
+   '<svg viewBox="0 0 40 24"><rect width="40" height="24" fill="url(#pB2)"/></svg>'],
+  ['خدادية بيضا 50×50','سنبلة واحدة 12 سم: الساق Triple Run، والحبوب ساتان صغير. لونين',
+   '<svg viewBox="0 0 50 50"><rect width="50" height="50" fill="#fff"/><g transform="translate(25 25) scale(.95)"><use href="#sprig"/></g></svg>']]},
+ C:{f:'ط3 + ط4: كوفرتة نسيج + ملاية ملتي مطبوعة + خداديات مطرزة، وواحدة بأبليك من قماش الملاية',why:'الكوفرتة الملونة شايلة الطقم، والأبليك بيربط الخدادية بالملاية لأنه من نفس القماش.',p:[
+  ['الملاية الملتي مطبوعة (برة)','خطوط موج بـ 4–5 درجات Sage ورملي وعاجي بعرض الملاية',
+   '<svg viewBox="0 0 48 24"><rect width="48" height="24" fill="url(#pC2)"/></svg>'],
+  ['خدادية مطرزة 45×45','عاجي، شريط موج Triple Run بلونين من ألوان الطباعة',
+   '<svg viewBox="0 0 45 45"><rect width="45" height="45" fill="#F1EDE3"/><path d="M4 20 Q10 17 16 20 T28 20 T40 20" stroke="#7E8F78" stroke-width=".45" fill="none"/><path d="M4 25 Q10 28 16 25 T28 25 T40 25" stroke="#A7B39E" stroke-width=".45" fill="none"/><path d="M4 22.5 Q10 19.5 16 22.5 T28 22.5 T40 22.5" stroke="#B59F80" stroke-width=".3" fill="none"/></svg>'],
+  ['خدادية أبليك 45×45','3 معينات 5 سم مقصوصة من قماش الملاية نفسه، ومتثبتة بساتان 3 مم',
+   '<svg viewBox="0 0 45 45"><rect width="45" height="45" fill="#F1EDE3"/><g stroke="#FBF8F1" stroke-width=".6">'+[13,22.5,32].map(x=>'<path d="M'+x+' 19 L'+(x+3.5)+' 22.5 L'+x+' 26 L'+(x-3.5)+' 22.5Z" fill="url(#pC2)"/>').join('')+'</g></svg>']]}
+};
+const setHTML=m=>{const t=SETS[m.id];return `<div class="set"><h3>الطقم المقترح</h3><p class="f">${esc(t.f)}. ${esc(t.why)}</p><div class="pieces">${t.p.map(x=>`<div class="piece">${x[2]}<b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div></div>`};
 const L=['الهدوء','تناغم الألوان','النِسَب والمقاس','التفاصيل والتشطيب','صدق الخامة','يعيش سنين','مناسب للبراند والسوق'];
 const prompt=m=>`Woven jacquard bedspread, ${m.nc} colours only (${m.colors.map(c=>c[0]).join(', ')}), all-over repeating pattern "${m.name}" (${m.sub}), ${m.id==='A'?'fine geometric lattice with tiny eight-point stars at each crossing, straight repeat 10x10 cm':m.id==='B'?'small wheat-sprig motif about 13 cm tall, half-drop repeat 16x20 cm':'thin interlacing wave-line lattice forming chain-like cells with a small diamond inside, mirror repeat 20x30 cm'}, the pattern repeats evenly over the whole bedspread, size 240x260 cm, thick cotton jacquard weave texture visible, matte ground, plain hemmed edge.
 Shot 1: king bed in a calm, airy bedroom, soft daylight, bedspread smoothly draped, two pillows, quiet luxury styling, neutral linen walls.
@@ -153,6 +192,7 @@ document.getElementById('models').innerHTML=M.map(m=>{const t=m.s.reduce((a,b)=>
    <div class="box"><h3>برومبت الصورة (ChatGPT)</h3><pre>${esc(prompt(m))}</pre><button class="copy" data-i="${m.id}">انسخ البرومبت</button></div>
   </div>
  </div>
+ ${setHTML(m)}
 </section>`}).join('');
 document.addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;const m=M.find(x=>x.id===b.dataset.i);try{await navigator.clipboard.writeText(prompt(m));b.textContent='اتنسخ'}catch(err){b.textContent='حدّد النص وانسخه بإيدك'}});
 }

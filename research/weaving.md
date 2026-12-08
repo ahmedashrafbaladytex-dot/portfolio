@@ -54,3 +54,4 @@
 7. **صيغة الملف** اللي النول بياخدها (ومين بيعمل الكارتة: جوه المصنع ولا برة؟).
 8. **مقاسات الكوفرتة** اللي بتنتجوها، والتشطيب (حرف، أو شراشيب، أو بايبينج).
 - **معاينة أول 3 موديلات:** https://claude.ai/artifact/DxNrokA5GHCLVxWAwYuCPA (الكود في `research/coverlets/index.html`).
+- **الأطقم:** `research/sets.md`، وقراءة السوق المصري في `research/market-egypt.md`.
