@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>طقم جنينة صغيرة</title>
-<meta name="claude:search" content="معاينة طقم مفروشات كامل مبني على طباعة ورد صغير بسبع ألوان: كفر مطبوع بوش وضهر كاروه، وكوفرتتين نسيج جاكار بلونين، وخدادية مطرزة وخدادية أبليك. تختار اللون من فوق والقطع كلها بتتغير. Bedding set mock-up, colourway selector, ditsy floral print collection.">
+<title>قماش جنينة صغيرة</title>
+<meta name="claude:search" content="معاينة قماش مطبوع بورد صغير بسبع ألوان للأطقم: كفر مطبوع بوش وضهر كاروه، وأكياس مخدات، وخدادية مطرزة وخدادية أبليك. تختار اللون من فوق والقطع كلها بتتغير. Bedding set mock-up, colourway selector, ditsy floral print collection.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -45,18 +45,17 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 </head>
 <body>
 <header class="hero"><div class="band">
-  <h1>طقم «جنينة صغيرة»</h1>
-  <p class="lead">الطقم كله مبني على الطباعة اللي هنستخدمها: الكفر مطبوع وضهره كاروه، وجنبه كوفرتة نسيج بلونين بروح الطباعة، وخداديات مطرزة وأبليك. اختار اللون وكل القطع هتتغير معاه.</p>
+  <h1>قماش «جنينة صغيرة» المطبوع</h1>
+  <p class="lead">ده القماش المطبوع اللي بنستخدمه لما طقم كوفرتة يحتاج ملاية أو كفر مطبوع. الكوفرتات نفسها بتتصمم لوحدها. اختار اللون، والقطع المطبوعة والخداديات هتتغير معاه.</p>
   <div class="ways" id="ways"></div>
 </div></header>
 <main>
 <section class="band"><div class="grid" id="grid"></div></section>
 <section class="band">
-  <h2>مواصفات الطقم: <span id="wname"></span></h2>
+  <h2>مواصفات القطع: <span id="wname"></span></h2>
   <table class="stack"><thead><tr><th>القطعة</th><th>الخامة والتنفيذ</th><th>الألوان</th></tr></thead><tbody id="spec"></tbody></table>
   <div class="note"><b>قبل الإنتاج</b><ul>
     <li>الطباعة ملتي، فهتتعمل برة (ريأكتيف أو بيجمنت على القطن). أكواد الألوان مأخوذة من صورة الرسمة، ولازم تتطابق على كارتة ألوان.</li>
-    <li>الكوفرتة: التكرار مبدئي لحد ما مواصفات النول توصل. والشراشيب بتطلع من النول.</li>
     <li>الأبليك بيتقص على ماكينة الليزر في المصنع. عينة واحدة توضح هل الساتان 3 مم بيغطي حرف القطن.</li>
     <li>الخيط الكريمي بيضعف على الأرضيات الغامقة (كافيه، وبدي، وزيتوني)، فعلى الأرضيات دي التطريز بيتعمل بالأوف وايت بدل الكريمي.</li>
     <li>لو الرسمة متشرية من موقع تصميمات، لازم نتأكد إن الرخصة بتسمح بالطباعة على منتجات للبيع.</li>
@@ -93,8 +92,6 @@ function draw(){
   document.getElementById('wname').textContent=cur.n;
   const band=(w,y,s)=>{let o='';for(let x=5;x<w;x+=10){o+=flower(x,y,s*2,thread);o+=leaf(x+3.6,y-1.6,s*1.6,40)+leaf(x+3.6,y+1.6,s*1.6,140)}return o};
   const C=[
-   {t:'كوفرتة نسيج 1: كاروه النول',tag:'نسيج، لونين، شراشيب من النول',p:`مربعات 2.5 سم بلون ${cur.n} الغامق على أوف وايت. نفس روح الكاروه اللي في ضهر الكفر، بس منسوج.`,svg:bed('url(#chk)',fringe(deep))},
-   {t:'كوفرتة نسيج 2: ورد الجنينة جاكار',tag:'جاكار لون في لون، لونين',p:'وردة الطباعة بخمس بتلات، 5 سم، متكررة بنص نقلة 12×14 سم على أرضية '+cur.n+'.',svg:bed('url(#jq)',fringe(mix(g,'#000',.12)))},
    {t:'كفر اللحاف: الوش',tag:'مطبوع برة',p:'الطباعة A بلون '+cur.n+'.',svg:bed('url(#pr)')},
    {t:'كفر اللحاف: الضهر',tag:'مطبوع برة',p:'كاروه B، فالكفر بيتقلب على الوشين.',svg:bed('url(#ging)')},
    {t:'أكياس المخدات 50×70',tag:'مطبوع + فلانش',p:'واحد مطبوع وواحد كاروه، وفلانش أكسفورد 4 سم سادة بلون الأرضية.',svg:`<svg viewBox="-2 -2 124 64"><rect width="56" height="40" x="2" y="10" fill="${g}"/><rect width="48" height="32" x="6" y="14" fill="url(#pr)"/><rect width="56" height="40" x="62" y="10" fill="${g}"/><rect width="48" height="32" x="66" y="14" fill="url(#ging)"/></svg>`},
@@ -104,8 +101,6 @@ function draw(){
   document.getElementById('grid').innerHTML=C.map((c,i)=>`<div class="card">${c.svg}<span class="tag">${c.tag}</span><h3>${c.t}</h3><p>${c.p}</p></div>`).join('');
   const hx=h=>`<span class="hex">${h}</span>`;
   document.getElementById('spec').innerHTML=[
-   ['كوفرتة 1 (كاروه)','نسيج قطن، مربعات 2.5 سم (مبدئي)، وشراشيب من النول',`${hx(deep)} + ${hx(IVORY)}`],
-   ['كوفرتة 2 (جاكار)','جاكار قطن، وردة 5 سم بنص نقلة 12×14 سم (مبدئي)',`${hx(g)} + ${hx(light)}`],
    ['كفر اللحاف','وش: طباعة A. ضهر: كاروه B. بيركال أو رانفورس قطن',`أرضية ${hx(g)}، والكاروه ${hx('#A8B0C0')}`],
    ['الملاية','سادة بلون الأرضية، أو مطبوعة A',hx(g)],
    ['أكياس المخدات','مطبوع وكاروه، وفلانش 4 سم سادة',hx(g)],
