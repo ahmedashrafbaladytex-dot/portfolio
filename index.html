@@ -1,38 +1,300 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ahmed Ashraf | Textile & Home Design</title>
+<title>بلدي تكس | كتالوج المفروشات والمنسوجات</title>
+<meta name="description" content="كتالوج منتجات بلدي تكس للمفروشات والمنسوجات: ملايات، أطقم سرير، مفروشات أطفال، فوط وبشاكير. من مصنعنا لبيتك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-body{margin:0;font-family:Arial,sans-serif;background:#f7f4ef;color:#242424}
-header{padding:70px 24px;text-align:center;background:#fff}
-h1{font-size:42px;margin:0 0 12px}
-.subtitle{font-size:18px;color:#666}
-main{max-width:1050px;margin:auto;padding:45px 20px}
-h2{text-align:center;font-size:30px;margin-bottom:30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.card{background:#fff;padding:35px 20px;text-align:center;border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.06)}
-.card h3{margin:0 0 10px}
-.card p{color:#777;line-height:1.5}
-footer{text-align:center;padding:35px;color:#777}
+:root{
+  --ink:#1c2a44; --ink-soft:#4a5875; --muted:#7b8499;
+  --bg:#faf7f2; --card:#fff; --line:#e9e3d8;
+  --accent:#2f5d9e; --accent-soft:#e8eef8; --warm:#c9a46a;
+  --radius:18px; --shadow:0 6px 24px rgba(28,42,68,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Tajawal',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1150px;margin:auto;padding:0 20px}
+.code{direction:ltr;unicode-bidi:isolate;font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+
+/* الهيدر */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-weight:800;font-size:22px;text-decoration:none;letter-spacing:.3px}
+.logo span{color:var(--accent)}
+.topbar nav{display:flex;gap:22px;font-weight:500}
+.topbar nav a{text-decoration:none;color:var(--ink-soft)}
+.topbar nav a:hover{color:var(--accent)}
+
+/* الواجهة */
+.hero{padding:72px 0 56px;text-align:center}
+.hero small{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:6px 14px;border-radius:99px;font-weight:700}
+.hero h1{font-size:clamp(32px,6vw,54px);margin:18px 0 10px;line-height:1.25}
+.hero p{max-width:620px;margin:0 auto 28px;color:var(--ink-soft);font-size:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:700;padding:12px 24px;border-radius:99px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn.wa{background:#1fa855;color:#fff}
+.hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* الكتالوج */
+section{padding:48px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.section-head h2{margin:0;font-size:30px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;padding:8px 16px;border-radius:99px;cursor:pointer;font:inherit;color:var(--ink-soft)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.search{border:1px solid var(--line);background:#fff;border-radius:99px;padding:9px 16px;font:inherit;min-width:220px}
+.search:focus,.chip:focus-visible,.btn:focus-visible,.card:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px;border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);cursor:pointer;border:1px solid transparent;transition:transform .2s,border-color .2s;text-align:start;padding:0;font:inherit;color:inherit}
+.card:hover{transform:translateY(-3px);border-color:var(--line)}
+.card .ph{aspect-ratio:4/5;background:var(--accent-soft);overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .ph img{transform:scale(1.04)}
+.card .body{padding:16px 18px 18px}
+.card .brand{font-size:13px;color:var(--warm);font-weight:700}
+.card h3{margin:2px 0 4px;font-size:19px}
+.card .meta{color:var(--muted);font-size:14px}
+.empty{text-align:center;color:var(--muted);padding:40px 0;display:none}
+
+/* الماركات */
+.brands{background:#fff;border-block:1px solid var(--line)}
+.brand-list{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.brand-list span{border:1px solid var(--line);border-radius:12px;padding:12px 26px;font-weight:800;font-size:20px;color:var(--ink-soft)}
+
+/* عن الشركة والتواصل */
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.about .box{background:#fff;border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.about h3{margin:0 0 6px}
+.about p{margin:0;color:var(--ink-soft)}
+.contact{background:var(--ink);color:#fff;border-radius:28px;padding:44px 28px;text-align:center}
+.contact h2{margin:0 0 8px;font-size:30px}
+.contact p{color:#c9d2e3;margin:0 0 24px}
+.contact .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.contact .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+footer{text-align:center;color:var(--muted);padding:34px 0 40px;font-size:14px}
+
+/* نافذة تفاصيل المنتج */
+dialog{border:0;border-radius:24px;padding:0;max-width:880px;width:calc(100% - 32px);box-shadow:0 30px 80px rgba(0,0,0,.25);color:var(--ink)}
+dialog::backdrop{background:rgba(20,28,45,.55)}
+.dlg{display:grid;grid-template-columns:1fr 1fr}
+.dlg .ph{background:var(--accent-soft);min-height:320px}
+.dlg .ph img{width:100%;height:100%;object-fit:cover}
+.dlg .info{padding:28px}
+.dlg h3{font-size:26px;margin:4px 0}
+.dlg ul{padding-inline-start:20px;margin:8px 0 16px}
+.dlg .row{color:var(--ink-soft);margin:4px 0}
+.close{position:absolute;top:12px;left:12px;width:38px;height:38px;border-radius:50%;border:0;background:#fff;box-shadow:var(--shadow);font-size:22px;cursor:pointer;line-height:1}
+
+@media (max-width:720px){
+  .topbar nav{display:none}
+  .dlg{grid-template-columns:1fr}
+  .dlg .ph{min-height:0;aspect-ratio:4/3}
+  .search{flex:1;min-width:0}
+  .tools{width:100%}
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .card .body{padding:10px 12px 12px}
+  .card h3{font-size:15px}
+  .card .meta{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<header>
-<h1>Ahmed Ashraf</h1>
-<div class="subtitle">Textile, Home & Decorative Design</div>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#">بلدي <span>تكس</span></a>
+    <nav aria-label="القائمة">
+      <a href="#catalog">الكتالوج</a>
+      <a href="#brands">علاماتنا</a>
+      <a href="#about">عن الشركة</a>
+      <a href="#contact">تواصل معانا</a>
+    </nav>
+    <a class="btn primary" id="topOrder" href="#contact">اطلب دلوقتي</a>
+  </div>
 </header>
+
 <main>
-<h2>Selected Work</h2>
-<div class="grid">
-<div class="card"><h3>Bedding Designs</h3><p>Bed sheets, bedding sets and coordinated bedroom concepts.</p></div>
-<div class="card"><h3>Cushion Designs</h3><p>Decorative cushion concepts, embroidery and piping details.</p></div>
-<div class="card"><h3>Embroidery</h3><p>Original embroidery motifs and textile details.</p></div>
-<div class="card"><h3>Textile Patterns</h3><p>Patterns and decorative artwork developed for fabric.</p></div>
-<div class="card"><h3>Wall Art</h3><p>Selected artwork suitable for decorative printing and interiors.</p></div>
-</div>
+  <div class="wrap hero">
+    <small>من المحلة الكبرى</small>
+    <h1>بلدي تكس للمفروشات والمنسوجات</h1>
+    <p>ملايات وأطقم سرير ومفروشات أطفال وفوط وبشاكير، بخامات قطن وتصميمات هادية تكمّل بيتك. من مصنعنا لبيتك.</p>
+    <div class="actions">
+      <a class="btn primary" href="#catalog">تصفح الكتالوج</a>
+      <a class="btn ghost" href="#contact">تواصل معانا</a>
+    </div>
+  </div>
+
+  <section id="catalog">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>الكتالوج</h2>
+        <div class="tools">
+          <div class="chips" role="group" aria-label="الأقسام" id="chips"></div>
+          <input class="search" id="search" type="search" placeholder="ابحث بالاسم أو كود الموديل…" aria-label="بحث">
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty">مفيش منتجات بالبحث ده.</p>
+    </div>
+  </section>
+
+  <section id="brands" class="brands">
+    <div class="wrap">
+      <div class="section-head"><h2>علاماتنا التجارية</h2></div>
+      <div class="brand-list">
+        <span>Episson</span><span>Modern</span><span>حرير</span><span>Printa</span><span>بلدي</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><h2>ليه بلدي تكس؟</h2></div>
+      <div class="about">
+        <div class="box"><h3>من المصنع مباشرة</h3><p>من رواد مصنّعي المفروشات في المحلة الكبرى، وبنوصل المنتج من مصنعنا لبيتك.</p></div>
+        <div class="box"><h3>خامات قطن</h3><p>قطن وبوبلين قطن مختارين بعناية عشان النعومة والتحمّل.</p></div>
+        <div class="box"><h3>تصميمات لكل أوضة</h3><p>أطقم سرير، ومفروشات أطفال بألوان مبهجة، وفوط وبشاكير بتصميم كلاسيك.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h2>عايز تطلب أو تستفسر؟</h2>
+        <p>ابعتلنا كود الموديل وهنرد عليك بالتفاصيل والأسعار.</p>
+        <div class="actions">
+          <a class="btn wa" id="waMain" target="_blank" rel="noopener">راسلنا على واتساب</a>
+          <a class="btn ghost" href="https://www.instagram.com/baladytextile/" target="_blank" rel="noopener">إنستجرام</a>
+          <a class="btn ghost" href="https://t.me/baladytextile" target="_blank" rel="noopener">تليجرام</a>
+          <a class="btn ghost" href="https://www.baladytex.com" target="_blank" rel="noopener">baladytex.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer>Ahmed Ashraf — Design Portfolio</footer>
+
+<footer>© <span id="year"></span> بلدي تكس للمفروشات والمنسوجات — المحلة الكبرى</footer>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <button class="close" id="dlgClose" aria-label="إغلاق">×</button>
+  <div class="dlg">
+    <div class="ph"><img id="dlgImg" alt=""></div>
+    <div class="info">
+      <div class="brand" id="dlgBrand" style="color:var(--warm);font-weight:700"></div>
+      <h3 id="dlgTitle"></h3>
+      <div class="row">كود الموديل: <b class="code" id="dlgCode"></b></div>
+      <p id="dlgDesc"></p>
+      <b>الطقم بيشمل:</b>
+      <ul id="dlgSet"></ul>
+      <div class="row" id="dlgMat"></div>
+      <p></p>
+      <a class="btn wa" id="dlgOrder" target="_blank" rel="noopener">اطلب الموديل ده على واتساب</a>
+    </div>
+  </div>
+</dialog>
+
+<script src="products.js"></script>
+<script>
+// ===== الإعدادات =====
+// اكتب رقم واتساب الشركة بالصيغة الدولية من غير + ولا مسافات، مثال: '201001234567'
+// لو سبته فاضي، أزرار الطلب هتفتح إنستجرام بدل واتساب.
+const WHATSAPP_NUMBER = '';
+const INSTAGRAM = 'https://www.instagram.com/baladytextile/';
+
+const CATEGORIES = { all: 'الكل', bedding: 'أطقم سرير وملايات', kids: 'مفروشات أطفال', towels: 'فوط وبشاكير' };
+const products = window.PRODUCTS || [];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+function orderLink(p) {
+  if (!WHATSAPP_NUMBER) return INSTAGRAM;
+  const msg = p ? `السلام عليكم، عايز أستفسر عن موديل ${p.name} (كود: ${p.code})` : 'السلام عليكم، عايز أستفسر عن منتجات بلدي تكس';
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+}
+
+// صورة بديلة لحد ما الصورة الحقيقية تتحط في فولدر images
+function placeholder(p) {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+    <defs><pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="28" height="28" fill="#e8eef8"/><circle cx="14" cy="14" r="2.2" fill="#c7d4ea"/></pattern></defs>
+    <rect width="400" height="500" fill="url(#d)"/>
+    <rect x="60" y="200" width="280" height="100" rx="16" fill="#fff" opacity=".92"/>
+    <text x="200" y="245" text-anchor="middle" font-family="Tahoma,Arial" font-size="22" font-weight="700" fill="#1c2a44">${esc(p.code)}</text>
+    <text x="200" y="278" text-anchor="middle" font-family="Tahoma,Arial" font-size="15" fill="#7b8499">الصورة قريبًا</text></svg>`;
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+}
+function imgTag(p, cls = '') {
+  return `<img src="${esc(p.image || '')}" alt="${esc(p.name)} - ${esc(p.code)}" loading="lazy" class="${cls}"
+    onerror="this.onerror=null;this.src=PH[${products.indexOf(p)}]">`;
+}
+window.PH = products.map(placeholder);
+
+let cat = 'all';
+function renderChips() {
+  const used = new Set(products.map(p => p.category));
+  $('chips').innerHTML = Object.entries(CATEGORIES)
+    .filter(([k]) => k === 'all' || used.has(k))
+    .map(([k, v]) => `<button class="chip" data-cat="${k}" aria-pressed="${k === cat}">${v}</button>`).join('');
+}
+function render() {
+  const q = $('search').value.trim().toLowerCase();
+  const list = products.filter(p => (cat === 'all' || p.category === cat) &&
+    (!q || [p.name, p.code, p.brand, p.description].join(' ').toLowerCase().includes(q)));
+  $('grid').innerHTML = list.map(p => `
+    <button class="card" data-i="${products.indexOf(p)}" aria-label="تفاصيل ${esc(p.name)}">
+      <div class="ph">${imgTag(p)}</div>
+      <div class="body">
+        <div class="brand">${esc(p.brand || '')}</div>
+        <h3>${esc(p.name)}</h3>
+        <div class="meta">كود: <span class="code">${esc(p.code)}</span> · ${esc(CATEGORIES[p.category] || '')}</div>
+      </div>
+    </button>`).join('');
+  $('empty').style.display = list.length ? 'none' : 'block';
+}
+
+function openProduct(p) {
+  const i = products.indexOf(p);
+  $('dlgImg').src = p.image || PH[i];
+  $('dlgImg').onerror = function () { this.onerror = null; this.src = PH[i]; };
+  $('dlgImg').alt = `${p.name} - ${p.code}`;
+  $('dlgBrand').textContent = p.brand || '';
+  $('dlgTitle').textContent = p.name;
+  $('dlgCode').textContent = p.code;
+  $('dlgDesc').textContent = p.description || '';
+  $('dlgSet').innerHTML = (p.set || []).map(s => `<li>${esc(s)}</li>`).join('');
+  $('dlgMat').textContent = p.material ? `الخامة: ${p.material}` : '';
+  $('dlgOrder').href = orderLink(p);
+  $('dlgOrder').textContent = WHATSAPP_NUMBER ? 'اطلب الموديل ده على واتساب' : 'اطلب الموديل ده على إنستجرام';
+  $('dlg').showModal();
+}
+
+$('chips').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  cat = b.dataset.cat; renderChips(); render();
+});
+$('search').addEventListener('input', render);
+$('grid').addEventListener('click', e => {
+  const c = e.target.closest('.card'); if (c) openProduct(products[c.dataset.i]);
+});
+$('dlgClose').addEventListener('click', () => $('dlg').close());
+$('dlg').addEventListener('click', e => { if (e.target === $('dlg')) $('dlg').close(); });
+
+$('waMain').href = orderLink();
+if (!WHATSAPP_NUMBER) { $('waMain').textContent = 'راسلنا على إنستجرام'; $('waMain').style.background = '#c13584'; $('dlgOrder').style.background = '#c13584'; }
+$('year').textContent = new Date().getFullYear();
+renderChips(); render();
+</script>
 </body>
 </html>
