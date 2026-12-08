@@ -1,11 +1,15 @@
 // سيرفر طبقة تحليل الذوق — Lina Home. بدون أي مكتبات خارجية (Node.js 22.13+).
 'use strict';
 const http = require('node:http');
+const fs = require('node:fs');
 const path = require('node:path');
-const { openDb } = require('./db.js');
+const { openDb, cairoDay } = require('./db.js');
 const { validateAttributes, priceBand } = require('./taxonomy.js');
 
 const MAX_BODY = 16 * 1024;
+const EVENT_TYPES = ['view', 'image_click', 'add_to_cart', 'search'];
+const TRACK_JS = path.join(__dirname, 'public', 'track.js');
+const str = (v, max) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, max) : null);
 
 class HttpError extends Error { constructor(status, body) { super(String(status)); this.status = status; this.body = body; } }
 
@@ -34,9 +38,37 @@ function publicProduct(row) {
 function createServer({ db, adminToken, shopifySecret, allowedOrigins = [] }) {
   const isAdmin = req => !!adminToken && req.headers.authorization === 'Bearer ' + adminToken;
 
+  const corsHeaders = req => {
+    const o = req.headers.origin;
+    return o && allowedOrigins.includes(o)
+      ? { 'Access-Control-Allow-Origin': o, 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', Vary: 'Origin' }
+      : {};
+  };
+
   async function handle(req, res) {
     const url = new URL(req.url, 'http://x');
     const p = url.pathname;
+
+    if (p === '/track.js' && req.method === 'GET') {
+      res.writeHead(200, { 'Content-Type': 'application/javascript; charset=utf-8', 'Cache-Control': 'public, max-age=3600' });
+      return res.end(fs.readFileSync(TRACK_JS));
+    }
+
+    if (p === '/api/events') {
+      const cors = corsHeaders(req);
+      if (req.method === 'OPTIONS') return send(res, 204, undefined, cors);
+      if (req.method !== 'POST') throw new HttpError(405, { error: 'POST فقط' });
+      const b = parseJson(await readBody(req)) || {};
+      if (b.consent !== true) return send(res, 204, undefined, cors); // من غير موافقة: مفيش تسجيل
+      if (!EVENT_TYPES.includes(b.type)) throw new HttpError(400, { error: 'type غير معروف' });
+      if (typeof b.session_id !== 'string' || !b.session_id || b.session_id.length > 64) throw new HttpError(400, { error: 'session_id مطلوب (64 حرف بحد أقصى)' });
+      const query = str(b.query, 100);
+      if (b.type === 'search' && !query) throw new HttpError(400, { error: 'query مطلوب للبحث' });
+      const now = new Date();
+      db.prepare('INSERT INTO events (type, product_code, session_id, source, campaign, query, day, ts) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
+        .run(b.type, str(b.product_code, 64), b.session_id, str(b.source, 64), str(b.campaign, 100), query, cairoDay(now), now.toISOString());
+      return send(res, 204, undefined, cors);
+    }
 
     if (req.method === 'POST' && p === '/api/products') {
       if (!isAdmin(req)) throw new HttpError(401, { error: 'غير مصرح' });
