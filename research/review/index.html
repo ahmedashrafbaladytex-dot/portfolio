@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تقييم أفكار الفريق</title>
+<meta name="claude:search" content="صفحة تقييم لأفكار فريق البحث اليومي في مصنع مفروشات: كل موديل مقترح بيظهر في كارت فيه ألوانه وتقييم الذوق وحكم الإنتاج، وصاحب الشغل يختار عجبني أو عدّل أو مرفوض ويكتب ملاحظة. شكلها زي كارتات العينات المتعلقة في معرض قماش. Review board, feedback tracker, idea rating.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: هادي وعملي، أداة شغل يومية لصاحب المصنع على الموبايل
+   IDEA: كارت العينة (hang-tag) المتعلق على توب القماش في المعرض، فوقه شريط ألوان الموديل
+   PICTURE: الكروت نفسها، وشريط القماش بألوان كل موديل
+   COLOUR and TYPE: أرضية بيضا، حبر فحمي، أخضر زيتوني غامق للتأكيد، وأحمر طوبي للرفض. Readex Pro
+   LAYOUT: عنوان صغير، عدادات في صف، فلاتر، وبعدين الكروت في عمود واحد على الموبايل واتنين على الشاشة الكبيرة */
+:root{color-scheme:light dark;--bg:light-dark(#fafaf8,#121412);--card:light-dark(#fff,#1b1e1b);--ink:light-dark(#1c1d1b,#ecebe6);--mute:light-dark(#66675f,#a3a49b);--line:light-dark(#e3e2dc,#2e322e);--acc:light-dark(#2f5d3a,#8fc29b);--acc2:light-dark(#e7f0e8,#1f3324);--warn:light-dark(#8a5a00,#e5b85c);--warn2:light-dark(#fbf1dc,#3a2f17);--no:light-dark(#a33a2a,#f08a78);--no2:light-dark(#f8e5e1,#3b211c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,48px) max(5vw,16px);max-width:1240px;margin:auto}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.1;margin:0 0 6px;text-wrap:balance;font-weight:700}
+.sub{color:var(--mute);margin:0 0 20px;max-width:62ch}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:26px;line-height:1.1}
+.stat span{font-size:13px;color:var(--mute)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.day{font-size:15px;color:var(--mute);margin:26px 0 10px;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px}
+.tag{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.cloth{height:44px;display:flex;border-bottom:1px solid var(--line)}
+.cloth i{flex:1}.cloth.none{background:repeating-linear-gradient(135deg,var(--line) 0 2px,transparent 2px 10px)}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cat{font-size:13px;color:var(--mute)}
+.name{font-size:20px;font-weight:700;margin:0;line-height:1.3}
+.desc{margin:0;font-size:15px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
+.pill{border:1px solid var(--line);border-radius:20px;padding:2px 10px;white-space:nowrap}
+.meter{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+.meter div{flex:1;height:6px;background:var(--line);border-radius:3px;overflow:hidden}.meter div i{display:block;height:100%;background:var(--acc)}
+.meter b{color:var(--ink);white-space:nowrap}
+.votes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.v{font:inherit;font-size:15px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.v[data-v=yes][aria-pressed=true]{background:var(--acc2);border-color:var(--acc);color:var(--acc);font-weight:700}
+.v[data-v=edit][aria-pressed=true]{background:var(--warn2);border-color:var(--warn);color:var(--warn);font-weight:700}
+.v[data-v=no][aria-pressed=true]{background:var(--no2);border-color:var(--no);color:var(--no);font-weight:700}
+textarea{font:inherit;font-size:16px;width:100%;min-height:64px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.save{font:inherit;min-height:44px;padding:0 20px;border-radius:10px;border:0;background:var(--acc);color:var(--bg);font-weight:500;cursor:pointer}
+.save:disabled{opacity:.45;cursor:default}
+.st{font-size:13px;color:var(--mute)}
+.dropped .name{text-decoration:line-through;text-decoration-color:var(--no)}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.notice{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:18px;color:var(--mute)}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:no-preference){.tag{transition:border-color .2s}.tag.saved{border-color:var(--acc)}}
+</style>
+</head>
+<body>
+<main class="band">
+  <h1>تقييم أفكار الفريق</h1>
+  <p class="sub">كل موديل الفريق اقترحه بيظهر هنا. اختار عجبني أو عدّل أو مرفوض، واكتب السبب في سطر. الفريق بيقرا تقييمك الصبح ويتعلم منه.</p>
+  <div class="stats" id="stats"></div>
+  <div class="filters" id="filters">
+    <button class="chip" data-f="todo" aria-pressed="true">مستني تقييمك</button>
+    <button class="chip" data-f="done" aria-pressed="false">اتقيّم</button>
+    <button class="chip" data-f="all" aria-pressed="false">الكل</button>
+  </div>
+  <div id="list"><p class="notice">بنحمّل الموديلات...</p></div>
+</main>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hexOk=h=>/^#[0-9a-fA-F]{6}$/.test(h||'');
+const V={yes:'✅ عجبني',edit:'🔁 عدّل',no:'❌ مرفوض'};
+let models=[],ratings={},filter='todo',db=null,drafts={};
+try{filter=localStorage.getItem('bt-filter')||'todo'}catch(e){}
+
+function fmtDay(d){
+  const p=String(d||'').split('-').map(Number);
+  if(p.length<3||!p[0])return esc(d);
+  const dt=new Date(p[0],p[1]-1,p[2]);
+  return dt.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'});
+}
+function stats(){
+  const live=models.filter(m=>m.status!=='dropped');
+  const c={todo:0,yes:0,edit:0,no:0};
+  live.forEach(m=>{const r=ratings[m.id];c[r?.v||'todo']++});
+  $('#stats').innerHTML=[['todo','مستني تقييمك'],['yes','عجبك'],['edit','محتاج تعديل'],['no','اترفض']]
+    .map(([k,l])=>`<div class="stat"><b>${c[k]}</b><span>${l}</span></div>`).join('');
+}
+function card(m){
+  const r=ratings[m.id]||{},d=drafts[m.id]||{v:r.v,note:r.note||''};
+  const cols=(m.colors||[]).filter(hexOk);
+  const cloth=cols.length?`<div class="cloth">${cols.map(h=>`<i style="background:${h}"></i>`).join('')}</div>`:'<div class="cloth none"></div>';
+  const t=Number(m.taste);
+  const meter=t?`<div class="meter">الذوق<div><i style="width:${Math.min(100,t/35*100)}%"></i></div><b>${t} من 35</b></div>`:'';
+  const dirty=d.v!==r.v||(d.note||'')!==(r.note||'');
+  return `<article class="tag${m.status==='dropped'?' dropped':''}" data-id="${esc(m.id)}">${cloth}<div class="body">
+    <div class="cat">${esc(m.cat)}</div>
+    <h2 class="name">${esc(m.name)}</h2>
+    <p class="desc">${esc(m.desc)}</p>
+    <div class="meta">${m.prod?`<span class="pill">الإنتاج: ${esc(m.prod)}</span>`:''}${m.status==='dropped'?'<span class="pill">الفريق شاله من التقرير</span>':''}</div>
+    ${meter}
+    <div class="votes">${Object.entries(V).map(([k,l])=>`<button class="v" data-v="${k}" aria-pressed="${d.v===k}">${l}</button>`).join('')}</div>
+    <textarea placeholder="السبب أو التعديل المطلوب (اختياري)" aria-label="ملاحظة على ${esc(m.name)}">${esc(d.note)}</textarea>
+    <div class="row"><button class="save" ${dirty&&d.v?'':'disabled'}>احفظ التقييم</button><span class="st">${r.at?'اتحفظ '+esc(new Date(r.at).toLocaleDateString('ar-EG',{day:'numeric',month:'long'})):''}</span></div>
+  </div></article>`;
+}
+function render(){
+  stats();
+  document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));
+  let list=models.filter(m=>filter==='all'||(filter==='todo'?!ratings[m.id]&&m.status!=='dropped':!!ratings[m.id]));
+  if(!models.length){$('#list').innerHTML='<p class="notice">لسه مفيش موديلات. أول ما الفريق يخلص تقرير الصبح هتظهر هنا.</p>';return}
+  if(!list.length){$('#list').innerHTML=`<p class="notice">${filter==='todo'?'خلّصت كل التقييمات. تسلم إيدك.':'مفيش حاجة هنا لسه.'}</p>`;return}
+  list.sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(Number(b.taste)||0)-(Number(a.taste)||0));
+  const days=[...new Set(list.map(m=>m.date))];
+  $('#list').innerHTML=days.map(d=>`<h3 class="day">${fmtDay(d)}</h3><div class="grid">${list.filter(m=>m.date===d).map(card).join('')}</div>`).join('');
+}
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filter=b.dataset.f;try{localStorage.setItem('bt-filter',filter)}catch(e){}render()});
+$('#list').addEventListener('click',async e=>{
+  const art=e.target.closest('.tag');if(!art)return;const id=art.dataset.id;
+  const r=ratings[id]||{};drafts[id]=drafts[id]||{v:r.v,note:r.note||''};
+  const vb=e.target.closest('.v');
+  if(vb){drafts[id].v=vb.dataset.v;drafts[id].note=art.querySelector('textarea').value;art.outerHTML=card(models.find(m=>m.id===id));return}
+  const sb=e.target.closest('.save');
+  if(sb&&db){
+    sb.disabled=true;const st=art.querySelector('.st');st.textContent='بنحفظ...';
+    const d={v:drafts[id].v,note:art.querySelector('textarea').value.trim().slice(0,600),at:new Date().toISOString()};
+    try{await db.doc('ratings/'+id).set(d);delete drafts[id];st.textContent='اتحفظ';art.classList.add('saved')}
+    catch(err){sb.disabled=false;st.textContent='ماتحفظش. جرّب تاني.'}
+  }
+});
+$('#list').addEventListener('input',e=>{
+  if(e.target.tagName!=='TEXTAREA')return;const art=e.target.closest('.tag'),id=art.dataset.id,r=ratings[id]||{};
+  drafts[id]=drafts[id]||{v:r.v,note:r.note||''};drafts[id].note=e.target.value;
+  art.querySelector('.save').disabled=!(drafts[id].v)||(drafts[id].v===r.v&&drafts[id].note===(r.note||''));
+});
+(async()=>{
+  const timer=setTimeout(()=>{if(!models.length)$('#list').innerHTML='<p class="notice">التحميل واخد وقت. اتأكد إنك مسجل دخول في Claude، أو افتح الصفحة تاني.</p>'},10000);
+  db=await window.claude?.use?.('db');
+  if(!db){clearTimeout(timer);$('#list').innerHTML='<p class="notice">الصفحة مش قادرة توصل لقاعدة البيانات. افتحها من حسابك على Claude.</p>';return}
+  db.collection('models').onSnapshot(s=>{clearTimeout(timer);models=s.docs.map(d=>({id:d.id,...d.data()}));render()},()=>{clearTimeout(timer);$('#list').innerHTML='<p class="notice">حصلت مشكلة في تحميل الموديلات.</p>'});
+  db.collection('ratings').onSnapshot(s=>{ratings={};s.docs.forEach(d=>ratings[d.id]=d.data());render()},()=>{});
+})();
+}
+</script>
+</body>
+</html>
