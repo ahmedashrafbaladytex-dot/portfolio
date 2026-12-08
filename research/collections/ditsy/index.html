@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>طقم جنينة صغيرة</title>
+<meta name="claude:search" content="معاينة طقم مفروشات كامل مبني على طباعة ورد صغير بسبع ألوان: كفر مطبوع بوش وضهر كاروه، وكوفرتتين نسيج جاكار بلونين، وخدادية مطرزة وخدادية أبليك. تختار اللون من فوق والقطع كلها بتتغير. Bedding set mock-up, colourway selector, ditsy floral print collection.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: هادي وأنيق، كتالوج طقم لصاحب مصنع
+   IDEA: بروفة الطقم على ترابيزة العينات: كل القطع جنب بعض وبتتغير مع اللون
+   PICTURE: القطع نفسها مرسومة بالقماش الحقيقي من صورة الطباعة
+   COLOUR and TYPE: أرضية الصفحة بتاخد درجة فاتحة من لون الطقم المختار. Readex Pro
+   LAYOUT: عنوان، صف ألوان، وبعدين شبكة القطع، وبعدها المواصفات */
+:root{color-scheme:light dark;--bg:light-dark(#f8f6f1,#151513);--card:light-dark(#fff,#1e1f1c);--ink:light-dark(#1e1d1b,#ecebe5);--mute:light-dark(#696860,#a4a39a);--line:light-dark(#e4e0d7,#31322e);--g:#ECD0C8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+.band{padding:clamp(22px,4vw,52px) max(5vw,16px);max-width:1240px;margin:auto}
+.hero{background:linear-gradient(180deg,color-mix(in srgb,var(--g) 38%,var(--bg)),var(--bg));transition:background .4s}
+h1{font-size:clamp(30px,5.5vw,46px);line-height:1.1;margin:0 0 8px;text-wrap:balance}
+.lead{max-width:66ch;color:var(--mute);margin:0 0 16px}
+.ways{display:flex;flex-wrap:wrap;gap:8px}
+.way{font:inherit;font-size:15px;min-height:44px;padding:0 14px 0 8px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.way i{width:26px;height:26px;border-radius:50%;background-size:cover;border:1px solid #0002}
+.way[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.way small{font-size:12px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.card.wide{grid-column:span 2}
+.card svg{display:block;width:100%;height:auto;border-radius:8px}
+.card h3{margin:0;font-size:17px}.card p{margin:0;font-size:14px;color:var(--mute)}
+.tag{align-self:flex-start;font-size:12px;border:1px solid var(--line);border-radius:12px;padding:1px 9px;color:var(--mute)}
+h2{font-size:clamp(22px,3.6vw,30px);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);font-size:15px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}th{font-weight:500;color:var(--mute);font-size:14px}
+.hex{direction:ltr;display:inline-block;white-space:nowrap}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:14px}
+.note ul{margin:6px 0 0;padding-inline-start:20px}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media(max-width:620px){.card.wide{grid-column:auto}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-size:13px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="band">
+  <h1>طقم «جنينة صغيرة»</h1>
+  <p class="lead">الطقم كله مبني على الطباعة اللي هنستخدمها: الكفر مطبوع وضهره كاروه، وجنبه كوفرتة نسيج بلونين بروح الطباعة، وخداديات مطرزة وأبليك. اختار اللون وكل القطع هتتغير معاه.</p>
+  <div class="ways" id="ways"></div>
+</div></header>
+<main>
+<section class="band"><div class="grid" id="grid"></div></section>
+<section class="band">
+  <h2>مواصفات الطقم: <span id="wname"></span></h2>
+  <table class="stack"><thead><tr><th>القطعة</th><th>الخامة والتنفيذ</th><th>الألوان</th></tr></thead><tbody id="spec"></tbody></table>
+  <div class="note"><b>قبل الإنتاج</b><ul>
+    <li>الطباعة ملتي، فهتتعمل برة (ريأكتيف أو بيجمنت على القطن). أكواد الألوان مأخوذة من صورة الرسمة، ولازم تتطابق على كارتة ألوان.</li>
+    <li>الكوفرتة: التكرار مبدئي لحد ما مواصفات النول توصل. والشراشيب بتطلع من النول.</li>
+    <li>الأبليك بيتقص على ماكينة الليزر في المصنع. عينة واحدة توضح هل الساتان 3 مم بيغطي حرف القطن.</li>
+    <li>الخيط الكريمي بيضعف على الأرضيات الغامقة (كافيه، وبدي، وزيتوني)، فعلى الأرضيات دي التطريز بيتعمل بالأوف وايت بدل الكريمي.</li>
+    <li>لو الرسمة متشرية من موقع تصميمات، لازم نتأكد إن الرخصة بتسمح بالطباعة على منتجات للبيع.</li>
+  </ul></div>
+</section>
+</main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <pattern id="ging" width="60" height="26" patternUnits="userSpaceOnUse"><image href="gingham.jpg" width="60" height="26" preserveAspectRatio="none"/></pattern>
+  <pattern id="pr" width="36" height="58" patternUnits="userSpaceOnUse"><image id="prImg" href="cashmere.jpg" width="36" height="58" preserveAspectRatio="none"/></pattern>
+  <pattern id="chk" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" id="c0"/><rect width="2.5" height="5" id="c1" opacity=".55"/><rect width="5" height="2.5" id="c2" opacity=".55"/></pattern>
+  <pattern id="jq" width="12" height="14" patternUnits="userSpaceOnUse"><rect width="12" height="14" id="j0"/><g id="j1"></g></pattern>
+</defs></svg>
+<script>
+{
+const W=[
+ {k:'kafe',n:'كافيه',g:'#D0C0B0',dark:true},{k:'offwhite',n:'أوف وايت',g:'#F5EDDD'},{k:'powder',n:'بدي',g:'#D8B8A8',dark:true},
+ {k:'cashmere',n:'كشمير',g:'#ECD0C8'},{k:'olive',n:'زيتوني',g:'#ACB49C',dark:true},{k:'mint',n:'منت',g:'#D0D8BC'},{k:'grey',n:'رصاصي',g:'#BCC0CC'}];
+const CREAM='#F3E2B0',PEACH='#E5B9A0',SAGE='#8E9B78',INK='#5A4E44',IVORY='#F5EDDD';
+const mix=(a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));const A=p(a),B=p(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('').toUpperCase()};
+const flower=(x,y,r,fill,stroke)=>`<g transform="translate(${x} ${y})">${[0,72,144,216,288].map(a=>`<ellipse cx="0" cy="${-r*.55}" rx="${r*.32}" ry="${r*.5}" transform="rotate(${a})" fill="${fill}"${stroke?` stroke="${stroke}" stroke-width="${r*.06}"`:''}/>`).join('')}<circle r="${r*.18}" fill="${PEACH}"/></g>`;
+const leaf=(x,y,s,rot)=>`<ellipse cx="${x}" cy="${y}" rx="${s*.28}" ry="${s*.7}" transform="rotate(${rot} ${x} ${y})" fill="${SAGE}"/>`;
+const fly=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="-.9" cy="-.5" rx=".9" ry="1.1" fill="${PEACH}" transform="rotate(-25 -.9 -.5)"/><ellipse cx=".9" cy="-.5" rx=".9" ry="1.1" fill="${PEACH}" transform="rotate(25 .9 -.5)"/><ellipse cx="-.7" cy=".9" rx=".6" ry=".7" fill="${PEACH}"/><ellipse cx=".7" cy=".9" rx=".6" ry=".7" fill="${PEACH}"/><path d="M0 -1.4V1.6" stroke="${INK}" stroke-width=".18"/></g>`;
+let cur=W[3];try{cur=W.find(w=>w.k===localStorage.getItem('dg-way'))||cur}catch(e){}
+const bed=(fill,extra='')=>`<svg viewBox="-6 -6 252 282"><rect x="2" y="2" width="240" height="260" rx="2" fill="#0000001a"/><rect width="240" height="260" rx="2" fill="${fill}" stroke="#0002" stroke-width=".6"/>${extra}</svg>`;
+const fringe=c=>`<g stroke="${c}" stroke-width=".5">${Array.from({length:60},(_,i)=>`<path d="M${2+i*4} 260v7"/>`).join('')}</g>`;
+function draw(){
+  const g=cur.g,deep=mix(g,'#4A4038',.28),thread=cur.dark?IVORY:CREAM,light=mix(g,'#FFFFFF',.55);
+  document.documentElement.style.setProperty('--g',g);
+  document.getElementById('prImg').setAttribute('href',cur.k+'.jpg');
+  document.getElementById('c0').setAttribute('fill',IVORY);document.getElementById('c1').setAttribute('fill',deep);document.getElementById('c2').setAttribute('fill',deep);
+  document.getElementById('j0').setAttribute('fill',g);
+  document.getElementById('j1').innerHTML=flower(3,3.5,2.6,light)+flower(9,10.5,2.6,light);
+  document.getElementById('ways').innerHTML=W.map(w=>`<button class="way" data-k="${w.k}" aria-pressed="${w===cur}"><i style="background-image:url(${w.k}.jpg)"></i>${w.n}</button>`).join('');
+  document.getElementById('wname').textContent=cur.n;
+  const band=(w,y,s)=>{let o='';for(let x=5;x<w;x+=10){o+=flower(x,y,s*2,thread);o+=leaf(x+3.6,y-1.6,s*1.6,40)+leaf(x+3.6,y+1.6,s*1.6,140)}return o};
+  const C=[
+   {t:'كوفرتة نسيج 1: كاروه النول',tag:'نسيج، لونين، شراشيب من النول',p:`مربعات 2.5 سم بلون ${cur.n} الغامق على أوف وايت. نفس روح الكاروه اللي في ضهر الكفر، بس منسوج.`,svg:bed('url(#chk)',fringe(deep))},
+   {t:'كوفرتة نسيج 2: ورد الجنينة جاكار',tag:'جاكار لون في لون، لونين',p:'وردة الطباعة بخمس بتلات، 5 سم، متكررة بنص نقلة 12×14 سم على أرضية '+cur.n+'.',svg:bed('url(#jq)',fringe(mix(g,'#000',.12)))},
+   {t:'كفر اللحاف: الوش',tag:'مطبوع برة',p:'الطباعة A بلون '+cur.n+'.',svg:bed('url(#pr)')},
+   {t:'كفر اللحاف: الضهر',tag:'مطبوع برة',p:'كاروه B، فالكفر بيتقلب على الوشين.',svg:bed('url(#ging)')},
+   {t:'أكياس المخدات 50×70',tag:'مطبوع + فلانش',p:'واحد مطبوع وواحد كاروه، وفلانش أكسفورد 4 سم سادة بلون الأرضية.',svg:`<svg viewBox="-2 -2 124 64"><rect width="56" height="40" x="2" y="10" fill="${g}"/><rect width="48" height="32" x="6" y="14" fill="url(#pr)"/><rect width="56" height="40" x="62" y="10" fill="${g}"/><rect width="48" height="32" x="66" y="14" fill="url(#ging)"/></svg>`},
+   {t:'خدادية مطرزة 45×45',tag:'تطريز Feiya، 4 ألوان من 8',p:`سادة بلون ${cur.n}. شريط 7 سم: وردة 40 مم ساتان ${cur.dark?'أوف وايت':'كريمي'}، وورقتين Sage، وفراشة 36 مم كل 100 مم. ماكينة الـ 40.`,svg:`<svg viewBox="0 0 45 45"><rect width="45" height="45" fill="${g}"/><path d="M0 19H45M0 26H45" stroke="${thread}" stroke-width=".25"/>${band(45,22.5,1)}${fly(40,22.5,1.15).replace('translate(40','translate(40')}</svg>`},
+   {t:'خدادية أبليك 45×45',tag:'ليزر في المصنع + Feiya',p:'3 ورود 7 سم مقصوصة بالليزر من قماش الطباعة نفسه، وحواليها ساتان 3 مم، وفي النص دايرة خوخي. وعليها كشكشة 4 سم.',svg:`<svg viewBox="-4 -4 53 53"><rect x="-3" y="-3" width="51" height="51" rx="2" fill="${mix(g,'#FFFFFF',.3)}"/><rect width="45" height="45" fill="${g}"/>${[[13,15],[31,22.5],[15,32]].map(([x,y])=>flower(x,y,6.4,'url(#pr)',thread)).join('')}</svg>`}
+  ];
+  document.getElementById('grid').innerHTML=C.map((c,i)=>`<div class="card">${c.svg}<span class="tag">${c.tag}</span><h3>${c.t}</h3><p>${c.p}</p></div>`).join('');
+  const hx=h=>`<span class="hex">${h}</span>`;
+  document.getElementById('spec').innerHTML=[
+   ['كوفرتة 1 (كاروه)','نسيج قطن، مربعات 2.5 سم (مبدئي)، وشراشيب من النول',`${hx(deep)} + ${hx(IVORY)}`],
+   ['كوفرتة 2 (جاكار)','جاكار قطن، وردة 5 سم بنص نقلة 12×14 سم (مبدئي)',`${hx(g)} + ${hx(light)}`],
+   ['كفر اللحاف','وش: طباعة A. ضهر: كاروه B. بيركال أو رانفورس قطن',`أرضية ${hx(g)}، والكاروه ${hx('#A8B0C0')}`],
+   ['الملاية','سادة بلون الأرضية، أو مطبوعة A',hx(g)],
+   ['أكياس المخدات','مطبوع وكاروه، وفلانش 4 سم سادة',hx(g)],
+   ['خدادية مطرزة','قماش سادة، تطريز Feiya على ماكينة الـ 40',`${hx(thread)} ${hx(PEACH)} ${hx(SAGE)} ${hx(INK)}`],
+   ['خدادية أبليك','قص ليزر من قماش A، وساتان 3 مم، وكشكشة 4 سم',`${hx(thread)} ${hx(PEACH)}`]
+  ].map(r=>`<tr><td data-l="القطعة"><b>${r[0]}</b></td><td data-l="التنفيذ">${r[1]}</td><td data-l="الألوان">${r[2]}</td></tr>`).join('');
+}
+document.getElementById('ways').addEventListener('click',e=>{const b=e.target.closest('.way');if(!b)return;cur=W.find(w=>w.k===b.dataset.k);try{localStorage.setItem('dg-way',cur.k)}catch(e){}draw()});
+draw();
+}
+</script>
+</body>
+</html>
