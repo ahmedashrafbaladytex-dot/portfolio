@@ -1,6 +1,7 @@
 // سيرفر طبقة تحليل الذوق — Lina Home. بدون أي مكتبات خارجية (Node.js 22.13+).
 'use strict';
 const http = require('node:http');
+const crypto = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const { openDb, cairoDay } = require('./db.js');
@@ -37,6 +38,34 @@ function publicProduct(row) {
 
 function createServer({ db, adminToken, shopifySecret, allowedOrigins = [] }) {
   const isAdmin = req => !!adminToken && req.headers.authorization === 'Bearer ' + adminToken;
+
+  function verifyShopify(raw, header) {
+    if (!shopifySecret || typeof header !== 'string' || !header) return false;
+    const expected = crypto.createHmac('sha256', shopifySecret).update(raw).digest();
+    const given = Buffer.from(header, 'base64');
+    return given.length === expected.length && crypto.timingSafeEqual(given, expected);
+  }
+
+  // بنحفظ أرقام الأوردر بس. اسم الزبونة وتليفونها وعنوانها مش بيتسجلوا أبدًا.
+  function saveShopifyOrder(o) {
+    const lines = o && Array.isArray(o.line_items) ? o.line_items : null;
+    const created = o && new Date(o.created_at);
+    if (!o || o.id == null || !lines || !lines.length || !created || isNaN(created)) throw new HttpError(400, { error: 'أوردر ناقص' });
+    const shopifyId = String(o.id);
+    if (db.prepare('SELECT 1 FROM orders WHERE shopify_id = ?').get(shopifyId)) return; // Shopify بيعيد الإرسال
+    const gateways = Array.isArray(o.payment_gateway_names) ? o.payment_gateway_names.join(' ') : '';
+    const payment = /cash|cod|الدفع عند الاستلام/i.test(gateways) ? 'cod' : 'online';
+    let source = null;
+    try { source = str(new URL(o.landing_site || '/', 'http://x').searchParams.get('utm_source'), 64); } catch {}
+    db.exec('BEGIN');
+    try {
+      const { lastInsertRowid } = db.prepare('INSERT INTO orders (shopify_id, day, total, payment, source) VALUES (?, ?, ?, ?, ?)')
+        .run(shopifyId, cairoDay(created), Number(o.total_price) || 0, payment, source);
+      const ins = db.prepare('INSERT INTO order_lines (order_id, product_code, qty, price) VALUES (?, ?, ?, ?)');
+      for (const l of lines) ins.run(lastInsertRowid, String(l.sku || ''), Number(l.quantity) || 0, Number(l.price) || 0);
+      db.exec('COMMIT');
+    } catch (e) { db.exec('ROLLBACK'); throw e; }
+  }
 
   const corsHeaders = req => {
     const o = req.headers.origin;
@@ -84,6 +113,13 @@ function createServer({ db, adminToken, shopifySecret, allowedOrigins = [] }) {
         ON CONFLICT(code) DO UPDATE SET factory_code=excluded.factory_code, name=excluded.name, price=excluded.price, attrs=excluded.attrs`)
         .run(b.code.trim(), b.factory_code.trim(), b.name.trim(), b.price, JSON.stringify(b.attrs));
       return send(res, 201, publicProduct(db.prepare('SELECT * FROM products WHERE code = ?').get(b.code.trim())));
+    }
+
+    if (req.method === 'POST' && p === '/webhooks/shopify/orders') {
+      const raw = await readBody(req);
+      if (!verifyShopify(raw, req.headers['x-shopify-hmac-sha256'])) throw new HttpError(401, { error: 'توقيع غير صالح' });
+      saveShopifyOrder(parseJson(raw));
+      return send(res, 200, { ok: true });
     }
 
     const m = p.match(/^\/api\/products\/([^/]+)$/);
