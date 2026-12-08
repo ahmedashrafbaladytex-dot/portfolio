@@ -9,3 +9,6 @@
 
 ## نظام الطلبات
 نظام طلبات العملاء الخاص بالمصنع موجود في فولدر [`orders-system/`](orders-system/README.md).
+
+## Lina Home – طبقة تحليل الذوق
+سيرفر تحليل المشاهدات والأوردرات وتقرير الاتجاهات الأسبوعي للبراند موجود في فولدر [`insights/`](insights/README.md). التصميم الكامل في [`docs/superpowers/specs/`](docs/superpowers/specs/2026-12-08-retail-brand-trends-design.md).
