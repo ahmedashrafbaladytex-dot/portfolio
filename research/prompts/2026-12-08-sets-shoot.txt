@@ -50,10 +50,10 @@ Negative (للطقم A): printed fabric, central medallion, large motifs, more t
 قبل ما تبدأ: ارفع صورة الكاروه الكافيه (research/coverlets/gingham-kafe.jpg)، وقوله إن ده قماش الملاية والكفر.
 
 1) الصورة الرئيسية – زاوية 3/4، 4:5
-Photorealistic catalogue photo, three-quarter view from the foot corner of a king bed. On top: a woven cotton jacquard bedspread 240x260 cm in 3 colours, warm stone ground (#E3DACB), small wheat sprigs about 13 cm tall in milk white (#F7F3EA) with deeper beige stems (#A8957A), scattered in a half-drop repeat so no straight rows show. Under it the sheet, duvet cover and pillowcases are printed cotton in the attached café-beige and white gingham check (beige #D0C0B0 on white, no flowers), the same warm tone as the bedspread so the whole bed reads as one colour family; the duvet top fold is turned over the bedspread. In front, one white 50x50 cm cushion in Oxford style: a stitched line all around leaves a flat 5 cm border frame; inside the frame, one embroidered wheat sprig about 12 cm tall placed diagonally in the lower corner, the same wheat shape as in the bedspread weave, stem in fine triple-run line (#A8957A), grains in small satin stitches (#E3DACB). 4:5 vertical.
+Photorealistic catalogue photo, three-quarter view from the foot corner of a king bed. On top: a woven cotton jacquard bedspread 240x260 cm in 3 colours, warm stone ground (#E3DACB), small wheat sprigs about 13 cm tall in milk white (#F7F3EA) with deeper beige stems (#A8957A), scattered in a half-drop repeat so no straight rows show. Under it the sheet, duvet cover and pillowcases are printed cotton in the attached café-beige and white gingham check (beige #D0C0B0 on white, no flowers), the same warm tone as the bedspread so the whole bed reads as one colour family; the duvet top fold is turned over the bedspread. In front, two 50x50 cm cushions in Oxford style, each with a stitched line all around leaving a flat 5 cm border frame: one in plain off-white cotton (#F5EDDD, the same tone as the gingham ground), one in the same café gingham. In the upper corner inside each frame, a small embroidered wheat bouquet about 13 cm: one main wheat ear with the same shape as in the bedspread weave, two smaller ears angled to each side, three fine grass blades and a tiny tie at the base; stems, blades and tie in fine triple-run line (#A8957A), grains in small satin stitches, stone (#E3DACB) on the off-white cushion and milk white (#F7F3EA) on the gingham one. 4:5 vertical.
 
 2) من فوق – فلات لاي، 1:1
-Same set, same room. Top-down view directly above the bed: the wheat jacquard across the lower two thirds, the café gingham duvet fold and pillows at the top, the framed white cushion with the corner wheat sprig placed in front. Square 1:1.
+Same set, same room. Top-down view directly above the bed: the wheat jacquard across the lower two thirds, the café gingham duvet fold and pillows at the top, the two framed cushions with the corner wheat bouquet placed in front. Square 1:1.
 
 3) زاوية جانبية مستوى العين، 16:9
 Same set, same room. Eye-level side view, the bedspread hanging to the floor in soft folds, side light showing the woven wheat texture, the gingham sheet edge visible under it. Wide 16:9.
@@ -62,18 +62,18 @@ Same set, same room. Eye-level side view, the bedspread hanging to the floor in 
 Same set. Extreme close-up of the jacquard: one woven wheat sprig, white grains and beige stem woven into the stone ground, real yarn interlacing visible, raking light.
 
 5) ماكرو الخدادية، 4:5
-Same set. Close-up of the cushion corner: the crisp 5 cm flat flange with a neat straight stitched line, and just inside it the 12 cm embroidered wheat sprig, fine triple-run stem and small glossy satin grains, flat tight industrial stitches on matte white cotton, the gingham pillow blurred behind.
+Same set. Close-up of the upper corner of the off-white cushion: the crisp 5 cm flat flange with a neat straight stitched line, and just inside it the 13 cm embroidered wheat bouquet, fine triple-run stems and blades, small glossy satin grains in stone, tiny tie at the base, flat tight industrial stitches on matte cotton, the gingham cushion blurred behind.
 
 6) الكاروه جنب النسيج، 4:5
 Same set. Close-up where the café gingham duvet fold meets the wheat jacquard bedspread, showing they are the same warm tone, natural light.
 
 7) ستوري، 9:16
-Same set, same room. Vertical shot from beside the bed at a low angle, morning light across the gingham pillows, a ceramic cup on the oak bedside table, focus on the framed wheat cushion. 9:16.
+Same set, same room. Vertical shot from beside the bed at a low angle, morning light across the gingham pillows, a ceramic cup on the oak bedside table, focus on the two framed wheat-bouquet cushions. 9:16.
 
 8) الطقم متطبق، 1:1
-Same set. Folded stack on a pale oak bench: bedspread folded to show the wheat pattern, café gingham duvet cover and sheet folded on top, the framed wheat cushion leaning on it. Square 1:1.
+Same set. Folded stack on a pale oak bench: bedspread folded to show the wheat pattern, café gingham duvet cover and sheet folded on top, the off-white framed wheat-bouquet cushion leaning on it. Square 1:1.
 
-Negative (للطقم B): floral print, ditsy print, bold or high-contrast check, red or blue gingham, wheat pattern in straight rows, large sprigs, central medallion, embroidery in the middle of the cushion, ruffles, polyester sheen, hand embroidery, crowded styling, cartoon, text, logo.
+Negative (للطقم B): floral print, ditsy print, bold or high-contrast check, red or blue gingham, wheat pattern in straight rows, large sprigs, central medallion, embroidery in the middle of the cushion, single lonely wheat ear, bright thread colours, ruffles, polyester sheen, hand embroidery, crowded styling, cartoon, text, logo.
 
 ################################################################
 الطقم C – تموّج النيل (ط3 + ط4: كوفرتة + ملاية مطبوعة منت + خداديات مطرزة وأبليك)
