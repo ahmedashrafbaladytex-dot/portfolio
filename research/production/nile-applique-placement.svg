@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750mm" height="550mm" viewBox="0 0 750 550">
+<title>خدادية أبليك تموّج النيل – صافي 750×550 مم – أماكن المعينات</title>
+<rect x="0" y="0" width="750" height="550" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M375 0V550M0 275H750" stroke="#999" stroke-width="0.3" stroke-dasharray="4 4"/>
+<path d="M280 250 L305 275 L280 300 L255 275Z" fill="none" stroke="#C00" stroke-width="0.3"/><path d="M375 250 L400 275 L375 300 L350 275Z" fill="none" stroke="#C00" stroke-width="0.3"/><path d="M470 250 L495 275 L470 300 L445 275Z" fill="none" stroke="#C00" stroke-width="0.3"/>
+<text x="10" y="540" font-size="9" font-family="sans-serif">3 معينات، القطر 50 مم، المسافة بين المراكز 95 مم، في نص الخدادية. الخط الأحمر = خط Placement وخط القص.</text>
+</svg>
