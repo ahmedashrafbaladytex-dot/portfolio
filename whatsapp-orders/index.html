@@ -337,7 +337,7 @@ function parseText(raw,defs){
     if(loc.dest)sc.dest=loc.dest;
     if(!items.length){
       const one=text.replace(/\s+/g,' ');
-      const why=SHORT_RE.test(one)&&one.length<40?'رد قصير / تأكيد':SHIP_RE.test(one)?'شحن ومتابعة':loc.cust?'بيانات عميل بدون بنود':'بدون بنود واضحة';
+      const why=SHIP_RE.test(one)?'شحن ومتابعة':SHORT_RE.test(one)&&one.length<40?'رد قصير / تأكيد':loc.cust?'بيانات عميل بدون بنود':'بدون بنود واضحة';
       noise.push({id:++uid,date:msg.date,time:msg.time,sender:msg.sender,text,why});continue}
     const isEdit=EDIT_RE.test(text);
     for(const it of items){
