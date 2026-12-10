@@ -144,20 +144,20 @@ const wheat=(f,sc)=>`<g transform="scale(${sc})"><path d="M0 7 C .6 2 .4 -2 0 -6
 const bouquet=f=>`<g stroke-linecap="round" fill="none" stroke="#A8957A" stroke-width=".3"><path d="M0 8 C -1.5 3 -4 0 -7.5 -1.5"/><path d="M0 8 C 1.8 4 4.5 2 8 1.5"/><path d="M0 8 C -.8 5 -2.2 3.5 -4.2 2.8"/></g><g transform="translate(0 7) rotate(-30) translate(0 -7)">${wheat(f,.8)}</g><g transform="translate(0 7) rotate(30) translate(0 -7)">${wheat(f,.75)}</g>${wheat(f,1)}<path d="M-1.6 6.6 Q0 7.6 1.6 6.6" stroke="#A8957A" stroke-width=".45" fill="none"/>`;
 const cush=(bg,f,th)=>`<svg viewBox="0 0 75 55"><rect width="75" height="55" fill="${bg}"/><rect x="5" y="5" width="65" height="45" fill="none" stroke="${th}" stroke-width=".3"/><g transform="translate(61 15) rotate(40) scale(.95)">${bouquet(f)}</g></svg>`;
 const SETS={
- A:{f:'ط1: كوفرتة نسيج + طقم ملاية مطرز + خداديات مطرزة',why:'الكوفرتة لون في لون، والتطريز بيكرر الموتيف بنفس الهدوء.',p:[
-  ['قلبة الملاية وكيس المخدة','بيركال أبيض، شريط 7 سم: نجمة 40 مم كل 100 مم (4 في تكرار الـ 400 مم على ماكينة الـ 40)، ساتان + خطين Triple Run. لونين من 8',
+ A:{f:'ط1: كوفرتة نسيج + ملاية مطرزة + 2 خدادية مطرزة',why:'الكوفرتة لون في لون، والتطريز بيكرر الموتيف بنفس الهدوء.',p:[
+  ['قلبة الملاية','بيركال أبيض، شريط 7 سم: نجمة 40 مم كل 100 مم (4 في تكرار الـ 400 مم على ماكينة الـ 40)، ساتان + خطين Triple Run. لونين من 8',
    '<svg viewBox="0 0 60 16"><rect width="60" height="16" fill="#fff"/><path d="M0 4.5H60M0 11.5H60" stroke="#B9A88E" stroke-width=".35"/><g fill="#DCCFB9">'+[5,15,25,35,45,55].map(x=>'<use href="#star8" transform="translate('+x+' 8) scale(1.45)"/>').join('')+'</g></svg>'],
-  ['خدادية 75×55','عاجي، صافي 75 عرض × 55 ارتفاع. 3 نجوم 46 مم جنب بعض في النص جوه مستطيل Run رفيع. لونين',
+  ['2 خدادية 75×55','عاجي، صافي 75 عرض × 55 ارتفاع. 3 نجوم 46 مم جنب بعض في النص جوه مستطيل Run رفيع. لونين',
    '<svg viewBox="0 0 75 55"><rect width="75" height="55" fill="#EFE9DD"/><rect x="19" y="19" width="37" height="17" fill="none" stroke="#B9A88E" stroke-width=".3"/><g fill="#DCCFB9">'+[28,37.5,47].map(x=>'<use href="#star8" transform="translate('+x+' 27.5) scale(1.65)"/>').join('')+'</g></svg>']]},
- B:{f:'ط5: كوفرتة نسيج + ملاية وكفر كاروه بنفس لون النسيج + خدادية ببرواز ومطرزة في الركن',why:'الكاروه بنفس لون النسيج بيهدّي الطقم في لون واحد، وتطريز السنابل على الخدادية بينقل موتيف الكوفرتة، والبرواز 5 سم بيديها تشطيب فندقي.',p:[
-  ['الملاية وكفر اللحاف: كاروه','رسمة الكاروه B بتاعة مجموعة «جنينة صغيرة» نفسها (من غير الورد)، متلونة كافيه على أرضية أوف وايت. مطبوع برة',
+ B:{f:'ط5: كوفرتة نسيج + ملاية كاروه بنفس لون النسيج + 2 خدادية ببرواز ومطرزة في الركن',why:'الكاروه بنفس لون النسيج بيهدّي الطقم في لون واحد، وتطريز السنابل على الخدادية بينقل موتيف الكوفرتة، والبرواز 5 سم بيديها تشطيب فندقي.',p:[
+  ['الملاية: كاروه','رسمة الكاروه B بتاعة مجموعة «جنينة صغيرة» نفسها (من غير الورد)، متلونة كافيه على أرضية أوف وايت. مطبوع برة',
    '<svg viewBox="0 0 40 24"><rect width="40" height="24" fill="url(#gK)"/></svg>'],
-  ['خدادية 75×55، الاختيار 1: أوف وايت سادة','صافي 75 عرض × 55 ارتفاع. نفس لون أرضية الكاروه. برواز 5 سم (الداخل 65×45) متخيط على السنجر بخيط قطن بنفس لون الخدادية، فمش بارز، وفي الركن اللي فوق باقة سنابل حوالي 13 سم. لونين من النسيج',
+  ['2 خدادية 75×55، الاختيار 1: أوف وايت سادة','صافي 75 عرض × 55 ارتفاع. نفس لون أرضية الكاروه. برواز 5 سم (الداخل 65×45) متخيط على السنجر بخيط قطن بنفس لون الخدادية، فمش بارز، وفي الركن اللي فوق باقة سنابل حوالي 13 سم. لونين من النسيج',
    cush('#F5EDDD','#E3DACB','#E2D7C2')],
-  ['خدادية 75×55، الاختيار 2: كاروه','من نفس قماش الملاية. برواز 5 سم ونفس الباقة، والحبوب باللبني عشان تبان على الكاروه. 3 ألوان من النسيج',
+  ['2 خدادية 75×55، الاختيار 2: كاروه','من نفس قماش الملاية. برواز 5 سم ونفس الباقة، والحبوب باللبني عشان تبان على الكاروه. 3 ألوان من النسيج',
    cush('url(#gK)','#F7F3EA','#E2D7C2')]]},
- C:{f:'ط3 + ط4: كوفرتة نسيج + ملاية مطبوعة (قماش جنينة صغيرة) + خداديات مطرزة، وواحدة بأبليك من قماش الملاية',why:'الكوفرتة الملونة شايلة الطقم، والأبليك بيربط الخدادية بالملاية لأنه من نفس القماش.',p:[
-  ['الملاية المطبوعة: قماش «جنينة صغيرة»','بلون منت، وضهر الكفر كاروه. مطبوع برة',
+ C:{f:'ط3 + ط4: كوفرتة نسيج + ملاية مطبوعة (قماش جنينة صغيرة) + 2 خدادية: واحدة مطرزة وواحدة بأبليك من قماش الملاية',why:'الكوفرتة الملونة شايلة الطقم، والأبليك بيربط الخدادية بالملاية لأنه من نفس القماش.',p:[
+  ['الملاية المطبوعة: قماش «جنينة صغيرة»','بلون منت. مطبوع برة',
    '<svg viewBox="0 0 48 24"><rect width="48" height="24" fill="url(#dsMint)"/></svg>'],
   ['خدادية مطرزة 75×55','عاجي، صافي 75 عرض × 55 ارتفاع. شريط موج Triple Run بالعرض، بلونين من ألوان الكوفرتة',
    '<svg viewBox="0 0 75 55"><rect width="75" height="55" fill="#F1EDE3"/><path d="M9 25 Q15 22 21 25 T33 25 T45 25 T57 25 T69 25" stroke="#7E8F78" stroke-width=".45" fill="none"/><path d="M9 30 Q15 33 21 30 T33 30 T45 30 T57 30 T69 30" stroke="#A7B39E" stroke-width=".45" fill="none"/><path d="M9 27.5 Q15 24.5 21 27.5 T33 27.5 T45 27.5 T57 27.5 T69 27.5" stroke="#B59F80" stroke-width=".3" fill="none"/></svg>'],
@@ -167,7 +167,7 @@ const SETS={
 const setHTML=m=>{const t=SETS[m.id];return `<div class="set"><h3>الطقم المقترح</h3><p class="f">${esc(t.f)}. ${esc(t.why)}</p><div class="pieces">${t.p.map(x=>`<div class="piece">${x[2]}<b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div></div>`};
 const L=['الهدوء','تناغم الألوان','النِسَب والمقاس','التفاصيل والتشطيب','صدق الخامة','يعيش سنين','مناسب للبراند والسوق'];
 const prompt=m=>`Woven jacquard bedspread, ${m.nc} colours only (${m.colors.map(c=>c[0]).join(', ')}), all-over repeating pattern "${m.name}" (${m.sub}), ${m.id==='A'?'fine geometric lattice with tiny eight-point stars at each crossing, straight repeat 10x10 cm':m.id==='B'?'small wheat-sprig motif about 13 cm tall, half-drop repeat 16x20 cm':'thin interlacing wave-line lattice forming chain-like cells with a small diamond inside, mirror repeat 20x30 cm'}, the pattern repeats evenly over the whole bedspread, size 240x260 cm, thick cotton jacquard weave texture visible, matte ground, plain hemmed edge.
-Shot 1: king bed in a calm, airy bedroom, soft daylight, bedspread smoothly draped, two pillows, quiet luxury styling, neutral linen walls.
+Shot 1: king bed in a calm, airy bedroom, soft daylight, bedspread smoothly draped, sheet fold and two 75x55 cushions at the head, quiet luxury styling, neutral linen walls.
 Shot 2: macro close-up of the weave showing warp and weft threads and the woven motif structure.
 Negative: no printed fabric look, no embroidery, no central medallion or tableau, no large single motif, no more than ${m.nc} colours, no shiny polyester satin, no fringe, no cartoon, no text.`;
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -191,7 +191,7 @@ document.getElementById('models').innerHTML=M.map(m=>{const t=m.s.reduce((a,b)=>
    <tr><td>الفكرة</td><td>${esc(m.desc)}</td></tr>
    <tr><td>التكرار</td><td>${esc(m.rep)}، <b>مبدئي ويتأكد على النول</b></td></tr>
    <tr><td>الألوان (${m.nc} من 3)</td><td><div class="sw">${m.colors.map(c=>`<i style="--c:${c[0]}">${c[0]} ${esc(c[1])}</i>`).join('')}</div></td></tr>
-   <tr><td>القطعة</td><td>كوفرتة كبار + 2 كيس مخدة بنفس النسيج. المقاس النهائي يتأكد من المصنع</td></tr>
+   <tr><td>الطقم</td><td>الكوفرتة + الملاية + 2 خدادية صافي 75×55. مقاس الكوفرتة النهائي يتأكد من المصنع</td></tr>
    <tr><td>الحرف</td><td>سادة بلون الأرضية، 3–4 سم</td></tr>
   </tbody></table>
   <div class="side">
