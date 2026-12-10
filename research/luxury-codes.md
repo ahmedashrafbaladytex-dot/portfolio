@@ -5,6 +5,7 @@
 ## الألوان
 - أبيض/لبني مع لون محايد واحد بس: White/Savage Beige، و White/Slate Grey، و White/Milk (Frette، 2026-12-08، https://www.frette.com/en_US/bed-shop-by-design-triplo-bourdon)، و Milk/Tan (https://www.frette.com/en_US/bold-duvet-cover.html)، و Savage Beige/Cliff Grey (https://www.frette.com/en_US/links-embroidered-duvet-cover.html).
 - لون واحد للفوطة، بس «Large choix de coloris» بأسماء طبيعية: Blanc، Argile، Gris galet، Biche، Gazelle، Eucalyptus، Minuit، Meringue (Alexandre Turpault، 2026-12-09، https://www.alexandre-turpault.com/fr/at-essentiel-svb-serviette-de-bain-en-coton-biologique-gots-essentiel.html).
+- تركيبة **لونين في الطقم** باسم صريح «Beyaz/Soğuk Gri»، و«Seladon/Beyaz»، و«Mango/Ekru»، وأسماء ألوان من الطبيعة: Kil (طين)، Küllü Gül (ورد رمادي)، Duman Turkuaz (تركواز مدخّن)، Yağ Yeşili، Sıcak Bej (Chakra، 2026-12-10، https://www.chakra.com.tr/yatak-odasi). ملاحظة: Chakra «بريميوم» تركي أكتر منه فاخر حقيقي، واتدرس لأن Yves Delorme و Society Limonta و Bellora ماتفتحوش.
 
 ## النِسَب (المساحة الفاضية مقابل الزخرفة)
 - الزخرفة محصورة في حرف أو خط، والأرضية سادة: «contrast border» في Bold، و«three-line embroidery» في Triplo Bourdon (Frette، 2026-12-08، https://www.frette.com/en_US/bold-duvet-cover.html ، https://www.frette.com/en_US/triplo-bourdon-duvet-cover.html). النسبة الدقيقة: غير مؤكد (قرينا الوصف، ماقسناش من الصور).
@@ -12,6 +13,7 @@
 
 ## الحروف والتشطيب (فلانش، أجور، بايبينج، حرف مزدوج...)
 - حرف بلون مختلف بتشطيب بسيط («contrast border ... simple finishes») على كفر اللحاف (Frette، 2026-12-08، https://www.frette.com/en_US/bold-duvet-cover.html).
+- القفلة جزء من الوصف: «zarf stili kapama» (ظرف) للمخدات، و«düğme stili kapama» (زراير) للكفر (Chakra، 2026-12-10، https://www.chakra.com.tr/bettie-100-pamuk-cift-kisilik-nevresim-seti-200x220-cm-beyaz-soguk-gri-8682313276710/).
 
 ## التطريز والمونوجرام
 - تلات خطوط تطريز متوازية (Triplo Bourdon) على بوبلين قطن (Frette، 2026-12-08، https://www.frette.com/en_US/triplo-bourdon-duvet-cover.html).
@@ -21,6 +23,7 @@
 - ساتان قطن (Sateen) في Bold و Links، وبوبلين قطن «crisp, matte finish» في Triplo Bourdon (Frette، 2026-12-08، https://www.frette.com/en_US/bold-duvet-cover.html ، https://www.frette.com/en_US/triplo-bourdon-duvet-cover.html).
 - الأسعار على الموقع الأمريكي: Bold Duvet Cover بـ $950، و Triplo Bourdon Duvet Cover من $1,025 لـ $1,300 (Frette، 2026-12-08).
 - فوطة سادة «Éponge 650g/m²» قطن عضوي GOTS طويل التيلة مسرّح، نسيج وتشطيب وخياطة في البرتغال؛ وفوطة جاكار خفيفة «jacquard ciselé 360g/m²» للبحر (Alexandre Turpault، 2026-12-09، https://www.alexandre-turpault.com/fr/at-essentiel-svb-serviette-de-bain-en-coton-biologique-gots-essentiel.html ، https://www.alexandre-turpault.com/fr/drap-de-bain-croisiere.html). السعر: غير مؤكد.
+- الكثافة والوزن مكتوبين صريح: «200 TC»، و«125 Gr/m²» (Alana)، وخلط «%85 Pamuk %15 Keten» (Nova King 230×220)، و«OEKO-TEX» و«Üretim Yeri: Türkiye» في الوصف. الأسعار 3,499.5–4,499.5 TL للطقم الكبير (Chakra، 2026-12-10).
 
 ## التصوير
 
