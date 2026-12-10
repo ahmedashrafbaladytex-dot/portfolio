@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كوفرتات النسيج – المجموعة الهندسية</title>
+<meta name="claude:search" content="أربع موديلات كوفرتات نسيج جاكار هندسية جديدة، لكل موديل تركيب نسيج مختلف (ماتلاسيه بارز، دبل فيس بوشين، جاكار 3 لحمات، تركيبات ساتان ومبرد)، ومع كل واحد طقمه: الملاية والاتنين خدادية. معاينة على السرير ولقطة قريبة ومواصفات وبرومبت صورة.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: هادي ودقيق، كتالوج عينات لصاحب مصنع
+   IDEA: دفتر عينات النسيج: كل صفحة فيها القطعة على السرير وجنبها قصاصة مكبّرة من القماش
+   PICTURE: الكوفرتة متفرودة على سرير من فوق، والوحدة المتكررة مرسومة فعلًا بالـ SVG
+   COLOUR and TYPE: أرضية كتان فاتح، حبر فحمي، وألوان كل موديل هي اللي بتلوّن صفحته. Readex Pro
+   LAYOUT: عنوان، ملخص في سطرين، وبعدين كل موديل في باند: الصورة الكبيرة والقصاصة والمواصفات */
+:root{color-scheme:light dark;--bg:light-dark(#f7f5f0,#141513);--card:light-dark(#fff,#1d1f1c);--ink:light-dark(#1d1e1b,#ecebe5);--mute:light-dark(#67685f,#a2a39a);--line:light-dark(#e2dfd6,#30332f);--acc:light-dark(#3d5a40,#9cc49f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:auto}
+h1{font-size:clamp(30px,5.5vw,46px);line-height:1.1;margin:0 0 10px;text-wrap:balance}
+h2{font-size:clamp(24px,4vw,32px);line-height:1.15;margin:0 0 4px}
+.lead{max-width:68ch;color:var(--mute);margin:0}
+.rules{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.rules span{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:4px 12px;font-size:14px}
+.model{border-top:1px solid var(--line)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.score{font-size:15px;color:var(--mute)}.score b{font-size:26px;color:var(--ink)}
+.views{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.view{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.view svg{display:block;width:100%;height:auto}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{color:var(--mute);width:34%;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.sw{display:flex;gap:6px;flex-wrap:wrap}.sw i{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:13px;direction:ltr}
+.sw i::before{content:"";width:18px;height:18px;border-radius:4px;background:var(--c);border:1px solid var(--line)}
+.side{display:flex;flex-direction:column;gap:12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.box h3{font-size:15px;margin:0 0 6px}
+.box p{margin:0;font-size:15px}
+.bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;font-size:13px;align-items:center}
+.bar div{height:6px;background:var(--line);border-radius:3px}.bar div i{display:block;height:100%;background:var(--acc);border-radius:3px}
+pre{white-space:pre-wrap;direction:ltr;text-align:left;font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0 0;max-height:220px;overflow:auto}
+.copy{font:inherit;font-size:14px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;margin-top:8px}
+.copy:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ask ol{margin:8px 0 0;padding-inline-start:22px}
+.set{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.set h3{margin:0 0 4px;font-size:18px}.set .f{color:var(--mute);font-size:14px;margin:0 0 12px}
+.pieces{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.piece svg{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+.piece b{display:block;font-size:14px;margin-top:6px}.piece span{font-size:13px;color:var(--mute)}
+@media(max-width:760px){.views,.info{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band">
+  <h1>كوفرتات النسيج: المجموعة الهندسية</h1>
+  <p class="lead">4 موديلات جديدة من الصفر، بعيدة عن القديم في حاجتين: الرسمة هندسية صريحة ومن عيلة ماتعملتش قبل كده، و<b>تركيب النسيج نفسه مختلف في كل موديل</b>. واحد بارز (ماتلاسيه)، وواحد بوشّين بيتقلب (دبل فيس)، وواحد بـ 3 لحمات بيعمل مجسم، وواحد التصميم فيه هو تركيب النسج نفسه (ساتان ومبرد). مع كل كوفرتة طقمها: الملاية والاتنين خدادية صافي 75×55.</p>
+  <div class="rules"><span>هندسي صريح</span><span>كل موديل بتركيب نسيج مختلف</span><span>مفيش ورد ولا فروع ولا ميداليات ولا معينات</span><span>2–3 لون</span><span>تكرار بيقسم 240 سم</span><span>الطقم: كوفرتة + ملاية + 2 خدادية</span></div>
+</header>
+<main id="models"></main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- H: دواير، ماتلاسيه، مستقيم 24×24 سم -->
+    <pattern id="pH" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#ECE6DB"/>
+      <g fill="#3F4441" stroke="#6C716D" stroke-width=".18">
+        <path d="M0.6 12 A5.4 5.4 0 0 1 11.4 12Z"/>
+        <path d="M0.6 12.9 A5.4 5.4 0 0 0 11.4 12.9Z"/>
+        <path d="M12 .6 A5.4 5.4 0 0 1 12 11.4Z"/>
+        <path d="M24 12.6 A5.4 5.4 0 0 0 24 23.4Z"/>
+        <path d="M12 12.6 A5.4 5.4 0 0 1 12 23.4Z" fill="none" stroke="#3F4441" stroke-width=".35"/>
+        <path d="M24 .6 A5.4 5.4 0 0 0 24 11.4Z" fill="none" stroke="#3F4441" stroke-width=".35"/>
+      </g>
+      <g stroke="#D9D1C3" stroke-width=".12" fill="none"><path d="M0 0H24M0 0V24"/></g>
+    </pattern>
+    <!-- I: نقط متدرجة، دبل فيس، مراية 48×4 سم (الوش) -->
+    <pattern id="pI" width="48" height="4" patternUnits="userSpaceOnUse"><rect width="48" height="4" fill="#5F6B66"/><g id="dotsI" fill="#EDE8DE"></g></pattern>
+    <!-- I: نفس الكوفرتة من الضهر (الألوان مقلوبة) -->
+    <pattern id="pIb" width="48" height="4" patternUnits="userSpaceOnUse"><rect width="48" height="4" fill="#EDE8DE"/><g id="dotsIb" fill="#5F6B66"></g></pattern>
+    <!-- J: مكعبات، جاكار 3 لحمات، 12 × 20.8 سم -->
+    <pattern id="pJ" width="12" height="20.785" patternUnits="userSpaceOnUse"><g id="cubesJ"></g></pattern>
+    <!-- K: مدماك، تركيبات نسج، 24 × 8 سم -->
+    <pattern id="tw" width=".7" height=".7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".7" height=".7" fill="#B7AC9C"/><rect width=".28" height=".7" fill="#7D7162"/></pattern>
+    <pattern id="pK" width="24" height="8" patternUnits="userSpaceOnUse">
+      <rect width="24" height="8" fill="#7D7162"/>
+      <g id="bricksK"></g>
+    </pattern>
+  </defs>
+</svg>
+<script>
+{
+// ---- توليد الوحدات الهندسية ----
+const NS='http://www.w3.org/2000/svg';
+const add=(g,tag,at)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);g.appendChild(e);return e};
+// I: نقط على شبكة 2 سم، حجمها بيكبر ويصغر على 48 سم
+const rI=x=>+(0.18+0.72*(0.5+0.5*Math.cos(2*Math.PI*x/48))).toFixed(3);
+for(const id of ['dotsI','dotsIb']){const g=document.getElementById(id);
+  for(let x=1;x<48;x+=2)add(g,'circle',{cx:x,cy:1,r:rI(x)});
+  for(let x=0;x<=48;x+=2)add(g,'circle',{cx:x,cy:3,r:rI(x)});}
+// J: مكعبات (Tumbling blocks)، عرض المكعب 12 سم
+{const g=document.getElementById('cubesJ'),w=12,s=w/Math.sqrt(3);
+ const C=[[6,s],[0,2.5*s],[12,2.5*s],[0,-.5*s],[12,-.5*s],[6,4*s]];
+ const P=a=>a.map(p=>p.map(v=>v.toFixed(3)).join(',')).join(' ');
+ for(const [cx,cy] of C){
+  const T=[cx,cy-s],RT=[cx+w/2,cy-s/2],LT=[cx-w/2,cy-s/2],O=[cx,cy],B=[cx,cy+s],LB=[cx-w/2,cy+s/2],RB=[cx+w/2,cy+s/2];
+  add(g,'polygon',{points:P([T,RT,O,LT]),fill:'#EFEBE3'});
+  add(g,'polygon',{points:P([LT,O,B,LB]),fill:'#C4B8A6'});
+  add(g,'polygon',{points:P([O,RT,RB,B]),fill:'#6E6457'});
+ }}
+// K: طوب بأطوال مختلفة، ساتان (فاتح) ومبرد (مخطط مايل)
+{const g=document.getElementById('bricksK'),m=.35,h=4-m;
+ const rows=[[0,[[0,6,'S'],[6,14,'T'],[14,18,'S'],[18,24,'T']]],[4,[[-3,3,'T'],[3,9,'S'],[9,15,'T'],[15,21,'S'],[21,27,'T']]]];
+ for(const [y,bs] of rows)for(const [a,b,t] of bs)add(g,'rect',{x:a+m/2,y:y+m/2,width:b-a-m,height:h,fill:t==='S'?'#E3DDD1':'url(#tw)'});}
+
+const M=[
+ {id:'H',p:'pH',name:'دواير',sub:'أنصاص دواير بارزة، روح باوهاوس',rep:'مستقيم (Block)، 24 × 24 سم (240 ÷ 24 = 10 تكرارات بالعرض)',colors:[['#ECE6DB','أرضية: رملي فاتح'],['#3F4441','الأشكال: فحمي']],nc:2,
+  desc:'مربعات 12 سم، في كل مربع نص دايرة متجه ناحية مختلفة: اتنين بيقفلوا على بعض ويعملوا دايرة كاملة، واتنين لوحدهم، واتنين خط بس. الشكل بيتقرا زي بلوكات معمارية، مش موتيف.',
+  struct:'ماتلاسيه (Matelassé): نسيج طبقتين متخيطين ببعض. الأنصاص الفحمي بتطلع منفوخة وبارزة، والأرضية مسطحة. ⚠️ محتاج نول جاكار يعمل طبقتين، يتأكد مع المصنعية',
+  edge:'حرف سادة فحمي 4 سم (بايبينج)',edgeEn:'a plain 4 cm charcoal border',
+  en:'bold geometric half-circles on a 12 cm grid: in each square one half-circle facing a different direction, two of them meeting to form a full circle, some only drawn as a thin outline, Bauhaus spirit, straight repeat 24x24 cm, woven as a puffy matelassé double cloth so the charcoal shapes are raised and padded',
+  why:'الهندسي الجريء اللي اسمه «Geometrik» في أسماء Karaca و English Home، بس بلغة بسيطة جدًا: دواير وأنصاص، ولونين بينهم كونتراست.',
+  fix:'نسخة لون في لون (حجر على رملي) لو الفحمي تقيل على السوق. البروز بيفضل هو اللي يبيّن الشكل.',
+  s:[4,4,5,5,5,5,4]},
+ {id:'I',p:'pI',pb:'pIb',name:'نقط',sub:'نقط بتكبر وتصغر (هافتون)، كوفرتة بوشّين',rep:'مراية (Mirror)، 48 × 4 سم (240 ÷ 48 = 5 موجات بالعرض)',colors:[['#5F6B66','الوش: أخضر رمادي (سليت)'],['#EDE8DE','الوش التاني: أوف وايت']],nc:2,
+  desc:'شبكة نقط كل 2 سم. النقطة بتكبر لحد 1.8 سم وتصغر لحد 4 مم على مسافة 48 سم، فالكوفرتة كلها بتبان فيها موجات نور وضل من غير ما يبقى فيه موتيف خالص.',
+  struct:'دبل فيس (Double cloth): طبقتين بيتبادلوا عند كل نقطة، فالكوفرتة بتتقلب على الوشّين: وش سليت بنقط أوف وايت، ووش أوف وايت بنقط سليت. ⚠️ نول طبقتين، يتأكد مع المصنعية',
+  edge:'الحرف مقفول على نفسه من غير بطانة (الوشّين ظاهرين)، وشراشيب من النول 3 سم',edgeEn:'self-finished edges with no lining, 3 cm loom fringes on the short sides',
+  en:'a halftone dot grid every 2 cm where dots grow from 4 mm to 18 mm and shrink again across a 48 cm mirror repeat, creating soft optical waves of light and shade, no motif at all, woven as a reversible double cloth: slate side with off-white dots, off-white side with slate dots',
+  why:'الكوفرتة اللي بتتقلب بتدي الزبون حاجتين في حاجة واحدة، وده كلام بيع قوي. والهافتون شكل حديث ماحدش عامله في السوق المحلي (غير مؤكد، من اللي شفناه بس).',
+  fix:'لو الدبل فيس تقيل: جاكار عادي بلحمتين، والوش التاني بيبان معكوس بس مش نضيف زي الدبل فيس.',
+  s:[5,5,4,4,5,4,5]},
+ {id:'J',p:'pJ',name:'مكعبات',sub:'مكعبات مجسمة (خداع بصري) بـ 3 درجات',rep:'مستقيم بنص نقلة في الرسمة، 12 × 20.8 سم (240 ÷ 12 = 20)',colors:[['#EFEBE3','الوش اللي فوق: عاجي'],['#C4B8A6','الجنب الشمال: حجر'],['#6E6457','الجنب اليمين: بني رمادي']],nc:3,
+  desc:'معينات بتتجمع 3 مع بعض وتعمل مكعب، والمكعبات بتترص جنب بعض فالسطح كله بيبان مجسم وبيتغير شكله على حسب ما تبص. 3 درجات من نفس العيلة، فاتح ووسط وغامق.',
+  struct:'جاكار 3 لحمات، وكل وش من المكعب بتركيب نسج مختلف: الوش اللي فوق ساتان لامع، والشمال مبرد (Twill)، واليمين سادة. فالمجسم بيبان من اللمعة كمان مش من اللون بس. يتأكد عدد اللحمات على نول المصنعية',
+  edge:'حرف سادة بني رمادي 4 سم',edgeEn:'a plain 4 cm border in the darkest tone',
+  en:'tumbling-blocks optical cube pattern: rhombuses grouped in threes forming 3D cubes 12 cm wide, ivory top faces, stone left faces, taupe-brown right faces, woven with three wefts where each face has a different weave (satin top, twill left, plain right), repeat 12x20.8 cm',
+  why:'خداع بصري هادي بألوان محايدة، ماشي مع اتجاه الـ «Geometrik» وبيدّي فخامة من اختلاف اللمعة بين الوشوش.',
+  fix:'نسخة بمكعب أصغر (8 سم، 240 ÷ 8 = 30) لو الكبير قوي على السرير.',
+  s:[4,5,4,5,5,4,4]},
+ {id:'K',p:'pK',name:'مدماك',sub:'طوب بأطوال مختلفة، التصميم هو تركيب النسج نفسه',rep:'مستقيم (Block)، 24 × 8 سم (240 ÷ 24 = 10)',colors:[['#E3DDD1','السدا: أوف وايت'],['#7D7162','اللحمة: بني رمادي']],nc:2,
+  desc:'صفوف طوب بأطوال مختلفة (4 و6 و8 سم) زي مدماك الحيطة. مفيش رسمة مطبوعة على القماش: كل طوبة بتركيب نسج غير اللي جنبها، فواحدة ساتان فاتح ناعم، وواحدة مبرد مخطط مايل، والفواصل سادة باللحمة الغامقة.',
+  struct:'تركيبات نسج (Weave structures): سدا لون ولحمة لون، والتصميم كله جاي من تغيير التركيب: ساتان سدا (فاتح) ومبرد (مخطط) وسادة (الفواصل). أبسط موديل على النول في الأربعة، ويتعمل على جاكار أو دوبي',
+  edge:'شراشيب من النول 4 سم باللحمة البني',edgeEn:'4 cm loom fringes in the brown weft on the short sides',
+  en:'a running-bond brick pattern with bricks of different lengths (4, 6 and 8 cm) in 4 cm courses, no printed motif: the design comes only from weave structure, alternating smooth light warp-faced satin bricks and diagonally ribbed twill bricks, separated by thin plain-weave mortar lines in the darker weft, repeat 24x8 cm',
+  why:'روح الـ Quiet Luxury الحقيقية: اللون واحد تقريبًا والفخامة من الملمس. وأقرب حاجة لـ «Knit» و «Matris» في أسماء English Home.',
+  fix:'لو عايزين أهدى: السدا واللحمة درجتين من نفس اللون (عاجي وحجر).',
+  s:[5,4,5,4,5,5,4]}
+];
+const frame=(bg,th)=>`<rect width="75" height="55" fill="${bg}"/><rect x="5" y="5" width="65" height="45" fill="none" stroke="${th}" stroke-width=".3"/>`;
+const band=(bg,line,inner)=>`<svg viewBox="0 0 60 16"><rect width="60" height="16" fill="${bg}"/><path d="M0 2.5H60M0 13.5H60" stroke="${line}" stroke-width=".35"/>${inner}</svg>`;
+const hx=(cx,cy,w,c,stroke)=>{const s=w/Math.sqrt(3),f=v=>v.toFixed(2),T=[cx,cy-s],RT=[cx+w/2,cy-s/2],LT=[cx-w/2,cy-s/2],O=[cx,cy],B=[cx,cy+s],LB=[cx-w/2,cy+s/2],RB=[cx+w/2,cy+s/2],P=a=>a.map(p=>p.map(f).join(',')).join(' ');
+ return `<g stroke="${stroke}" stroke-width=".25" stroke-linejoin="round"><polygon points="${P([T,RT,O,LT])}" fill="${c[0]}"/><polygon points="${P([LT,O,B,LB])}" fill="${c[1]}"/><polygon points="${P([O,RT,RB,B])}" fill="${c[2]}"/></g>`};
+const dotsBand=()=>{let o='';for(let x=1;x<60;x+=1.5){const r=+(0.15+0.38*(0.5+0.5*Math.cos(2*Math.PI*x/20))).toFixed(2);o+=`<circle cx="${x}" cy="6.2" r="${r}"/><circle cx="${x+.75}" cy="9.8" r="${r}"/>`}return o};
+const SETS={
+ H:{f:'ط1 + ط4: الكوفرتة + ملاية مطرزة + 2 خدادية فحمي عليها أبليك ليزر من قماش الملاية',why:'الملاية بتاخد أنصاص الدواير صغيرة في شريط، والخدادية بتاخد الدايرة الكاملة كبيرة كأبليك، فالطقم كله بيتكلم نفس اللغة.',p:[
+  ['قلبة الملاية','بيركال رملي فاتح، شريط 7 سم: أنصاص دواير 40 مم ساتان فحمي، واحد لفوق وواحد لتحت، كل 100 مم، وخطين Triple Run. لون واحد',
+   band('#F4F0E8','#3F4441',[5,15,25,35,45,55].map((x,i)=>i%2?`<path d="M${x-2} 7 A2 2 0 0 0 ${x+2} 7Z" fill="#3F4441"/>`:`<path d="M${x-2} 9 A2 2 0 0 1 ${x+2} 9Z" fill="#3F4441"/>`).join(''))],
+  ['2 خدادية 75×55 أبليك','قماش فحمي. دايرة 22 سم مقسومة نصين بينهم فراغ 1.5 سم، مقصوصين بالليزر من قماش الملاية الرملي، ومتثبتين بساتان 3 مم بنفس لونهم',
+   `<svg viewBox="0 0 75 55"><rect width="75" height="55" fill="#3F4441"/><g fill="#F4F0E8" stroke="#E2DACB" stroke-width=".5"><path d="M26.5 26.75 A11 11 0 0 1 48.5 26.75Z"/><path d="M26.5 28.25 A11 11 0 0 0 48.5 28.25Z"/></g></svg>`]]},
+ I:{f:'ط1: الكوفرتة اللي بتتقلب + ملاية مطرزة + 2 خدادية بوشّين',why:'الطقم ماشي على فكرة الوشّين: الملاية أوف وايت بنقط سليت، والخدادية وش سليت وضهر أوف وايت، فأي وش تقلب عليه الكوفرتة الطقم بيركب.',p:[
+  ['قلبة الملاية','بيركال أوف وايت، شريط 7 سم: صفين نقط ساتان سليت، النقطة بتكبر من 3 لـ 10 مم وتصغر تاني كل 200 مم. لون واحد',
+   band('#EDE8DE','#5F6B66',`<g fill="#5F6B66">${dotsBand()}</g>`)],
+  ['2 خدادية 75×55 بوشّين','الوش قماش سليت والضهر أوف وايت. في الركن اللي فوق مثلث نقط ساتان أوف وايت، النقطة بتصغر كل ما تبعد عن الركن (من 10 لـ 3 مم). لون واحد',
+   `<svg viewBox="0 0 75 55"><rect width="75" height="55" fill="#5F6B66"/><g fill="#EDE8DE">${(()=>{let o='';for(let i=0;i<8;i++)for(let j=0;j<8-i;j++){const d=i+j;o+=`<circle cx="${68-i*2.6}" cy="${7+j*2.6}" r="${(0.55-d*0.055).toFixed(2)}"/>`}return o})()}</g></svg>`]]},
+ J:{f:'ط1: الكوفرتة + ملاية مطرزة + 2 خدادية ببرواز ومكعبات في النص',why:'الملاية والخدادية بياخدوا نفس المكعب بالـ 3 درجات، فالطقم كله 3 ألوان بس، ونفس اللمعة (الوش اللي فوق ساتان).',p:[
+  ['قلبة الملاية','بيركال عاجي، شريط 7 سم: مكعبات 40 مم، الوش اللي فوق ساتان عاجي، والجنبين تاتامي حجر وبني، وكونتور Triple Run بني. 3 ألوان',
+   band('#F7F4EE','#6E6457',[5,15,25,35,45,55].map(x=>hx(x,8,4,['#EFEBE3','#C4B8A6','#6E6457'],'#6E6457')).join(''))],
+  ['2 خدادية 75×55 ببرواز','عاجي، برواز 5 سم متخيط على السنجر بخيط بلون القماش. في النص 3 مكعبات 8 سم متراصين هرم (واحد فوق واتنين تحت)، حشو تاتامي. 3 ألوان',
+   `<svg viewBox="0 0 75 55">${frame('#EFEBE3','#DDD5C8')}${hx(37.5,22.4,8,['#F7F4EE','#C4B8A6','#6E6457'],'#6E6457')}${hx(33.5,29.3,8,['#F7F4EE','#C4B8A6','#6E6457'],'#6E6457')}${hx(41.5,29.3,8,['#F7F4EE','#C4B8A6','#6E6457'],'#6E6457')}</svg>`]]},
+ K:{f:'ط1: الكوفرتة + ملاية مطرزة + 2 خدادية بشريط طوب',why:'التطريز بيقلّد فكرة التركيب: طوبة ساتان مليانة جنب طوبة مخططة بـ Triple Run مايل، زي الساتان والمبرد في النسيج.',p:[
+  ['قلبة الملاية','بيركال أوف وايت، شريط 7 سم: صفين طوب 30 مم ارتفاع، أطوال 40 و60 و80 مم، طوبة ساتان بني وطوبة كونتور بخطوط مايلة. لون واحد',
+   (()=>{let o='';const r=[[[0,6,1],[6,14,0],[14,18,1],[18,26,0],[26,32,1],[32,40,0],[40,44,1],[44,52,0],[52,60,1]],[[0,3,0],[3,9,1],[9,15,0],[15,21,1],[21,27,0],[27,33,1],[33,39,0],[39,45,1],[45,51,0],[51,57,1],[57,60,0]]];
+    r.forEach((row,k)=>row.forEach(([a,b,s])=>{const y=k?8.2:4.6,h=3.2;o+=s?`<rect x="${a+.3}" y="${y}" width="${b-a-.6}" height="${h}" fill="#7D7162"/>`:`<rect x="${a+.3}" y="${y}" width="${b-a-.6}" height="${h}" fill="url(#tw)" stroke="#7D7162" stroke-width=".25"/>`}));
+    return band('#F4F0E8','#7D7162',o)})()],
+  ['2 خدادية 75×55','قماش أوف وايت زي السدا. شريط طوب 12 سم بعرض الخدادية تحت (3 صفوف)، طوبة ساتان وطوبة خطوط مايلة. لون واحد بني',
+   `<svg viewBox="0 0 75 55"><rect width="75" height="55" fill="#E3DDD1"/>${(()=>{let o='';const L=[[6,8,4,8,6,8,4,8,6,8,4,8,6],[4,8,6,8,4,8,6,8,4,8,6,8],[8,4,8,6,8,4,8,6,8,4,8,6,8]];L.forEach((row,k)=>{let x=k===1?-2:0,s=k%2;row.forEach(w=>{const y=36+k*4;if(x<75)o+=s?`<rect x="${Math.max(x,0)+.3}" y="${y}" width="${Math.min(x+w,75)-Math.max(x,0)-.6}" height="3.4" fill="#7D7162"/>`:`<rect x="${Math.max(x,0)+.3}" y="${y}" width="${Math.min(x+w,75)-Math.max(x,0)-.6}" height="3.4" fill="url(#tw)" stroke="#7D7162" stroke-width=".25"/>`;x+=w;s^=1})});return o})()}</svg>`]]}
+};
+const setHTML=m=>{const t=SETS[m.id];return `<div class="set"><h3>الطقم المقترح</h3><p class="f">${esc(t.f)}. ${esc(t.why)}</p><div class="pieces">${t.p.map(x=>`<div class="piece">${x[2]}<b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div></div>`};
+const L=['الهدوء','تناغم الألوان','النِسَب والمقاس','التفاصيل والتشطيب','صدق الخامة','يعيش سنين','مناسب للبراند والسوق'];
+const prompt=m=>`Woven jacquard bedspread, ${m.nc} colours only (${m.colors.map(c=>c[0]).join(', ')}), all-over geometric pattern: ${m.en}, the pattern repeats evenly over the whole bedspread, size 240x260 cm, real cotton weave texture visible, ${m.edgeEn}.
+Shot 1: king bed in a calm, airy bedroom, soft daylight, bedspread smoothly draped, sheet fold and two 75x55 cushions at the head, quiet luxury styling, neutral linen walls.
+Shot 2: macro close-up of the weave showing the woven structure.
+Negative: no printed fabric look, no flowers, no leaves, no medallions, no diamonds, no central tableau, no more than ${m.nc} colours, no shiny polyester satin, no cartoon, no text.`;
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bed=m=>`<svg viewBox="-10 -40 260 320" role="img" aria-label="${esc(m.name)} على سرير 240 في 260 سم">
+   <rect x="2" y="-34" width="236" height="22" rx="4" fill="#00000014"/>
+   <rect x="0" y="-36" width="236" height="22" rx="4" fill="#8a7a66"/>
+   <rect x="18" y="-8" width="92" height="34" rx="9" fill="#F4F1EA" stroke="#00000020" stroke-width=".6"/><rect x="130" y="-8" width="92" height="34" rx="9" fill="#F4F1EA" stroke="#00000020" stroke-width=".6"/>
+   <rect x="3" y="33" width="240" height="230" rx="3" fill="#00000018"/>
+   <rect x="0" y="30" width="240" height="230" rx="3" fill="url(#${m.p})" stroke="#00000026" stroke-width=".6"/>
+   ${m.pb?`<path d="M240 30 V110 L160 30Z" fill="url(#${m.pb})" stroke="#00000030" stroke-width=".6"/>`:''}
+   <rect x="0" y="30" width="240" height="30" fill="#ffffff22"/><path d="M0 60H240" stroke="#00000022" stroke-width=".5"/>
+  </svg>`;
+document.getElementById('models').innerHTML=M.map(m=>{const t=m.s.reduce((a,b)=>a+b,0);return `
+<section class="band model" id="model-${m.id.toLowerCase()}">
+ <div class="top"><div><h2>${m.id}. ${esc(m.name)}</h2><div class="score">${esc(m.sub)}</div></div><div class="score">تقييم الذوق <b>${t}</b> من 35</div></div>
+ <div class="views">
+  <div class="view">${bed(m)}<div class="cap">الكوفرتة من فوق بنفس المقياس: 240 × 230 سم ظاهرين على السرير، والوحدة بمقاسها الحقيقي.${m.pb?' الركن المقلوب فوق على الشمال بيوري الوش التاني.':''}</div></div>
+  <div class="view"><svg viewBox="0 0 40 40" role="img" aria-label="لقطة قريبة للوحدة"><rect width="40" height="40" fill="url(#${m.p})"/></svg><div class="cap">قصاصة 40 × 40 سم: كده الوحدة بتبان من قريب.</div></div>
+ </div>
+ <div class="info">
+  <table><tbody>
+   <tr><td>الفكرة</td><td>${esc(m.desc)}</td></tr>
+   <tr><td>تركيب النسيج</td><td>${esc(m.struct)}</td></tr>
+   <tr><td>التكرار</td><td>${esc(m.rep)}، <b>مبدئي ويتأكد على النول</b></td></tr>
+   <tr><td>الألوان (${m.nc} من 3)</td><td><div class="sw">${m.colors.map(c=>`<i style="--c:${c[0]}">${c[0]} ${esc(c[1])}</i>`).join('')}</div></td></tr>
+   <tr><td>الطقم</td><td>الكوفرتة + الملاية + 2 خدادية صافي 75×55. مقاس الكوفرتة النهائي يتأكد من المصنع</td></tr>
+   <tr><td>الحرف</td><td>${esc(m.edge)}</td></tr>
+  </tbody></table>
+  <div class="side">
+   <div class="box"><h3>تقييم الذوق بالبنود</h3><div class="bar">${m.s.map((v,i)=>`<span>${L[i]}</span><div><i style="width:${v*20}%"></i></div><b>${v}</b>`).join('')}</div></div>
+   <div class="box"><h3>ليه مختلف عن القديم</h3><p>${esc(m.why)}</p></div>
+   <div class="box"><h3>تعديل يرفعه درجة</h3><p>${esc(m.fix)}</p></div>
+   <div class="box"><h3>برومبت الصورة (ChatGPT)</h3><pre>${esc(prompt(m))}</pre><button class="copy" data-i="${m.id}">انسخ البرومبت</button></div>
+  </div>
+ </div>
+ ${setHTML(m)}
+</section>`}).join('');
+document.addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;const m=M.find(x=>x.id===b.dataset.i);try{await navigator.clipboard.writeText(prompt(m));b.textContent='اتنسخ'}catch(err){b.textContent='حدّد النص وانسخه بإيدك'}});
+}
+</script>
+</body>
+</html>
