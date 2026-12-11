@@ -4,6 +4,7 @@ const fs=require('fs');const path=require('path');
 const R='/home/user/portfolio/research';
 const COV=R+'/coverlets3/';
 const OUT=R+'/prompts/sets-geo/';
+const {CW,line}=require(R+'/prompts/sets-geo/make-prompts.js');
 fs.mkdirSync(OUT,{recursive:true});
 
 const STYLE=`For every image in this chat: photorealistic editorial interior photography for a quiet-luxury Egyptian home-textile brand. Calm, airy bedroom, warm off-white plaster walls, pale natural oak or travertine, linen curtains, soft natural morning light from a side window, gentle realistic shadows. Fabrics look real: matte cotton, visible weave texture, natural soft creases, no plastic sheen. Minimal styling: at most one ceramic vase with a few dry stems, or one linen-bound book. Shot on a full-frame camera, true-to-life colours, no filters. No people's faces, no text, no logos, no watermarks.
@@ -82,7 +83,7 @@ const IDS=Object.keys(MODELS);
   let cush=D.pieces.filter(p=>/viewBox="0 0 75 55"/.test(p.svg)).map(p=>p.svg);if(cush.length===1)cush=[cush[0],cush[0]];
   const band=/viewBox="0 0 60 16"/.test(D.pieces[0].svg)?D.pieces[0].svg:null;
   const nest=(svg,x,y,w,h)=>svg.replace(/^<svg /,`<svg x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="none" `);
-  const covFill=D.bed.match(/fill="url\(#(p[A-Z])\)"/)[1];
+  const covFill=D.bed.match(/fill="url\(#(p[A-Z]_[A-Z]+)\)"/)[1];
   let board=`<svg viewBox="0 0 260 300" width="1040" height="1200" xmlns="http://www.w3.org/2000/svg"><rect width="260" height="300" fill="#EFEAE2"/>
    <rect x="10" y="10" width="240" height="280" rx="3" fill="${M.sheetFill}" stroke="#0002" stroke-width=".5"/>
    ${band?nest(band,10,74,240,16):''}
@@ -91,6 +92,8 @@ const IDS=Object.keys(MODELS);
   </svg>`;
   files.board=dir+'ref-0-set-board.png';
   await png(board,1040,1200,files.board);
+  const pid=covFill.split('_')[0];files.cw={};
+  for(const k in CW){files.cw[k]=dir+`cw-${k}.png`;await png(`<svg viewBox="0 0 40 40" width="600" height="600"><rect width="40" height="40" fill="url(#${pid}_${k})"/></svg>`,600,600,files.cw[k]);}
   M.files=files;M.D=D;
  }
  // ---------- PDFs ----------
@@ -128,6 +131,8 @@ pre{direction:ltr;text-align:left;white-space:pre-wrap;font-family:'DejaVu Sans 
 ol{margin:0;padding-inline-start:6mm}
 table{border-collapse:collapse;width:100%;font-size:10pt}td{border-bottom:1px solid #eee5d8;padding:1.5mm 2mm;vertical-align:top}td:first-child{color:#6f665b;width:28mm}
 .sw i{display:inline-block;font-style:normal;margin-inline-end:3mm}
+.cws{display:grid;gap:3mm}.cwb{display:grid;grid-template-columns:30mm 1fr;gap:4mm;align-items:start;border:1px solid #e4ddd2;border-radius:6px;padding:2.5mm;break-inside:avoid}
+.cwb img{width:30mm;height:30mm;border-radius:4px}.cwb b{font-size:12pt}.hx{display:block;direction:ltr;text-align:right;font-size:9pt;color:#6f665b}.cwb pre{font-size:7.8pt;margin-top:1.5mm}
 </style></head><body>
 <section class="pg">
  <h1>${esc(M.title)}</h1><p class="sub">${esc(M.formula)}</p>
@@ -145,6 +150,11 @@ table{border-collapse:collapse;width:100%;font-size:10pt}td{border-bottom:1px so
  ${M.D.pieces.map((p,i)=>`<div class="box"><div class="two" style="grid-template-columns:1.1fr 1fr"><img src="${img(F['p'+i])}" style="border:0"><div><h3>${esc(p.t)}</h3><div>${esc(p.d)}</div></div></div></div>`).join('')}
 </section>
 <section class="pg">
+ <h2>الـ 5 ألوان</h2>
+ <p>الموديل بيتعمل بالـ 5 ألوان دول. اختار لون، وانسخ السطر بتاعه بعد الستايل الثابت. الـ HEX تقريبي ويتطابق على كارتة الصباغة.</p>
+ <div class="cws">${Object.keys(CW).map(k=>`<div class="cwb"><img src="${img(F.cw[k])}"><div><b>${esc(CW[k].n)}</b><span class="hx">${CW[k].L} · ${CW[k].M} · ${CW[k].D}</span><pre>${esc(line[id](CW[k]))}</pre></div></div>`).join('')}</div>
+</section>
+<section class="pg">
  <h2>الصور المرجعية (ارفعها في ChatGPT)</h2>
  <p>الصور دي موجودة كملفات لوحدها جنب الملف ده. قبل كل برومبت، ارفع الصور اللي أرقامها مكتوبة فوقه.</p>
  <div class="refs">${refList.map(([k,t])=>`<div class="ref"><img src="${img(F[k])}"><b><span class="num">${refNo[k]}</span>${esc(t)}</b><div class="cap" dir="ltr" style="text-align:right">${esc(path.basename(F[k]))}</div></div>`).join('')}</div>
@@ -154,6 +164,7 @@ table{border-collapse:collapse;width:100%;font-size:10pt}td{border-bottom:1px so
  <div class="box"><h3>طريقة الشغل</h3><ol>
   <li>افتح شات جديد في ChatGPT للطقم ده بس.</li>
   <li>الصق «الستايل الثابت» تحت، وارفع معاه الصورة رقم 1 (الطقم مع بعض).</li>
+  <li>بعده على طول الصق سطر الـ Colourway بتاع اللون اللي عايزه (صفحة «الـ 5 ألوان»). الصور المرجعية بالأوف وايت، فلو اخترت لون تاني، السطر ده هو اللي بيحدد الألوان.</li>
   <li>ابدأ بالصورة الرئيسية (رقم 1). لما تعجبك، كمّل في نفس الشات بالباقي بالترتيب.</li>
   <li>لو لون طلع غلط: <span dir="ltr">keep everything, only fix the colour of ... to ...</span></li>
   <li>دي صور تخيّل قبل الإنتاج. لما العينة تطلع، صوّرها هي.</li>
@@ -167,7 +178,7 @@ table{border-collapse:collapse;width:100%;font-size:10pt}td{border-bottom:1px so
   await pdfPage.goto('file://'+hf);await pdfPage.waitForTimeout(1500);
   await pdfPage.pdf({path:OUT+M.slug+'.pdf',format:'A4',printBackground:true,margin:{top:'14mm',bottom:'14mm',left:'14mm',right:'14mm'}});
   // plain text prompts too
-  fs.writeFileSync(OUT+M.slug+'/prompts.txt',[M.title+' – '+M.formula,'','== الستايل الثابت (ارفع معاه صورة 1) ==',STYLE,'',...shots.map(s=>`== صورة ${s.n}: ${s.t} ==\nارفع: ${(att[s.n]||[]).map(k=>refNo[k]+' ('+path.basename(F[k])+')').join('، ')}\n${s.p}\n\nAvoid: ${neg}\n`)].join('\n'));
+  fs.writeFileSync(OUT+M.slug+'/prompts.txt',[M.title+' – '+M.formula,'','== الستايل الثابت (ارفع معاه صورة 1) ==',STYLE,'','== سطر اللون (الصق واحد بس بعد الستايل) ==',...Object.keys(CW).map(k=>CW[k].n+': '+line[id](CW[k])),'',...shots.map(s=>`== صورة ${s.n}: ${s.t} ==\nارفع: ${(att[s.n]||[]).map(k=>refNo[k]+' ('+path.basename(F[k])+')').join('، ')}\n${s.p}\n\nAvoid: ${neg}\n`)].join('\n'));
   console.log(id,shots.length,'shots',Object.keys(F));
  }
  await b.close();

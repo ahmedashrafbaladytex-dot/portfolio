@@ -6,44 +6,51 @@ Embroidery rule: industrial multi-head machine embroidery, fine glossy 40wt thre
 Weaving rule: the bedspread is a woven cotton jacquard with an all-over repeating geometric pattern (never printed, never a central medallion, never flowers or leaves); its weave construction is part of the design.
 The images I attach are flat design references (drawings and fabric swatches): copy their pattern, colours and placement exactly, but render everything as real fabric in a real room.
 
+== سطر اللون (الصق واحد بس بعد الستايل) ==
+أوف وايت: Colourway off-white: warp #F8F5EF, weft and fringes #B5A996; sheet #F8F5EF with bricks embroidered in #B5A996; cushions #F8F5EF with bricks embroidered in #B5A996.
+كافيه: Colourway café (cappuccino): warp #EFE7DC, weft and fringes #6B5646; sheet #EFE7DC with bricks embroidered in #6B5646; cushions #EFE7DC with bricks embroidered in #6B5646.
+رصاصي: Colourway lead grey: warp #EDECE8, weft and fringes #5B5E5E; sheet #EDECE8 with bricks embroidered in #5B5E5E; cushions #EDECE8 with bricks embroidered in #5B5E5E.
+لافندر: Colourway dusty lavender: warp #F1EEF4, weft and fringes #6F6684; sheet #F1EEF4 with bricks embroidered in #6F6684; cushions #F1EEF4 with bricks embroidered in #6F6684.
+كشمير: Colourway cashmere (warm rosy beige): warp #F6EFE8, weft and fringes #9A8273; sheet #F6EFE8 with bricks embroidered in #9A8273; cushions #F6EFE8 with bricks embroidered in #9A8273.
+
 == صورة 1: الصورة الرئيسية – زاوية 3/4، 4:5 ==
 ارفع: 1 (01-set-together.png)، 2 (02-coverlet-weave.png)، 3 (03-piece-1.png)، 4 (04-piece-2.png)
-Photorealistic catalogue photo, three-quarter view from the foot corner of a king bed. On top: a woven cotton jacquard bedspread 240x260 cm, only 2 colours: off-white warp (#E3DDD1) and taupe-brown weft (#7D7162). A running-bond brick pattern with bricks of different lengths (4, 6 and 8 cm) in 4 cm courses, repeat 24x8 cm, and no printed motif: the design comes only from weave structure, smooth light warp-faced satin bricks alternating with diagonally ribbed twill bricks, separated by thin plain-weave mortar lines in the darker weft. Very tactile, quiet luxury. 4 cm loom fringes in the brown weft on the short sides. Under it an off-white cotton percale flat sheet whose top fold shows a 7 cm band of two rows of embroidered bricks: solid brown satin bricks alternating with outlined bricks filled with fine diagonal lines. At the head two 75x55 cm off-white cushions with a 12 cm band of the same embroidered bricks across the lower part.
+Photorealistic catalogue photo, three-quarter view from the foot corner of a king bed. Use exactly the colours in the Colourway line. On top: a woven cotton jacquard bedspread 240x260 cm, two colours only, a light warp and a deeper weft. A running-bond brick pattern with bricks of different lengths (4, 6 and 8 cm) in 4 cm courses, repeat 24x8 cm, and no printed motif: the design comes only from weave structure, smooth light warp-faced satin bricks alternating with diagonally ribbed twill bricks, separated by thin plain-weave mortar lines in the weft colour. Very tactile, quiet luxury. 4 cm loom fringes in the weft colour on the short sides. Under it a cotton percale flat sheet whose top fold shows a 7 cm band of two rows of embroidered bricks: solid satin bricks alternating with outlined bricks filled with fine diagonal lines. At the head two 75x55 cm cushions with a 12 cm band of the same embroidered bricks across the lower part.
 
-Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, more than 2 colours, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, colours outside the Colourway line, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
 
 == صورة 2: من فوق – فلات لاي، 1:1 ==
 ارفع: 1 (01-set-together.png)
 Same set, same room. Top-down view directly above the bed: the woven brick texture across the bed, the sheet band across the top, the two cushions at the head. Square 1:1.
 
-Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, more than 2 colours, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, colours outside the Colourway line, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
 
 == صورة 3: زاوية جانبية مستوى العين، 16:9 ==
 ارفع: 2 (02-coverlet-weave.png)
 Same set, same room. Eye-level side view, raking light revealing the difference between the smooth satin bricks and the ribbed twill bricks, fringes hanging at the foot. Wide 16:9.
 
-Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, more than 2 colours, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, colours outside the Colourway line, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
 
 == صورة 4: ماكرو النسيج، 4:5 ==
 ارفع: 2 (02-coverlet-weave.png)
 Same set. Extreme close-up of two neighbouring bricks: glossy smooth satin next to diagonal twill ribs, the plain-weave mortar line between them, real cotton yarns, shallow depth of field.
 
-Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, more than 2 colours, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, colours outside the Colourway line, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
 
 == صورة 5: ماكرو التطريز، 4:5 ==
 ارفع: 4 (04-piece-2.png)
-Same set. Close-up of the cushion brick band: solid satin bricks beside outlined bricks with fine diagonal running lines, crisp machine stitches, on off-white cotton.
+Same set. Close-up of the cushion brick band: solid satin bricks beside outlined bricks with fine diagonal running lines, crisp machine stitches.
 
-Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, more than 2 colours, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, colours outside the Colourway line, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
 
 == صورة 6: ستوري – الخدادية، 9:16 ==
 ارفع: 4 (04-piece-2.png)
 Same set, same room. Vertical close shot of one cushion with its brick band in focus, the woven bedspread softly blurred. 9:16.
 
-Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, more than 2 colours, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, colours outside the Colourway line, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
 
 == صورة 7: الطقم متطبق، 1:1 ==
 ارفع: 1 (01-set-together.png)
 Same set. The bedspread folded on a pale oak bench showing the brick texture and fringes, the folded sheet on top with its brick band, one cushion leaning on the stack. Square 1:1.
 
-Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, more than 2 colours, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+Avoid: flowers, leaves, medallions, diamonds, basket weave, checks, gingham, printed bricks, wall or stone look, colours outside the Colourway line, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
