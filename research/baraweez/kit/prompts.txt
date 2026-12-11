@@ -1,0 +1,47 @@
+براويز – برومبتات الطقم الكامل بالخمس ألوان
+
+== 1. الستايل الثابت: أول رسالة في الشات (ارفع معاه 01 و02 و03 بتوع اللون اللي هتشتغل عليه) ==
+For every image in this chat: photorealistic editorial interior photography for a quiet-luxury Egyptian home-textile brand. Calm, airy bedroom, warm off-white plaster walls, pale natural oak, linen curtains, soft natural morning light from a side window, gentle realistic shadows. Fabrics look real: matte cotton, visible weave texture, natural soft creases, no plastic sheen. Minimal styling: at most one ceramic vase with a few dry stems. Shot on a full-frame camera, true-to-life colours, no filters. No people, no text, no logos, no watermark.
+The product is a 3-piece set: (1) a woven cotton jacquard bedspread, (2) a plain cotton percale flat sheet with a narrow embroidered band on the turn-down, (3) two 75x55 cm cushions with a 5 cm flat flange and one small embroidered motif in the top corner. Nothing else on the bed: no duvet cover, no pillowcases, no bed runner, no throw.
+Bedspread construction (follow exactly): double-cloth jacquard, 100% cotton, tone-on-tone. Large concentric squares (34, 24, 14 and 4 cm) in a straight 40x40 cm repeat; each square outline is a soft PUFFED ridge about 1 cm wide, woven INTO the cloth (the two layers separate and a soft cotton filler yarn sits inside the ridge); between the ridges a flat, matte plain-weave ground. The ridges are the same yarn and the same colour as the ground: visible only through light and shadow. NOT embroidered, NOT couched cord, NOT printed. The same square pattern everywhere, also on the parts hanging down the sides (never rotated into diamonds). 10 cm plain border at the head and the foot, then twisted 5-6 cm fringes ONLY on those two short ends; the long sides are plain woven selvedges with NO fringe.
+The images I attach are flat design references: copy the pattern, its scale, the embroidery placement and the colours exactly, but render everything as real fabric in a real room.
+
+== 2. سطر الألوان: الصق واحد بس تحت الستايل ==
+أوف وايت (OW): Colours (off-white): bedspread #ECE6DB (ridges the same colour); flat sheet #F8F5EF with the embroidery band in #B5A996; cushions #ECE6DB with flange stitched in the same colour and the corner embroidery in #B5A996.
+كافيه (CF): Colours (café (cappuccino)): bedspread #A78C74 (ridges the same colour); flat sheet #EFE7DC with the embroidery band in #6B5646; cushions #A78C74 with flange stitched in the same colour and the corner embroidery in #6B5646.
+رصاصي (GR): Colours (warm lead grey): bedspread #A2A3A0 (ridges the same colour); flat sheet #EDECE8 with the embroidery band in #5B5E5E; cushions #A2A3A0 with flange stitched in the same colour and the corner embroidery in #5B5E5E.
+لافندر (LV): Colours (dusty lavender): bedspread #B4AAC4 (ridges the same colour); flat sheet #F1EEF4 with the embroidery band in #6F6684; cushions #B4AAC4 with flange stitched in the same colour and the corner embroidery in #6F6684.
+كشمير (KS): Colours (cashmere (warm rosy beige)): bedspread #D6C2B2 (ridges the same colour); flat sheet #F6EFE8 with the embroidery band in #9A8273; cushions #D6C2B2 with flange stitched in the same colour and the corner embroidery in #9A8273.
+
+== صورة 1: الصورة الرئيسية: الطقم كامل، زاوية 3/4، 4:5 ==
+ارفع: 01-…-<اللون>.png + 02-…-<اللون>.png
+Three-quarter view from the foot corner of a king bed with the full set. The bedspread 240x260 cm covers the bed and drops to the floor on the sides; at the head the flat sheet is folded over the bedspread showing its embroidered band (a row of small concentric squares between two fine lines, exactly like reference 02); the two cushions stand at the head. Fringes only at the foot end. Pattern scale exactly as the 40x40 cm swatch. Portrait 4:5.
+
+Avoid: flowers, leaves, medallions, diamonds, printed pattern, embroidered or couched cord on the bedspread, vertical ribs, stripes, fringe on the long sides, bed runner, duvet cover, pillowcases, extra pillows, throw blanket, high-contrast colours, colours outside the Colours line, shiny polyester, text, logo.
+
+== صورة 2: من الجنب بنور مايل، 16:9 ==
+ارفع: 01-…-<اللون>.png
+Same set, same room. Eye-level side view, low raking window light across the bed so the puffed square ridges cast soft shadows; the long side of the bedspread drapes to the floor with a plain selvedge edge (no fringe) and the SAME square pattern continues on the drop. Wide 16:9.
+
+Avoid: flowers, leaves, medallions, diamonds, printed pattern, embroidered or couched cord on the bedspread, vertical ribs, stripes, fringe on the long sides, bed runner, duvet cover, pillowcases, extra pillows, throw blanket, high-contrast colours, colours outside the Colours line, shiny polyester, text, logo.
+
+== صورة 3: ماكرو النسيج، 4:5 ==
+ارفع: 01-…-<اللون>.png
+Extreme close-up of the bedspread: the corner of one square, where a soft puffed ridge about 1 cm wide turns 90 degrees. The ridge is woven: the same plain-weave yarns of the ground rise into a padded ridge, you can see the cloth continuing over it, no stitching, no cord, no satin. Shallow depth of field, real cotton. Portrait 4:5.
+
+Avoid: flowers, leaves, medallions, diamonds, printed pattern, embroidered or couched cord on the bedspread, vertical ribs, stripes, fringe on the long sides, bed runner, duvet cover, pillowcases, extra pillows, throw blanket, high-contrast colours, colours outside the Colours line, shiny polyester, text, logo.
+
+== صورة 4: الخدادية والقلبة، 4:5 ==
+ارفع: 03-…-<اللون>.png
+Close detail at the head of the bed: one cushion leaning on the headboard, its 5 cm flat flange and the small embroidered concentric-square motif in the top right corner (fine triple-run lines with a tiny satin square in the centre); below it the folded-over sheet with the embroidered band, and the edge of the woven bedspread. Exactly like reference 03. Portrait 4:5.
+
+Avoid: flowers, leaves, medallions, diamonds, printed pattern, embroidered or couched cord on the bedspread, vertical ribs, stripes, fringe on the long sides, bed runner, duvet cover, pillowcases, extra pillows, throw blanket, high-contrast colours, colours outside the Colours line, shiny polyester, text, logo.
+
+== صورة 5: متطبقة على بنش، 1:1 ==
+ارفع: 01-…-<اللون>.png
+The bedspread folded in neat layers on a pale oak bench at the foot of the bed, the fringed short end hanging at the front, the puffed square ridges visible on the folds; the two cushions stacked beside it. Square 1:1.
+
+Avoid: flowers, leaves, medallions, diamonds, printed pattern, embroidered or couched cord on the bedspread, vertical ribs, stripes, fringe on the long sides, bed runner, duvet cover, pillowcases, extra pillows, throw blanket, high-contrast colours, colours outside the Colours line, shiny polyester, text, logo.
+
+== لو حاجة طلعت غلط ==
+Fix and regenerate, same room, light and colours: fringes ONLY on the two short ends; no bed runner or coloured band across the bed; the same square pattern on the side drops (no diamonds); the ridges are woven puffed double-cloth, not embroidered cord; no ribs between the squares.
