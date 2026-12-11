@@ -31,10 +31,12 @@ const SPEC={
  test:'عينة 50 × 50 سم فيها مربع كامل، بخط 8 مم أفقي و10 مم رأسي وحشو قطن. تتغسل 40° وتتنشف، ونقيس: البروز باين في الاتجاهين؟ ونسبة الانكماش في الخطوط والأرضية؟ ووزن المتر.'
 };
 const SHEET={
- fab:'بيركال قطن سادة، بالدرجة الفاتحة (L) من كل لون، 240 × 260 سم.',
- band:'شريط تطريز ارتفاعه 70 مم على القلبة، بيبدأ 80 مم من حرف القلبة (مبدئي).',
- motif:'براويز صغيرة: 3 مربعات جوه بعض 40 و26 و12 مم بخط Triple Run، وفي النص مربع ساتان 4 مم. المسافة بين المراكز 100 مم، يعني 4 براويز في تكرار الـ 400 مم على ماكينة الـ 40 (و6 على الـ 60). وفوقهم وتحتهم خط Triple Run بالعرض كله، على بعد 8 مم من حرف الشريط.',
- thread:'لون واحد من 8: الدرجة الغامقة (D) من كل لون.'
+ fab:'بيركال قطن سادة بالدرجة الفاتحة (L) من كل لون، 240 × 260 سم. ومعاها قلبة.',
+ band:'شريط تطريز ارتفاعه 110 مم بالعرض كله، وبيبدأ 80 مم تحت حرف القلبة (مبدئي).',
+ motif:'«براويز متصلة»: خط Triple Run في نص الشريط، ومتعلق عليه براويز كبيرة وصغيرة بالتبادل كل 100 مم. البرواز الكبير 3 مربعات 70 و50 و30 مم وفي نصه مربع ساتان 6 مم. والصغير مربعين 30 و14 مم وفي نصه مربع ساتان 4 مم. وفوق وتحت الشريط خط دبل (خطين Triple Run بينهم 6 مم)، زي الخط البارز في الكوفرتة.',
+ rep:'تكرار 400 مم = المسافة بين الرؤوس على ماكينة الـ 40، وفيه كبير وصغير وكبير وصغير على 50 و150 و250 و350 مم. يعني مفيش برواز بيعدي حد الراس، واللي بيعدي الخطوط بس. 2400 ÷ 400 = 6 تكرارات، فالبراويز بتقفل نضيف عند حرف الملاية من الناحيتين.',
+ thread:'لونين من 8: البراويز بالدرجة الغامقة (D)، والخطوط بدرجة نصّية بين الأساسية والغامقة، عشان الشريط يفضل هادي والبراويز هي اللي تبان.',
+ stitch:''
 };
 const CUSH={
  fab:'قطن سادة بالدرجة الأساسية (M)، نفس لون الكوفرتة. صافي 75 عرض × 55 ارتفاع.',
@@ -58,11 +60,20 @@ const DEFS=`<svg width="0" height="0" style="position:absolute" aria-hidden="tru
 
 // تطريز (وحدة = مم): مربعات Triple Run
 const tsq=(cx,cy,s)=>`M${cx-s/2} ${cy-s/2}h${s}v${s}h${-s}Z`;
-function bandSVG(c,len=400,{prod=false}={}){ // شريط الملاية 70 مم
- const col=prod?'#000':c.D,w=prod?.6:1.1;let p='';
- for(let x=50;x<len;x+=100)p+=[40,26,12].map(s=>tsq(x,35,s)).join('');
- const sat=[];for(let x=50;x<len;x+=100)sat.push(`<rect x="${x-2}" y="33" width="4" height="4" fill="${col}"/>`);
- return `<path d="${p}M0 8H${len}M0 62H${len}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linejoin="miter"/>${sat.join('')}`}
+// شريط الملاية «براويز متصلة» 110 مم: كبير/صغير بالتبادل كل 100 مم
+const BIG=[70,50,30],SML=[30,14];
+const bandParts=len=>{const big=[],sml=[];for(let x=50;x<len;x+=100)(((x-50)/100)%2?sml:big).push(x);return{big,sml}};
+function bandSVG(c,len=400,{prod=false}={}){
+ const cF=prod?'#000':c.D,cL=prod?'#888':mix(c.M,c.D,.4),w=prod?.6:1.1;const{big,sml}=bandParts(len);
+ let f='',sat='';for(const x of big){f+=BIG.map(s=>tsq(x,55,s)).join('');sat+=`<rect x="${x-3}" y="52" width="6" height="6" fill="${cF}"/>`}
+ for(const x of sml){f+=SML.map(s=>tsq(x,55,s)).join('');sat+=`<rect x="${x-2}" y="53" width="4" height="4" fill="${cF}"/>`}
+ // الخط اللي في النص بيتقطع عند كل برواز
+ const edges=[...big.map(x=>[x-35,x+35]),...sml.map(x=>[x-15,x+15])].sort((a,b)=>a[0]-b[0]);let l='',from=0;
+ for(const[a,b]of edges){if(a>from)l+=`M${from} 55H${a}`;from=b}if(from<len)l+=`M${from} 55H${len}`;
+ return `<path d="M0 8H${len}M0 14H${len}M0 96H${len}M0 102H${len}${l}" fill="none" stroke="${cL}" stroke-width="${w}"/><path d="${f}" fill="none" stroke="${cF}" stroke-width="${w}"/>${sat}`}
+// عدد الغرز التقريبي لتكرار 400 مم (Triple Run بغرزة 2.5 مم)
+const STITCH=(()=>{const run=4*400+2*BIG.reduce((a,s)=>a+4*s,0)+2*SML.reduce((a,s)=>a+4*s,0)+4*50;const sat=2*40+2*25;const r=Math.round((run*3/2.5+sat)/100)*100;return{run,r,sheet:r*6}})();
+SHEET.stitch=`تقريبًا ${STITCH.r.toLocaleString('en')} غرزة في التكرار، و${STITCH.sheet.toLocaleString('en')} للملاية (Triple Run بغرزة 2.5 مم). الرقم الحقيقي من برنامج التطريز.`;
 function cushionMotif(c,cx,cy,{prod=false}={}){const col=prod?'#000':c.D,w=prod?.6:1.4;
  return `<path d="${[90,60,30].map(s=>tsq(cx,cy,s)).join('')}" fill="none" stroke="${col}" stroke-width="${w}"/><rect x="${cx-5}" y="${cy-5}" width="10" height="10" fill="${col}"/>`}
 
@@ -74,19 +85,19 @@ function cushionSVG(k,W=750,H=550){const c=CW[k];
  ${cushionMotif(c,W-120,120)}</svg>`}
 // القلبة (مم)
 function sheetSVG(k,len=600){const c=CW[k];
- return `<svg viewBox="0 0 ${len} 220" xmlns="http://www.w3.org/2000/svg"><rect width="${len}" height="220" fill="url(#wvL_${k})"/>
- <path d="M0 40H${len}" stroke="${c.D}" stroke-width=".8" opacity=".35"/><g transform="translate(0 80)">${bandSVG(c,len)}</g>
- <rect y="214" width="${len}" height="6" fill="#00000010"/></svg>`}
+ return `<svg viewBox="0 0 ${len} 260" xmlns="http://www.w3.org/2000/svg"><rect width="${len}" height="260" fill="url(#wvL_${k})"/>
+ <path d="M0 40H${len}" stroke="${c.D}" stroke-width=".8" opacity=".35"/><g transform="translate(0 120)">${bandSVG(c,len)}</g>
+ <rect y="254" width="${len}" height="6" fill="#00000010"/></svg>`}
 // سرير من فوق (سم)
 function bedSVG(k){const c=CW[k];
  const fr=[];for(let x=1;x<240;x+=2.4)fr.push(`<path d="M${x} 270q.4 3 -.2 6" stroke="${c.sh}" stroke-width=".9" fill="none" stroke-linecap="round"/>`);
- const band=[];for(let x=12;x<240;x+=10)band.push([4,2.6,1.2].map(s=>`<rect x="${x-s/2}" y="${36.5-s/2}" width="${s}" height="${s}" fill="none" stroke="${c.D}" stroke-width=".14"/>`).join(''));
+ const band=[`<g transform="translate(0 27) scale(.1)">${bandSVG(c,2400).replace(/stroke-width="1.1"/g,'stroke-width="2.2"')}</g>`];
  const cush=x=>`<g transform="translate(${x} -6)"><rect width="75" height="55" rx="2" fill="url(#wv_${k})" stroke="${c.sh}" stroke-width=".4"/><rect x="5" y="5" width="65" height="45" fill="none" stroke="${c.sh}" stroke-width=".25" stroke-dasharray=".8 .5"/>${[9,6,3].map(s=>`<rect x="${63-s/2}" y="${12-s/2}" width="${s}" height="${s}" fill="none" stroke="${c.D}" stroke-width=".25"/>`).join('')}<rect x="62.5" y="11.5" width="1" height="1" fill="${c.D}"/></g>`;
  return `<svg viewBox="-12 -42 264 330" xmlns="http://www.w3.org/2000/svg"><rect x="-12" y="-42" width="264" height="330" fill="#EFEAE2"/>
  <rect x="-2" y="-38" width="244" height="24" rx="4" fill="#B9AD9C"/>
  <rect x="0" y="-14" width="240" height="60" fill="url(#wvL_${k})" stroke="#0002" stroke-width=".4"/>
- <rect x="0" y="20" width="240" height="26" fill="url(#wvL_${k})"/><path d="M0 20H240" stroke="#0002" stroke-width=".4"/>
- <path d="M0 32.7H240M0 40.3H240" stroke="${c.D}" stroke-width=".14"/>${band.join('')}
+ <rect x="0" y="14" width="240" height="32" fill="url(#wvL_${k})"/><path d="M0 14H240" stroke="#0002" stroke-width=".4"/>
+ ${band.join('')}
  ${cush(22)}${cush(143)}
  <g transform="translate(0 20)"><rect x="0" y="26" width="240" height="224" fill="url(#bw_${k})"/><rect x="0" y="240" width="240" height="10" fill="url(#wv_${k})"/></g>
  <rect x="0" y="46" width="240" height="224" fill="none" stroke="#0003" stroke-width=".5"/>${fr.join('')}</svg>`}
@@ -101,25 +112,27 @@ const PROD={
  'coverlet-repeat-400mm.svg':`<svg xmlns="http://www.w3.org/2000/svg" width="400mm" height="400mm" viewBox="0 0 400 400"><title>براويز – وحدة التكرار 400×400 مم. الأسود = خط بارز (حشو بين الطبقتين)، الأبيض = أرضية مربوطة. خط أفقي 8 مم، رأسي 10 مم.</title><rect width="400" height="400" fill="#fff"/>${prodTile()}</svg>`,
  'coverlet-layout-240x260.svg':(()=>{let t='';for(let i=0;i<6;i++)for(let j=0;j<6;j++)t+=`<g transform="translate(${i*400} ${100+j*400})">${prodTile()}</g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="2400mm" height="2600mm" viewBox="0 0 2400 2600"><title>براويز – الكوفرتة كاملة 2400×2600 مم: 6×6 وحدات، و100 مم أرضية سادة في كل طرف، والشراشيب بعدها في الراس والرجلين بس.</title><rect width="2400" height="2600" fill="#fff" stroke="#000" stroke-width="2"/>${t}<path d="M0 100H2400M0 2500H2400" stroke="#888" stroke-dasharray="20 10" stroke-width="2"/></svg>`})(),
- 'sheet-band-400mm-repeat.svg':`<svg xmlns="http://www.w3.org/2000/svg" width="400mm" height="70mm" viewBox="0 0 400 70"><title>براويز – شريط الملاية: تكرار 400 مم (ماكينة الـ 40). مربعات 40/26/12 مم Triple Run، ومربع ساتان 4 مم، وخطين Triple Run على 8 و62 مم. لون واحد.</title><rect width="400" height="70" fill="#fff" stroke="#bbb" stroke-width=".3"/>${bandSVG(null,400,{prod:true})}</svg>`,
+ 'sheet-band-400mm-repeat.svg':`<svg xmlns="http://www.w3.org/2000/svg" width="400mm" height="110mm" viewBox="0 0 400 110"><title>ملاية براويز – شريط «براويز متصلة» 110 مم، تكرار 400 مم (ماكينة الـ 40). كبير 70/50/30 + ساتان 6 مم على 50 و250، وصغير 30/14 + ساتان 4 مم على 150 و350، وخط في النص على 55 مم، وخط دبل على 8/14 و96/102 مم. الأسود = لون 1 (D)، والرمادي = لون 2 (الخطوط).</title><rect width="400" height="110" fill="#fff" stroke="#bbb" stroke-width=".3"/>${bandSVG(null,400,{prod:true})}</svg>`,
+ 'sheet-band-full-2400mm.svg':`<svg xmlns="http://www.w3.org/2000/svg" width="2400mm" height="110mm" viewBox="0 0 2400 110"><title>ملاية براويز – الشريط بعرض الملاية كله 2400 مم = 6 تكرارات.</title><rect width="2400" height="110" fill="#fff" stroke="#bbb" stroke-width=".5"/>${bandSVG(null,2400,{prod:true})}<path d="${[1,2,3,4,5].map(i=>`M${i*400} 0V110`).join('')}" stroke="#c00" stroke-width=".4" stroke-dasharray="3 3"/></svg>`,
  'cushion-placement-750x550.svg':`<svg xmlns="http://www.w3.org/2000/svg" width="750mm" height="550mm" viewBox="0 0 750 550"><title>براويز – الخدادية 750×550 مم: برواز سنجر 50 مم، والتطريز مركزه 120 مم من فوق و120 مم من اليمين.</title><rect width="750" height="550" fill="#fff" stroke="#000" stroke-width="1"/><rect x="50" y="50" width="650" height="450" fill="none" stroke="#777" stroke-dasharray="6 4"/>${cushionMotif(null,630,120,{prod:true})}<path d="M630 0V550M0 120H750" stroke="#c00" stroke-width=".4" stroke-dasharray="4 4"/></svg>`
 };
 for(const f in PROD)fs.writeFileSync(OUT+'production/'+f,PROD[f]);
 
 // ---------- البرومبتات ----------
 const STYLE=`For every image in this chat: photorealistic editorial interior photography for a quiet-luxury Egyptian home-textile brand. Calm, airy bedroom, warm off-white plaster walls, pale natural oak, linen curtains, soft natural morning light from a side window, gentle realistic shadows. Fabrics look real: matte cotton, visible weave texture, natural soft creases, no plastic sheen. Minimal styling: at most one ceramic vase with a few dry stems. Shot on a full-frame camera, true-to-life colours, no filters. No people, no text, no logos, no watermark.
-The product is a 3-piece set: (1) a woven cotton jacquard bedspread, (2) a plain cotton percale flat sheet with a narrow embroidered band on the turn-down, (3) two 75x55 cm cushions with a 5 cm flat flange and one small embroidered motif in the top corner. Nothing else on the bed: no duvet cover, no pillowcases, no bed runner, no throw.
+The product is a 3-piece set: (1) a woven cotton jacquard bedspread, (2) a plain cotton percale flat sheet with an 11 cm embroidered band across the turn-down: fine-line concentric squares, large (7 cm) and small (3 cm) alternating every 10 cm, threaded on a thin centre line, between two double lines; machine embroidery, fine triple-run lines, tiny satin squares in the centres, (3) two 75x55 cm cushions with a 5 cm flat flange and one small embroidered motif in the top corner. Nothing else on the bed: no duvet cover, no pillowcases, no bed runner, no throw.
 Bedspread construction (follow exactly): double-cloth jacquard, 100% cotton, tone-on-tone. Large concentric squares (34, 24, 14 and 4 cm) in a straight 40x40 cm repeat; each square outline is a soft PUFFED ridge about 1 cm wide, woven INTO the cloth (the two layers separate and a soft cotton filler yarn sits inside the ridge); between the ridges a flat, matte plain-weave ground. The ridges are the same yarn and the same colour as the ground: visible only through light and shadow. NOT embroidered, NOT couched cord, NOT printed. The same square pattern everywhere, also on the parts hanging down the sides (never rotated into diamonds). 10 cm plain border at the head and the foot, then twisted 5-6 cm fringes ONLY on those two short ends; the long sides are plain woven selvedges with NO fringe.
 The images I attach are flat design references: copy the pattern, its scale, the embroidery placement and the colours exactly, but render everything as real fabric in a real room.`;
-const colourLine=c=>`Colours (${c.en}): bedspread ${c.M} (ridges the same colour); flat sheet ${c.L} with the embroidery band in ${c.D}; cushions ${c.M} with flange stitched in the same colour and the corner embroidery in ${c.D}.`;
+const colourLine=c=>`Colours (${c.en}): bedspread ${c.M} (ridges the same colour); flat sheet ${c.L} with the embroidered squares in ${c.D} and the embroidered lines in ${mix(c.M,c.D,.4)}; cushions ${c.M} with flange stitched in the same colour and the corner embroidery in ${c.D}.`;
 const SHOTS=[
- {t:'الصورة الرئيسية: الطقم كامل، زاوية 3/4، 4:5',up:['01','02'],p:`Three-quarter view from the foot corner of a king bed with the full set. The bedspread 240x260 cm covers the bed and drops to the floor on the sides; at the head the flat sheet is folded over the bedspread showing its embroidered band (a row of small concentric squares between two fine lines, exactly like reference 02); the two cushions stand at the head. Fringes only at the foot end. Pattern scale exactly as the 40x40 cm swatch. Portrait 4:5.`},
+ {t:'الصورة الرئيسية: الطقم كامل، زاوية 3/4، 4:5',up:['01','02'],p:`Three-quarter view from the foot corner of a king bed with the full set. The bedspread 240x260 cm covers the bed and drops to the floor on the sides; at the head the flat sheet is folded over the bedspread showing its embroidered band (connected concentric squares, exactly like references 02 and 04); the two cushions stand at the head. Fringes only at the foot end. Pattern scale exactly as the 40x40 cm swatch. Portrait 4:5.`},
  {t:'من الجنب بنور مايل، 16:9',up:['01'],p:`Same set, same room. Eye-level side view, low raking window light across the bed so the puffed square ridges cast soft shadows; the long side of the bedspread drapes to the floor with a plain selvedge edge (no fringe) and the SAME square pattern continues on the drop. Wide 16:9.`},
  {t:'ماكرو النسيج، 4:5',up:['01'],p:`Extreme close-up of the bedspread: the corner of one square, where a soft puffed ridge about 1 cm wide turns 90 degrees. The ridge is woven: the same plain-weave yarns of the ground rise into a padded ridge, you can see the cloth continuing over it, no stitching, no cord, no satin. Shallow depth of field, real cotton. Portrait 4:5.`},
  {t:'الخدادية والقلبة، 4:5',up:['03'],p:`Close detail at the head of the bed: one cushion leaning on the headboard, its 5 cm flat flange and the small embroidered concentric-square motif in the top right corner (fine triple-run lines with a tiny satin square in the centre); below it the folded-over sheet with the embroidered band, and the edge of the woven bedspread. Exactly like reference 03. Portrait 4:5.`},
+ {t:'ملاية براويز لوحدها، 4:5',up:['04'],p:`The flat sheet on its own, as a product shot: the bed made with only the sheet folded back at the head over a plain duvet-free mattress top, the 11 cm embroidered band of connected concentric squares running the full width of the turn-down, crisp percale, fine machine-embroidery lines slightly raised, exactly like reference 04. Close three-quarter view of the turn-down. Portrait 4:5.`},
  {t:'متطبقة على بنش، 1:1',up:['01'],p:`The bedspread folded in neat layers on a pale oak bench at the foot of the bed, the fringed short end hanging at the front, the puffed square ridges visible on the folds; the two cushions stacked beside it. Square 1:1.`}
 ];
-const NEG='flowers, leaves, medallions, diamonds, printed pattern, embroidered or couched cord on the bedspread, vertical ribs, stripes, fringe on the long sides, bed runner, duvet cover, pillowcases, extra pillows, throw blanket, high-contrast colours, colours outside the Colours line, shiny polyester, text, logo.';
+const NEG='flowers, wide satin fills, colourful embroidery, leaves, medallions, diamonds, printed pattern, embroidered or couched cord on the bedspread, vertical ribs, stripes, fringe on the long sides, bed runner, duvet cover, pillowcases, extra pillows, throw blanket, high-contrast colours, colours outside the Colours line, shiny polyester, text, logo.';
 const FIX=`Fix and regenerate, same room, light and colours: fringes ONLY on the two short ends; no bed runner or coloured band across the bed; the same square pattern on the side drops (no diamonds); the ridges are woven puffed double-cloth, not embroidered cord; no ribs between the squares.`;
 
 (async()=>{
@@ -130,17 +143,17 @@ const FIX=`Fix and regenerate, same room, light and colours: fringes ONLY on the
  const det=k=>`<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg"><rect width="1000" height="1250" fill="#EFEAE2"/>
   <g transform="translate(125 60) scale(1)">${cushionSVG(k).replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'')}</g>
   <g transform="translate(0 640) scale(1.667)">${sheetSVG(k,600).replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'')}</g>
-  <g transform="translate(0 1010)"><svg width="1000" height="240" viewBox="0 0 100 24" preserveAspectRatio="xMidYMid slice"><rect width="100" height="24" fill="url(#bw_${k})"/></svg></g></svg>`;
+  <g transform="translate(0 1075)"><svg width="1000" height="175" viewBox="0 0 100 17.5" preserveAspectRatio="xMidYMid slice"><rect width="100" height="17.5" fill="url(#bw_${k})"/></svg></g></svg>`;
  const files={};
  for(const k of K){files[k]={s:OUT+`kit/01-swatch-40cm-${k}.png`,b:OUT+`kit/02-set-top-view-${k}.png`,d:OUT+`kit/03-cushion-sheet-${k}.png`};
-  await png(swatchSVG(k),1400,1400,files[k].s);await png(bedSVG(k),1320,1650,files[k].b);await png(det(k),1000,1250,files[k].d)}
+  await png(swatchSVG(k),1400,1400,files[k].s);await png(bedSVG(k),1320,1650,files[k].b);await png(det(k),1000,1250,files[k].d);files[k].sh=OUT+`kit/04-sheet-${k}.png`;await png(sheetSVG(k,800),1600,520,files[k].sh)}
  // كارتة الألوان (5 ألوان جنب بعض)
  const card=`<svg viewBox="0 0 2000 840" xmlns="http://www.w3.org/2000/svg"><rect width="2000" height="840" fill="#fff"/>${K.map((k,i)=>{const c=CW[k],x=20+i*396;return `<g transform="translate(${x} 20)"><svg width="376" height="376" viewBox="0 0 40 40"><rect width="40" height="40" fill="url(#bw_${k})"/></svg><rect y="396" width="376" height="110" fill="${c.L}"/><g transform="translate(0 400) scale(.94)">${bandSVG(c,400).replace(/stroke-width="1.1"/g,'stroke-width="1.4"')}</g><g transform="translate(0 526) scale(.5)">${cushionSVG(k).replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'')}</g></g>`}).join('')}</svg>`;
  await png(card,2000,840,OUT+'colour-card.png');
 
  // prompts.txt
  const txt=['براويز – برومبتات الطقم الكامل بالخمس ألوان','',
-  '== 1. الستايل الثابت: أول رسالة في الشات (ارفع معاه 01 و02 و03 بتوع اللون اللي هتشتغل عليه) ==',STYLE,'',
+  '== 1. الستايل الثابت: أول رسالة في الشات (ارفع معاه 01 و02 و03 و04 بتوع اللون اللي هتشتغل عليه) ==',STYLE,'',
   '== 2. سطر الألوان: الصق واحد بس تحت الستايل ==',...K.map(k=>`${CW[k].n} (${k}): ${colourLine(CW[k])}`),'',
   ...SHOTS.map((s,i)=>`== صورة ${i+1}: ${s.t} ==\nارفع: ${s.up.map(u=>u+'-…-<اللون>.png').join(' + ')}\n${s.p}\n\nAvoid: ${NEG}\n`),
   '== لو حاجة طلعت غلط ==',FIX].join('\n');
@@ -160,22 +173,22 @@ pre{direction:ltr;text-align:left;white-space:pre-wrap;font-family:'DejaVu Sans 
  const colTable=`<table><tr><th>اللون</th><th style="width:auto">الكوفرتة (M)</th><th style="width:auto">الملاية (L)</th><th style="width:auto">خيط التطريز (D)</th><th style="width:auto">الخدادية (M)</th></tr>${K.map(k=>{const c=CW[k];const s=h=>`<span class="sw" style="background:${h}"></span><span dir="ltr">${h}</span>`;return `<tr><td>${c.n}${k==='KS'?' <span class="warn">⚠️ مستني العينة</span>':''}</td><td>${s(c.M)}</td><td>${s(c.L)}</td><td>${s(c.D)}</td><td>${s(c.M)}</td></tr>`}).join('')}</table><p class="sub">كل الأكواد تقريبية، وتتطابق على كارتة الصباغة وكارتة الخيط.</p>`;
  const rows=(o,lab)=>`<table>${Object.keys(o).map(x=>`<tr><th>${lab[x]}</th><td>${esc(o[x])}</td></tr>`).join('')}</table>`;
  const SL={size:'المقاس',rep:'التكرار',len:'الطول',frames:'الرسمة',line:'عرض الخط',constr:'التركيب',ground:'الأرضية',yarn:'الخيوط',dye:'الصباغة',fringe:'الشراشيب',loom:'النول',test:'العينة'};
- const ShL={fab:'القماش',band:'الشريط',motif:'التطريز',thread:'الخيط'},CL={fab:'القماش',flange:'البرواز',motif:'التطريز',thread:'الخيط'};
+ const ShL={fab:'القماش',band:'الشريط',motif:'التطريز',rep:'التكرار',thread:'الخيط',stitch:'الغرز'},CL={fab:'القماش',flange:'البرواز',motif:'التطريز',thread:'الخيط'};
  const u=f=>'file://'+f;
  const tech=`${head}<section class="pg"><h1>براويز</h1><p class="sub">موديل كامل: كوفرتة جاكار + ملاية مطرزة + 2 خدادية. مواصفات التنفيذ، 2026-12-11.</p>
  <img src="${u(OUT+'colour-card.png')}" style="border:1px solid #e4ddd2;border-radius:5px">
  <h2>الألوان الخمسة</h2>${colTable}</section>
  <section class="pg"><h2>1. الكوفرتة (للمقاول)</h2>${rows(SPEC,SL)}
  <div class="box"><h3>ملفات الرسم بالمقاس الحقيقي</h3>production/coverlet-repeat-400mm.svg (الوحدة)، وproduction/coverlet-layout-240x260.svg (الكوفرتة كاملة). الأسود = الخط البارز (حشو)، والأبيض = الأرضية المربوطة.</div></section>
- <section><h2>2. الملاية</h2>${rows(SHEET,ShL)}<div class="box"><h3>ملف التطريز</h3>production/sheet-band-400mm-repeat.svg. ملف الـ DST نفسه بيتعمل على برنامج التطريز عندكم، والملف ده مرجع للمقاسات.</div>
+ <section><h2>2. ملاية براويز</h2><img src="${u(OUT+'kit/04-sheet-OW.png')}" style="width:100%;border:1px solid #e4ddd2;border-radius:5px;margin-bottom:3mm">${rows(SHEET,ShL)}<div class="box"><h3>ملف التطريز</h3>production/sheet-band-400mm-repeat.svg (التكرار) و production/sheet-band-full-2400mm.svg (عرض الملاية كله). ملف الـ DST نفسه بيتعمل على برنامج التطريز عندكم، والملف ده مرجع للمقاسات.</div>
  <h2>3. الخداديتين</h2>${rows(CUSH,CL)}<div class="box"><h3>ملف المكان</h3>production/cushion-placement-750x550.svg</div>
  <h2>اللي محتاج يتأكد</h2><table><tr><td>1. مقاس الكوفرتة 240 × 260.</td></tr><tr><td>2. المقاول: جاكار إلكتروني بطبقتين، وعدد الخطاطيف والفتل في السنتي، وعرض النول.</td></tr><tr><td>3. عينة 50 × 50 واختبار الغسيل: البروز في الاتجاهين، والانكماش، والوزن.</td></tr><tr><td>4. لون الكشمير من العينة، ومطابقة الخمس ألوان على كارتة الصباغة والخيط.</td></tr><tr><td>5. مكان شريط الملاية من حرف القلبة (80 مم مبدئي).</td></tr></table></section></body></html>`;
  const pdfp=await b.newPage();
  fs.writeFileSync(TMP,tech);await pdfp.goto('file://'+TMP);await pdfp.waitForTimeout(1500);
  await pdfp.pdf({path:OUT+'baraweez-tech.pdf',format:'A4',printBackground:true,margin:{top:'12mm',bottom:'12mm',left:'12mm',right:'12mm'}});
- const pr=`${head}<section class="pg"><h1>براويز: برومبتات الطقم</h1><p class="sub">الصور اللي تترفع في فولدر kit، ولكل لون 3 صور: 01 القصاصة، و02 الطقم من فوق، و03 الخدادية والقلبة.</p>
+ const pr=`${head}<section class="pg"><h1>براويز: برومبتات الطقم</h1><p class="sub">الصور اللي تترفع في فولدر kit، ولكل لون 4 صور: 01 القصاصة، و02 الطقم من فوق، و03 الخدادية والقلبة، و04 ملاية براويز.</p>
  <div class="g5">${K.map(k=>`<div><img src="${u(files[k].b)}">${CW[k].n}</div>`).join('')}</div>
- <div class="box" style="margin-top:4mm"><h3>طريقة الشغل</h3><ol style="margin:0;padding-inline-start:6mm"><li>شات جديد لكل لون.</li><li>أول رسالة: الستايل الثابت + سطر اللون، وارفع معاهم <span class="num">01</span><span class="num">02</span><span class="num">03</span> بتوع اللون ده.</li><li>بعدين الصور بالترتيب، ومع كل واحدة الصورة المكتوبة.</li><li>لو حاجة طلعت غلط ابعت جملة التصليح اللي في الآخر.</li></ol></div></section>
+ <div class="box" style="margin-top:4mm"><h3>طريقة الشغل</h3><ol style="margin:0;padding-inline-start:6mm"><li>شات جديد لكل لون.</li><li>أول رسالة: الستايل الثابت + سطر اللون، وارفع معاهم <span class="num">01</span><span class="num">02</span><span class="num">03</span><span class="num">04</span> بتوع اللون ده.</li><li>بعدين الصور بالترتيب، ومع كل واحدة الصورة المكتوبة.</li><li>لو حاجة طلعت غلط ابعت جملة التصليح اللي في الآخر.</li></ol></div></section>
  <section><div class="box"><h3>الستايل الثابت</h3><pre>${esc(STYLE)}</pre></div>
  <div class="box"><h3>سطر الألوان (واحد بس)</h3>${K.map(k=>`<div style="margin:1mm 0 .5mm">${CW[k].n}</div><pre>${esc(colourLine(CW[k]))}</pre>`).join('')}</div>
  ${SHOTS.map((s,i)=>`<div class="box"><h3>صورة ${i+1}: ${esc(s.t)}</h3><div>ارفع: ${s.up.map(x=>`<span class="num">${x}</span>`).join('')}</div><pre>${esc(s.p)}\n\nAvoid: ${esc(NEG)}</pre></div>`).join('')}
@@ -189,7 +202,7 @@ pre{direction:ltr;text-align:left;white-space:pre-wrap;font-family:'DejaVu Sans 
   <div class="hero"><figure><svg viewBox="0 0 80 80" role="img" aria-label="الكوفرتة ${CW[k].n}، 80 × 80 سم">${strip(swatch80(k))}</svg><figcaption>الكوفرتة: 80 × 80 سم (4 وحدات)</figcaption></figure>
   <figure><svg viewBox="-12 -42 264 330" role="img" aria-label="الطقم من فوق">${strip(bedSVG(k))}</svg><figcaption>الطقم من فوق</figcaption></figure></div>
   <div class="two"><figure><svg viewBox="-20 -20 790 590" role="img" aria-label="الخدادية">${strip(cushionSVG(k))}</svg><figcaption>الخدادية 75 × 55</figcaption></figure>
-  <figure><svg viewBox="0 0 600 220" role="img" aria-label="قلبة الملاية">${strip(sheetSVG(k))}</svg><figcaption>قلبة الملاية والشريط المطرز</figcaption></figure></div></div>`).join('');
+  <figure><svg viewBox="0 0 600 260" role="img" aria-label="قلبة الملاية">${strip(sheetSVG(k))}</svg><figcaption>قلبة الملاية والشريط المطرز</figcaption></figure></div></div>`).join('');
  const page=`<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>براويز: الموديل الكامل</title><meta name="claude:search" content="صفحة موديل كوفرتة جاكار براويز: مربعات متداخلة بارزة لون في لون، مع ملاية بشريط مطرز وخداديتين ببرواز. أزرار لاختيار واحد من خمس ألوان وعرض الكوفرتة والطقم والخدادية والقلبة، وجداول مواصفات النسيج والتطريز. ملف موديل وتك باك لمنتج مفروشات.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
 <style>:root{--ink:#2b2722;--mute:#6b6257;--line:#e1d9cc;--bg:#faf8f4}
@@ -213,7 +226,7 @@ ${views}
 <table><thead><tr><th>اللون</th><th>الكوفرتة والخدادية (M)</th><th>الملاية (L)</th><th>خيط التطريز (D)</th></tr></thead><tbody>${K.map(k=>{const c=CW[k],s=h=>`<span class="sw" style="background:${h}"></span><span dir="ltr">${h}</span>`;return `<tr><td>${c.n}${k==='KS'?' <span class="warn">⚠️ مستني العينة</span>':''}</td><td>${s(c.M)}</td><td>${s(c.L)}</td><td>${s(c.D)}</td></tr>`}).join('')}</tbody></table>
 <p class="lead">الأكواد تقريبية، وتتطابق على كارتة الصباغة وكارتة الخيط.</p>
 <h2>1. الكوفرتة (للمقاول)</h2><table>${Object.keys(SPEC).map(x=>`<tr><th>${SL[x]}</th><td>${esc(SPEC[x])}</td></tr>`).join('')}</table>
-<h2>2. الملاية</h2><table>${Object.keys(SHEET).map(x=>`<tr><th>${ShL[x]}</th><td>${esc(SHEET[x])}</td></tr>`).join('')}</table>
+<h2>2. ملاية براويز</h2><table>${Object.keys(SHEET).map(x=>`<tr><th>${ShL[x]}</th><td>${esc(SHEET[x])}</td></tr>`).join('')}</table>
 <h2>3. الخداديتين</h2><table>${Object.keys(CUSH).map(x=>`<tr><th>${CL[x]}</th><td>${esc(CUSH[x])}</td></tr>`).join('')}</table>
 <h2>اللي محتاج يتأكد</h2><div class="note"><ol style="margin:0">
 <li>مقاس الكوفرتة 240 × 260.</li><li>المقاول: جاكار إلكتروني بطبقتين، وعدد الخطاطيف والفتل في السنتي، وعرض النول.</li>
