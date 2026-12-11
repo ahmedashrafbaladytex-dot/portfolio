@@ -41,7 +41,7 @@ const M=[
   motif:'مجموعات 3 دواير جوه بعض، نص القطر 3 و6 و9 سم، والمجموعات بتلمس بعض بالكاد، فبتبان زي موج متداخل.',
   line:'الخط البارز 8–9 مم. الدواير مفيهاش اتجاه واحد، فالجزء الرأسي من الدايرة هيبقى أهدى شوية من الأفقي. نشوفه في العينة، ولو باين قوي نعرّض الخط لـ 10 مم.',
   constr:'زي براويز بالظبط: جاكار دبل كلوث، والحشو في الخطوط بس. الأرضية الطبقتين مربوطين.',
-  loom:'جاكار إلكتروني بطبقتين. الدوبي ميعرفش يعمل دواير.',
+  loom:'جاكار إلكتروني بطبقتين. ✅ المقاول بيشتغل طبقتين عادي (أحمد، 2026-12-11). الدوبي ميعرفش يعمل دواير.',
   edge:'شراشيب مبرومة 5–6 سم في الراس والرجلين بس.'},
  en:'groups of three concentric circles (3, 6 and 9 cm radius) in a half-drop 24x24 cm repeat, the groups just touching like ripples on water; each circle is a soft PUFFED ridge about 9 mm wide woven INTO a double cloth (cotton filler inside the ridge), on a flat matte plain-weave ground, tone-on-tone',
  edgeEn:'10 cm plain border at head and foot, then twisted 5-6 cm fringes ONLY on those two short ends; long sides plain selvedges',
@@ -61,7 +61,7 @@ const M=[
   motif:'ضلوع عرضها 6 مم، وبينها 6 مم أرضية مسطحة، ماشية في زجزاج: 20 سم طالع و20 سم نازل، والفرق في الارتفاع 10 سم.',
   line:'الضلع 6 مم. الضلع المايل بينفخ كويس لأن الحشو بيعدي عليه بزاوية، وده أحسن من الرأسي الصريح.',
   constr:'جاكار دبل كلوث، والحشو في الضلوع بس (زي البيكيه المضلع بس مايل). والأرضية بين الضلوع الطبقتين مربوطين.',
-  loom:'جاكار إلكتروني بطبقتين. الزجزاج الواسع ده أكبر من قدرة الدوبي.',
+  loom:'جاكار إلكتروني بطبقتين. ✅ المقاول بيشتغل طبقتين عادي (أحمد، 2026-12-11). الزجزاج الواسع ده أكبر من قدرة الدوبي.',
   edge:'شراشيب مبرومة 5–6 سم في الراس والرجلين دلوقتي. ولما ماكينة غرزة البطانية توصل، ممكن نحوّل لغرزة بطانية بالدرجة الغامقة.'},
  en:'fine PUFFED ribs 6 mm wide every 12 mm, running across the whole surface in one large soft zigzag (chevron) 40 cm wide and 10 cm high, woven into a double cloth with cotton filler inside each rib, tone-on-tone, like a fine knit',
  edgeEn:'10 cm plain border at head and foot, then twisted 5-6 cm fringes ONLY on those two short ends; long sides plain selvedges',
@@ -82,7 +82,7 @@ const M=[
   motif:'مفتاح يوناني صغير (حلزون مربع) بخط 7 مم.',
   line:'المفتاح مش بارز: هو تبديل الطبقتين، يعني الطبقة الغامقة بتطلع على الوش في المفتاح بس.',
   constr:'دبل كلوث شاش (طبقتين موسلين خفاف). طبقة بالدرجة الأساسية وطبقة بالغامقة، وبيتبدلوا في المفتاح. التجعيد بييجي من لحمة قطن عالية البرم (كريب) في طبقة واحدة، بتنكمش في الغسيل والتشطيب.',
-  loom:'جاكار إلكتروني بطبقتين وكثافة خفيفة. ⚠️ ده أصعب موديل في الخمسة.',
+  loom:'جاكار إلكتروني بطبقتين وكثافة خفيفة. ✅ المقاول بيشتغل طبقتين عادي (أحمد، 2026-12-11). الصعوبة دلوقتي في الخيوط المصبوغة والتجعيد، مش في النول.',
   edge:'شراشيب من النول دلوقتي. ولما ماكينة غرزة البطانية توصل، تبقى غرزة بطانية بلون المفتاح.'},
  dye:'⚠️ ده الموديل الوحيد اللي ميتصبغش قطعة، لأنه لونين. محتاج خيوط مصبوغة: سدا ولحمة بالدرجة الأساسية للطبقة الأولى، وبالغامقة للتانية. يعني كل لون من الخمسة له سدا خاص، ودي تكلفة وحد أدنى للتشغيلة. البديل الأرخص: سدا واحد أوف وايت للكل، والألوان من اللحمات بس، بس المفتاح هيطلع أهدى. يتقرر مع المقاول.',
  en:'a soft crinkled double-cloth cotton gauze (muslin): the ground layer in the main colour and, only where the small 8 cm Greek-key motif is, the deeper-colour layer comes to the face; straight 10x10 cm repeat; the gauze naturally puckered all over',
@@ -102,7 +102,7 @@ const M=[
   motif:'باند 8 سم كلوكيه (فقاقيع صغيرة منفوخة)، وجنبه باند 8 سم مسطح فيه 3 خطوط بارزة 5 مم على 2 و4 و6 سم.',
   line:'الخطوط 5 مم بحشو، والكلوكيه من غير حشو.',
   constr:'كلوكيه دبل كلوث: الطبقة اللي ورا فيها لحمة قطن عالية البرم (كريب) بتنكمش في التشطيب، فالطبقة اللي قدام بتنفخ فقاقيع في الباند الكلوكيه. والباند المسطح الطبقتين مربوطين، وخطوطه بحشو.',
-  loom:'جاكار إلكتروني بطبقتين. ⚠️ الانكماش كبير (ممكن 10–20%)، فعرض النول لازم يتحسب من العينة.',
+  loom:'جاكار إلكتروني بطبقتين. ✅ المقاول بيشتغل طبقتين عادي (أحمد، 2026-12-11). ⚠️ الانكماش كبير (ممكن 10–20%)، فعرض النول لازم يتحسب من العينة.',
   edge:'حرف مسطح 4 سم مخيط على السنجر (من غير شراشيب، عشان الكلوكيه بيتجعد عند الشراشيب).'},
  en:'vertical 8 cm bands of puffy cloqué blister texture (small raised bubbles) alternating with 8 cm flat bands that carry three fine raised lines, 16 cm repeat, tone-on-tone, woven as a cloqué double cloth',
  edgeEn:'a flat 4 cm hemmed border all round, no fringe',
@@ -248,7 +248,7 @@ pre{direction:ltr;text-align:left;white-space:pre-wrap;font-family:'DejaVu Sans 
   <h2>2. الملاية</h2><table>${Object.keys(m.SHEET).map(x=>`<tr><th>${ShL[x]}</th><td>${esc(m.SHEET[x])}</td></tr>`).join('')}</table>
   <h2>3. الخداديتين</h2><table>${Object.keys(m.CUSH).map(x=>`<tr><th>${CL[x]}</th><td>${esc(m.CUSH[x])}</td></tr>`).join('')}</table>
   <p class="note">الملفات: <span dir="ltr">research/models-full/${m.slug}/</span>، وفيه tech.pdf و prompts.pdf و kit/ و production/.</p></section>`).join('');
- const cmp=[['التركيب','دبل كلوث بحشو','دبل كلوث بحشو','شاش بطبقتين لونين','كلوكيه بلحمة كريب','طبقة واحدة مبرد'],['النول','جاكار','جاكار','جاكار','جاكار','✅ دوبي يكفي'],['الصباغة','قطعة','قطعة','⚠️ خيوط مصبوغة','قطعة','قطعة'],['التشطيب','شراشيب','شراشيب','شراشيب، وبعدين بطانية','حرف 4 سم','شراشيب'],['الصعوبة','متوسطة','متوسطة','الأصعب','صعب (الانكماش)','الأسهل']];
+ const cmp=[['طبقتين عند المقاول','✅','✅','✅','✅','مش محتاج'],['التركيب','دبل كلوث بحشو','دبل كلوث بحشو','شاش بطبقتين لونين','كلوكيه بلحمة كريب','طبقة واحدة مبرد'],['النول','جاكار','جاكار','جاكار','جاكار','✅ دوبي يكفي'],['الصباغة','قطعة','قطعة','⚠️ خيوط مصبوغة','قطعة','قطعة'],['التشطيب','شراشيب','شراشيب','شراشيب، وبعدين بطانية','حرف 4 سم','شراشيب'],['الصعوبة','متوسطة','متوسطة','الأصعب','صعب (الانكماش)','الأسهل']];
  const page=`<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>باقي الموديلات الكاملة</title><meta name="claude:search" content="صفحة خمس موديلات كوفرتات جاكار كاملة: دواير الميه، وشيفرون مضلع، ومفتاح على شاش، وكلوكيه مخطط، وشوكة. لكل موديل كوفرتة وملاية مطرزة وخداديتين بخمس ألوان، بأزرار لاختيار الموديل واللون، وجداول مواصفات النسيج والتطريز. ملف موديلات وتك باك مفروشات.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
 <style>:root{--ink:#2b2722;--mute:#6b6257;--line:#e1d9cc;--bg:#faf8f4}*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Readex Pro',system-ui,sans-serif;line-height:1.75}
@@ -265,7 +265,7 @@ table{border-collapse:collapse;width:100%;background:#fff;font-size:15px}td,th{b
 <div class="tabs c" role="group" aria-label="اللون">${K.map(k=>`<button type="button" data-k="${k}" aria-pressed="${k==='OW'}"><span class="dot" style="background:${CW[k].M}"></span>${CW[k].n}</button>`).join('')}</div>
 ${views}${specs}
 <h2>المقارنة على المصنع</h2><div class="scroll"><table class="cmp"><thead><tr><th></th>${M.map(m=>`<th>${esc(m.name)}</th>`).join('')}</tr></thead><tbody>${cmp.map(r=>`<tr><th>${r[0]}</th>${r.slice(1).map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
-<p class="note">كل الأكواد تقريبية وتتطابق على الكارتات. الكشمير مستني العينة. ومقاس الكوفرتة 240 × 260 يتأكد.</p>
+<p class="note">كل الأكواد تقريبية وتتطابق على الكارتات. الكشمير مستني العينة. ومقاس الكوفرتة 240 × 260 يتأكد. ✅ المقاول بيشتغل طبقتين (2026-12-11).</p>
 </main><script>{let m='0',k='OW';const show=()=>{document.querySelectorAll('.v').forEach(v=>v.hidden=!(v.dataset.m===m&&v.dataset.k===k));document.querySelectorAll('.spec').forEach(s=>s.hidden=s.dataset.m!==m);
 document.querySelectorAll('.tabs.m button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));document.querySelectorAll('.tabs.c button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))};
 document.querySelectorAll('.tabs.m button').forEach(b=>b.addEventListener('click',()=>{m=b.dataset.m;show()}));document.querySelectorAll('.tabs.c button').forEach(b=>b.addEventListener('click',()=>{k=b.dataset.k;show()}))}</script></body></html>`;
