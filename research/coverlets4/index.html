@@ -55,7 +55,7 @@ dt{color:var(--mute);white-space:nowrap}dd{margin:0}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
 <script>
 {
-const CW={OW:{n:'أوف وايت',L:'#F8F5EF',M:'#ECE6DB',D:'#B5A996'},CF:{n:'كافيه',L:'#EFE7DC',M:'#A78C74',D:'#6B5646'},GR:{n:'رصاصي',L:'#EDECE8',M:'#A2A3A0',D:'#5B5E5E'},LV:{n:'لافندر',L:'#F1EEF4',M:'#B4AAC4',D:'#6F6684'},KS:{n:'كشمير',L:'#F6EFE8',M:'#D6C2B2',D:'#9A8273'}};
+const CW={OW:{n:'أوف وايت',L:'#F8F5EF',M:'#ECE6DB',D:'#B5A996'},CF:{n:'كافيه',L:'#EFE7DC',M:'#A78C74',D:'#6B5646'},GR:{n:'رصاصي',L:'#EDECE8',M:'#A2A3A0',D:'#5B5E5E'},MV:{n:'موف غامق',L:'#EDE8EB',M:'#857680',D:'#54484F'},KS:{n:'كشمير',L:'#F6EFE8',M:'#D6C2B2',D:'#9A8273'}};
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),toH=a=>'#'+a.map(v=>Math.round(Math.max(0,Math.min(255,v))).toString(16).padStart(2,'0')).join('');
 const mix=(a,b,t)=>{const x=hex(a),y=hex(b);return toH(x.map((v,i)=>v+(y[i]-v)*t))};
 // درجات الملمس: الأرضية، والخط البارز (أفتح)، والضل (أغمق)

@@ -7,7 +7,7 @@ const SRC=R+'/coverlets4/index.html';
 const OUT=R+'/prompts/directions/';
 const TMP='/tmp/claude-0/s/692673877142/scratchpad/dir-tmp.html';
 
-const CW={OW:{n:'أوف وايت',en:'off-white',L:'#F8F5EF',M:'#ECE6DB',D:'#B5A996'},CF:{n:'كافيه',en:'café (cappuccino)',L:'#EFE7DC',M:'#A78C74',D:'#6B5646'},GR:{n:'رصاصي',en:'lead grey (warm)',L:'#EDECE8',M:'#A2A3A0',D:'#5B5E5E'},LV:{n:'لافندر',en:'dusty lavender',L:'#F1EEF4',M:'#B4AAC4',D:'#6F6684'},KS:{n:'كشمير',en:'cashmere (warm rosy beige)',L:'#F6EFE8',M:'#D6C2B2',D:'#9A8273'}};
+const CW={OW:{n:'أوف وايت',en:'off-white',L:'#F8F5EF',M:'#ECE6DB',D:'#B5A996'},CF:{n:'كافيه',en:'café (cappuccino)',L:'#EFE7DC',M:'#A78C74',D:'#6B5646'},GR:{n:'رصاصي',en:'lead grey (warm)',L:'#EDECE8',M:'#A2A3A0',D:'#5B5E5E'},MV:{n:'موف غامق',en:'dark greyish mauve (mauve leaning to grey)',L:'#EDE8EB',M:'#857680',D:'#54484F'},KS:{n:'كشمير',en:'cashmere (warm rosy beige)',L:'#F6EFE8',M:'#D6C2B2',D:'#9A8273'}};
 
 const STYLE=`For every image in this chat: photorealistic editorial interior photography for a quiet-luxury Egyptian home-textile brand. Calm, airy bedroom, warm off-white plaster walls, pale natural oak, linen curtains, soft natural morning light from a side window, gentle realistic shadows. Fabrics look real: matte cotton, visible weave texture, natural soft creases, no plastic sheen. Minimal styling: at most one ceramic vase with a few dry stems. Shot on a full-frame camera, true-to-life colours, no filters. No people, no text, no logos, no watermark.
 Weaving rule: the bedspread is a woven cotton jacquard, tone-on-tone; the pattern comes from TEXTURE (raised yarn, relief, crinkle), not from printed colour. Never printed, never a central medallion, never flowers.
