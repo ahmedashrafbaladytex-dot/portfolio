@@ -76,7 +76,8 @@ const cushion=(d,k)=>{const c=CW[k];const ruf=d.ruffle?`<rect x="-30" y="-30" wi
  const tas=d.tassel?'':'';return `<svg viewBox="-40 -40 830 630" role="img" aria-label="الخدادية">${ruf}<rect width="750" height="550" rx="${d.id==='khaleya'?0:10}" fill="url(#wvOff)" stroke="#0002" stroke-width="2"/>${d.cushSVG(c)}</svg>`};
 const edge=(d,k)=>{const c=CW[k];if(d.ruffle)return`<path d="M0 78${Array.from({length:20},(_,i)=>`q2 3 4 0`).join('')}" fill="none" stroke="${c.sh}" stroke-width="1.4"/>`;return''};
 
-(async()=>{
+module.exports={D,CW,K,OFF,DEFS,swatch,sheet,cushion,mix,esc,f,feather,figLine,figFill,figVeins,rose,leaf};
+if(require.main===module)(async()=>{
  const cards=D.map((d,i)=>`<article class="card" id="${d.id}">
   <header><span class="n">${i+1}</span><div><h2>${esc(d.name)}</h2><p class="sp">${esc(d.spirit)}</p></div></header>
   <div class="vis">${K.map(k=>`<div class="cw" data-k="${k}"${k==='OW'?'':' hidden'}><figure class="sw">${swatch(d,k)}<figcaption>الكوفرتة: 80 × 80 سم</figcaption></figure>
