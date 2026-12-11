@@ -11,8 +11,8 @@ const fs=require('fs'),path=require('path');
 const ROOT='/home/user/portfolio/';
 const DIR=ROOT+'research/coverlets5/session/';
 const a=process.argv.slice(2),arg=n=>{const i=a.indexOf('--'+n);return i<0?null:(a[i+1]&&!a[i+1].startsWith('--')?a[i+1]:true)};
-// --tier draft (الافتراضي): نسخة رخيصة للفرز والاختيار. --tier final: جودة عالية للموديلات المختارة بس.
-const TIERS={draft:{model:'gpt-image-1-mini',quality:'medium'},final:{model:'gpt-image-1',quality:'high'}};
+// --tier draft (الافتراضي): نسخة رخيصة للفرز. --tier final: جودة عالية بالموديل الرخيص. --tier pro: الموديل الأغلى لو final مش كفاية.
+const TIERS={draft:{model:'gpt-image-1-mini',quality:'medium'},final:{model:'gpt-image-1-mini',quality:'high'},pro:{model:'gpt-image-1',quality:'high'}};
 const TIER=TIERS[arg('tier')]?arg('tier'):'draft';
 const MODEL=process.env.IMAGE_MODEL||TIERS[TIER].model;
 const QUALITY=process.env.IMAGE_QUALITY||TIERS[TIER].quality;
