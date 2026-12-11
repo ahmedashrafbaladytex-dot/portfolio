@@ -1,0 +1,56 @@
+مكعبات – ط1: كوفرتة 3 لحمات + ملاية مطرزة + 2 خدادية ببرواز 75×55
+
+== الستايل الثابت (ارفع معاه صورة 1) ==
+For every image in this chat: photorealistic editorial interior photography for a quiet-luxury Egyptian home-textile brand. Calm, airy bedroom, warm off-white plaster walls, pale natural oak or travertine, linen curtains, soft natural morning light from a side window, gentle realistic shadows. Fabrics look real: matte cotton, visible weave texture, natural soft creases, no plastic sheen. Minimal styling: at most one ceramic vase with a few dry stems, or one linen-bound book. Shot on a full-frame camera, true-to-life colours, no filters. No people's faces, no text, no logos, no watermarks.
+Embroidery rule: industrial multi-head machine embroidery, fine glossy 40wt thread, flat uniform stitches, small identical repeated units (never hand embroidery).
+Weaving rule: the bedspread is a woven cotton jacquard with an all-over repeating geometric pattern (never printed, never a central medallion, never flowers or leaves); its weave construction is part of the design.
+The images I attach are flat design references (drawings and fabric swatches): copy their pattern, colours and placement exactly, but render everything as real fabric in a real room.
+
+== سطر اللون (الصق واحد بس بعد الستايل) ==
+أوف وايت: Colourway off-white: cube top faces #F8F5EF, left faces #ECE6DB, right faces and border #B5A996; sheet #F8F5EF with cubes in the same three tones; cushions #F8F5EF with cubes in the same three tones.
+كافيه: Colourway café (cappuccino): cube top faces #EFE7DC, left faces #A78C74, right faces and border #6B5646; sheet #EFE7DC with cubes in the same three tones; cushions #EFE7DC with cubes in the same three tones.
+رصاصي: Colourway lead grey: cube top faces #EDECE8, left faces #A2A3A0, right faces and border #5B5E5E; sheet #EDECE8 with cubes in the same three tones; cushions #EDECE8 with cubes in the same three tones.
+لافندر: Colourway dusty lavender: cube top faces #F1EEF4, left faces #B4AAC4, right faces and border #6F6684; sheet #F1EEF4 with cubes in the same three tones; cushions #F1EEF4 with cubes in the same three tones.
+كشمير: Colourway cashmere (warm rosy beige): cube top faces #F6EFE8, left faces #D6C2B2, right faces and border #9A8273; sheet #F6EFE8 with cubes in the same three tones; cushions #F6EFE8 with cubes in the same three tones.
+
+== صورة 1: الصورة الرئيسية – زاوية 3/4، 4:5 ==
+ارفع: 1 (01-set-together.png)، 2 (02-coverlet-weave.png)، 3 (03-piece-1.png)، 4 (04-piece-2.png)
+Photorealistic catalogue photo, three-quarter view from the foot corner of a king bed. Use exactly the colours in the Colourway line. On top: a woven cotton jacquard bedspread 240x260 cm in three tones of one colour, a tumbling-blocks optical cube pattern: rhombuses grouped in threes forming 3D cubes 12 cm wide, repeating evenly over the whole spread. Each face has a different weave: the light top faces in a soft lustrous satin weave, the mid faces in a fine diagonal twill, the deep faces in plain weave, so the 3D effect comes from sheen as well as colour. Plain 4 cm border in the deep tone. Under it a cotton percale flat sheet whose top fold shows a 7 cm band of small 40 mm embroidered cubes with a fine outline. At the head two 75x55 cm cushions with a 5 cm sewn flat frame and three 8 cm embroidered cubes stacked as a small pyramid in the centre.
+
+Avoid: flowers, leaves, medallions, plain diamonds without 3D effect, printed fabric, colours outside the Colourway line, bright colours, black, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 2: من فوق – فلات لاي، 1:1 ==
+ارفع: 1 (01-set-together.png)
+Same set, same room. Top-down view directly above the bed: the cube pattern over the whole bed, the sheet band across the top, the two framed cushions at the head. Square 1:1.
+
+Avoid: flowers, leaves, medallions, plain diamonds without 3D effect, printed fabric, colours outside the Colourway line, bright colours, black, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 3: زاوية جانبية مستوى العين، 16:9 ==
+ارفع: 2 (02-coverlet-weave.png)
+Same set, same room. Eye-level side view, side light catching the satin top faces so they glow softly against the matte twill and plain faces, the bedspread draping to the floor. Wide 16:9.
+
+Avoid: flowers, leaves, medallions, plain diamonds without 3D effect, printed fabric, colours outside the Colourway line, bright colours, black, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 4: ماكرو النسيج، 4:5 ==
+ارفع: 2 (02-coverlet-weave.png)
+Same set. Extreme close-up where three cube faces meet: satin, twill and plain weave side by side in the three tones, real cotton texture, shallow depth of field.
+
+Avoid: flowers, leaves, medallions, plain diamonds without 3D effect, printed fabric, colours outside the Colourway line, bright colours, black, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 5: ماكرو التطريز، 4:5 ==
+ارفع: 4 (04-piece-2.png)
+Same set. Close-up of the cushion centre: the three embroidered cubes with smooth tatami fill, a fine outline, inside the sewn frame, the bedspread blurred behind.
+
+Avoid: flowers, leaves, medallions, plain diamonds without 3D effect, printed fabric, colours outside the Colourway line, bright colours, black, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 6: ستوري – الملاية، 9:16 ==
+ارفع: 3 (03-piece-1.png)
+Same set, same room. Vertical shot of the sheet band of small embroidered cubes in focus, a cushion and the bedspread softly blurred. 9:16.
+
+Avoid: flowers, leaves, medallions, plain diamonds without 3D effect, printed fabric, colours outside the Colourway line, bright colours, black, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 7: الطقم متطبق، 1:1 ==
+ارفع: 1 (01-set-together.png)
+Same set. The bedspread folded on a pale oak bench showing the cubes and border, the folded sheet on top with its cube band, one framed cushion leaning on the stack. Square 1:1.
+
+Avoid: flowers, leaves, medallions, plain diamonds without 3D effect, printed fabric, colours outside the Colourway line, bright colours, black, shiny polyester, hand embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.

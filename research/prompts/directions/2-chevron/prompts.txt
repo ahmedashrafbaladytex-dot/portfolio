@@ -1,0 +1,37 @@
+شيفرون مضلع – برومبتات معاينة واقعية
+
+== 1. الستايل الثابت: أول رسالة في الشات، وارفع معاها الصورتين 01 و02 ==
+For every image in this chat: photorealistic editorial interior photography for a quiet-luxury Egyptian home-textile brand. Calm, airy bedroom, warm off-white plaster walls, pale natural oak, linen curtains, soft natural morning light from a side window, gentle realistic shadows. Fabrics look real: matte cotton, visible weave texture, natural soft creases, no plastic sheen. Minimal styling: at most one ceramic vase with a few dry stems. Shot on a full-frame camera, true-to-life colours, no filters. No people, no text, no logos, no watermark.
+Weaving rule: the bedspread is a woven cotton jacquard, tone-on-tone; the pattern comes from TEXTURE (raised yarn, relief, crinkle), not from printed colour. Never printed, never a central medallion, never flowers.
+The images I attach are flat design references (a fabric swatch drawing and a top view of the bed): copy the pattern, its scale and the colours exactly, but render everything as real woven fabric in a real room.
+
+== 2. سطر الألوان: الصقه بعد الستايل (اختار لون واحد) ==
+أوف وايت: Colours (off-white): bedspread #ECE6DB, the raised texture is the same colour (tone-on-tone, it shows only by light and shadow); plain sheet #F8F5EF; two plain 75x55 cushions #F8F5EF.
+كافيه: Colours (café (cappuccino)): bedspread #A78C74, the raised texture is the same colour (tone-on-tone, it shows only by light and shadow); plain sheet #EFE7DC; two plain 75x55 cushions #EFE7DC.
+رصاصي: Colours (lead grey (warm)): bedspread #A2A3A0, the raised texture is the same colour (tone-on-tone, it shows only by light and shadow); plain sheet #EDECE8; two plain 75x55 cushions #EDECE8.
+موف غامق: Colours (dark greyish mauve (mauve leaning to grey)): bedspread #857680, the raised texture is the same colour (tone-on-tone, it shows only by light and shadow); plain sheet #EDE8EB; two plain 75x55 cushions #EDE8EB.
+كشمير: Colours (cashmere (warm rosy beige)): bedspread #D6C2B2, the raised texture is the same colour (tone-on-tone, it shows only by light and shadow); plain sheet #F6EFE8; two plain 75x55 cushions #F6EFE8.
+
+== صورة 1: الصورة الرئيسية – زاوية 3/4، 4:5 ==
+ارفع: 01-swatch-40cm.png + 02-bed-top-view.png
+Photorealistic catalogue photo, three-quarter view from the foot corner of a king bed. On top: a woven cotton jacquard bedspread 240x260 cm: fine raised ribs every 1.2 cm running in a large soft zigzag (chevron) 40 cm wide, the whole surface ribbed like a fine knit, tone-on-tone, no other motif. The pattern repeats evenly over the whole bedspread, exactly at the scale of the attached swatch (the swatch is 40x40 cm). A blanket-stitch edge in the deeper tone. Under it a plain cotton percale sheet folded over at the top, and two plain 75x55 cm cushions at the head. Use exactly the colours in the Colours line. Portrait 4:5.
+
+Avoid: flowers, leaves, medallions, printed pattern, flat print look, high-contrast graphic shapes, colours outside the Colours line, shiny polyester, embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 2: زاوية جانبية بنور جانبي، 16:9 ==
+ارفع: 01-swatch-40cm.png
+Same bedspread, same room. Eye-level side view, low raking window light across the bed so the woven texture shows clearly in light and shadow, the bedspread draping to the floor with soft folds. Wide 16:9.
+
+Avoid: flowers, leaves, medallions, printed pattern, flat print look, high-contrast graphic shapes, colours outside the Colours line, shiny polyester, embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 3: ماكرو النسيج، 4:5 ==
+ارفع: 01-swatch-40cm.png
+Same bedspread. Extreme close-up of the woven fabric: the ribs turning at the point of the chevron, each rib a raised cord with a soft shadow beside it. Real cotton yarns, warp and weft visible, shallow depth of field. Portrait 4:5.
+
+Avoid: flowers, leaves, medallions, printed pattern, flat print look, high-contrast graphic shapes, colours outside the Colours line, shiny polyester, embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 4: متطبقة على بنش، 1:1 ==
+ارفع: 01-swatch-40cm.png
+Same bedspread. Folded in neat layers on a pale oak bench at the foot of the bed, the folds showing the texture and the edge finish, soft daylight. Square 1:1.
+
+Avoid: flowers, leaves, medallions, printed pattern, flat print look, high-contrast graphic shapes, colours outside the Colours line, shiny polyester, embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.

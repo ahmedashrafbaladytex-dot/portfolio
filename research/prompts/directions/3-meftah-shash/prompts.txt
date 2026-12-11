@@ -1,0 +1,37 @@
+مفتاح على شاش – برومبتات معاينة واقعية
+
+== 1. الستايل الثابت: أول رسالة في الشات، وارفع معاها الصورتين 01 و02 ==
+For every image in this chat: photorealistic editorial interior photography for a quiet-luxury Egyptian home-textile brand. Calm, airy bedroom, warm off-white plaster walls, pale natural oak, linen curtains, soft natural morning light from a side window, gentle realistic shadows. Fabrics look real: matte cotton, visible weave texture, natural soft creases, no plastic sheen. Minimal styling: at most one ceramic vase with a few dry stems. Shot on a full-frame camera, true-to-life colours, no filters. No people, no text, no logos, no watermark.
+Weaving rule: the bedspread is a woven cotton jacquard, tone-on-tone; the pattern comes from TEXTURE (raised yarn, relief, crinkle), not from printed colour. Never printed, never a central medallion, never flowers.
+The images I attach are flat design references (a fabric swatch drawing and a top view of the bed): copy the pattern, its scale and the colours exactly, but render everything as real woven fabric in a real room.
+
+== 2. سطر الألوان: الصقه بعد الستايل (اختار لون واحد) ==
+أوف وايت: Colours (off-white): gauze ground #ECE6DB, key motif and blanket stitch #B5A996; plain sheet #F8F5EF; two plain 75x55 cushions in the same gauze #ECE6DB.
+كافيه: Colours (café (cappuccino)): gauze ground #A78C74, key motif and blanket stitch #6B5646; plain sheet #EFE7DC; two plain 75x55 cushions in the same gauze #A78C74.
+رصاصي: Colours (lead grey (warm)): gauze ground #A2A3A0, key motif and blanket stitch #5B5E5E; plain sheet #EDECE8; two plain 75x55 cushions in the same gauze #A2A3A0.
+موف غامق: Colours (dark greyish mauve (mauve leaning to grey)): gauze ground #857680, key motif and blanket stitch #54484F; plain sheet #EDE8EB; two plain 75x55 cushions in the same gauze #857680.
+كشمير: Colours (cashmere (warm rosy beige)): gauze ground #D6C2B2, key motif and blanket stitch #9A8273; plain sheet #F6EFE8; two plain 75x55 cushions in the same gauze #D6C2B2.
+
+== صورة 1: الصورة الرئيسية – زاوية 3/4، 4:5 ==
+ارفع: 01-swatch-40cm.png + 02-bed-top-view.png
+Photorealistic catalogue photo, three-quarter view from the foot corner of a king bed. On top: a woven cotton jacquard bedspread 240x260 cm: a soft crinkled double-cloth cotton gauze (muslin) with a small Greek-key meander motif 8 cm, in a straight 10x10 cm repeat, the motif in the deeper tone on the lighter ground, the gauze naturally puckered all over. The pattern repeats evenly over the whole bedspread, exactly at the scale of the attached swatch (the swatch is 40x40 cm). Edges finished with a blanket stitch in the motif colour. Under it a plain cotton percale sheet folded over at the top, and two plain 75x55 cm cushions at the head. Use exactly the colours in the Colours line. Portrait 4:5.
+
+Avoid: flowers, leaves, medallions, printed pattern, flat print look, high-contrast graphic shapes, colours outside the Colours line, shiny polyester, embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 2: زاوية جانبية بنور جانبي، 16:9 ==
+ارفع: 01-swatch-40cm.png
+Same bedspread, same room. Eye-level side view, low raking window light across the bed so the woven texture shows clearly in light and shadow, the bedspread draping to the floor with soft folds. Wide 16:9.
+
+Avoid: flowers, leaves, medallions, printed pattern, flat print look, high-contrast graphic shapes, colours outside the Colours line, shiny polyester, embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 3: ماكرو النسيج، 4:5 ==
+ارفع: 01-swatch-40cm.png
+Same bedspread. Extreme close-up of the woven fabric: the crinkled gauze puckers with the woven key motif sitting in the fabric, two soft layers visible at the edge with the blanket stitch. Real cotton yarns, warp and weft visible, shallow depth of field. Portrait 4:5.
+
+Avoid: flowers, leaves, medallions, printed pattern, flat print look, high-contrast graphic shapes, colours outside the Colours line, shiny polyester, embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
+
+== صورة 4: متطبقة على بنش، 1:1 ==
+ارفع: 01-swatch-40cm.png
+Same bedspread. Folded in neat layers on a pale oak bench at the foot of the bed, the folds showing the texture and the edge finish, soft daylight. Square 1:1.
+
+Avoid: flowers, leaves, medallions, printed pattern, flat print look, high-contrast graphic shapes, colours outside the Colours line, shiny polyester, embroidery, crowded styling, cartoon, text, logo, duvet cover, pillowcases, extra pillows.
