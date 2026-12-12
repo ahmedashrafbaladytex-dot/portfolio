@@ -4,7 +4,16 @@
 // بيطلع لكل موديل: production/*.svg (بالمقاس الحقيقي بالمم)، kit/01..04-<لون>.png، colour-card.png، tech.pdf، prompts.pdf،
 // وsession/jobs.json لسكريبت التوليد (node research/coverlets5/generate.js --dir research/karoh-zahr/<id>)، و index.html للموديلين.
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
-const {lf,head}=require('../coverlets6/build.js');
+const {lf}=require('../coverlets6/build.js');
+// رؤوس الزهور (2026-12-12): كلها من عيلة الزهرة اللي أحمد اختارها: بتلات مدورة + مركز دواير جوه بعض (خطوط بلون الساق)
+const rings=(x,y,r,hc,sc,k)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${hc}"/><circle cx="${x}" cy="${y}" r="${r*.64}" fill="none" stroke="${sc}" stroke-width="${1.1*k}"/><circle cx="${x}" cy="${y}" r="${r*.3}" fill="${hc}" stroke="${sc}" stroke-width="${.9*k}"/>`;
+const head=(t,x,y,k,hc,sc)=>{let g='';
+ if(t===0){for(let i=0;i<12;i++){const a=i*30*Math.PI/180;g+=`<circle cx="${x+Math.sin(a)*15*k}" cy="${y-Math.cos(a)*15*k}" r="${3.7*k}" fill="${hc}"/>`}return g+rings(x,y,9.5*k,hc,sc,k)} // الشمسية (المختارة)
+ if(t===1){for(const a of [-50,-25,0,25,50])g+=`<ellipse transform="rotate(${a} ${x} ${y})" cx="${x}" cy="${y-15*k}" rx="${4.2*k}" ry="${9*k}" fill="${hc}"/>`;return g+rings(x,y,7*k,hc,sc,k)} // الكاسة: 5 بتلات مفرودة لفوق
+ if(t===2){for(let i=0;i<8;i++){const a=i*45+22.5;g+=`<ellipse transform="rotate(${a} ${x} ${y})" cx="${x}" cy="${y-13*k}" rx="${4*k}" ry="${8*k}" fill="${hc}"/><circle transform="rotate(${a} ${x} ${y})" cx="${x}" cy="${y-23*k}" r="${1.6*k}" fill="${hc}"/>`}return g+rings(x,y,8*k,hc,sc,k)} // النجمة المفرودة: 8 بتلات طويلة ونقطة في آخر كل بتلة
+ // البرعم المزدوج: الساق بتتفرع لاتنين، وفي آخر كل فرع شمسية صغيرة
+ const f=(dx,dy,s)=>{let h=`<path d="M${x} ${y}Q${x+dx*.2} ${y+dy*.6} ${x+dx} ${y+dy}" fill="none" stroke="${sc}" stroke-width="${2*k}"/>`;for(let i=0;i<10;i++){const a=i*36*Math.PI/180;h+=`<circle cx="${x+dx+Math.sin(a)*9.5*s*k}" cy="${y+dy-Math.cos(a)*9.5*s*k}" r="${2.6*s*k}" fill="${hc}"/>`}return h+rings(x+dx,y+dy,6*s*k,hc,sc,k)};
+ return f(-17*k,-16*k,1)+f(15*k,-30*k,1.15)+rings(x,y,2.6*k,hc,sc,k)};
 const ROOT='/home/user/portfolio/',OUT=ROOT+'research/karoh-zahr/',TMP='/tmp/claude-0/s/692673877142/scratchpad/kz-tmp.html';
 const CW={OW:{n:'أوف وايت',en:'off-white',L:'#F8F5EF',M:'#E4DCCD',D:'#B5A996'},CF:{n:'كافيه',en:'café (cappuccino)',L:'#EFE7DC',M:'#A78C74',D:'#6B5646'},GR:{n:'رصاصي',en:'warm lead grey',L:'#EDECE8',M:'#A2A3A0',D:'#5B5E5E'},MV:{n:'موف غامق',en:'dark greyish mauve',L:'#EDE8EB',M:'#857680',D:'#54484F'},KS:{n:'كشمير',en:'cashmere (warm rosy beige)',L:'#F6EFE8',M:'#D6C2B2',D:'#9A8273'}};
 const K=Object.keys(CW),OFF='#F8F5EF';
@@ -83,7 +92,7 @@ const MODELS=[
 {id:'zahr',n:2,name:'زهر بري',en:'Zahr Barri (Wildflowers)',colours:3,
  story:'غيط زهور برية طالع من رجل الكوفرتة لفوق. سيقان طويلة رفيعة، وكل ساق في آخرها زهرة مختلفة، وفوق الكوفرتة هادي. والطقم أوف وايت عليه نفس الزهور مطرزة بنفس الألوان.',
  spec:[['المقاس','240 × 260 سم (يتأكد)'],['الخامة','100% قطن، خيوط متصبغة بتلات ألوان'],
-  ['الرسمة','وحدة 400 × 900 مم فيها 5 سيقان متباعدة (حوالي 8 سم بين كل ساق والتانية) بأطوال مختلفة من 38 لـ 63 سم، ومن غير ما يتداخلوا، عشان يبقى فيه مساحات. رؤوس الزهور 4 أنواع: كورة، وبرعم توليب، ووردة صغيرة، وعنقود حبوب'],
+  ['الرسمة','وحدة 400 × 900 مم فيها 5 سيقان متباعدة (حوالي 8 سم بين كل ساق والتانية) بأطوال مختلفة من 38 لـ 63 سم، ومن غير ما يتداخلوا، عشان يبقى فيه مساحات. رؤوس الزهور 4 أنواع من نفس العيلة، كلها بتلات مدورة ومركز دواير جوه بعض: الشمسية (12 بتلة مدورة)، والكاسة (5 بتلات مفرودة لفوق)، والنجمة (8 بتلات طويلة)، والبرعم المزدوج (الساق بتتفرع لاتنين وفي آخر كل فرع شمسية صغيرة)'],
   ['التكرار','بالعرض 400 مم (2400 ÷ 400 = 6). بالطول الزهور في آخر 90 سم من رجل الكوفرتة بس، وطالعة لفوق. باقي الطول حبوب صغيرة منسوجة كل 32 مم'],
   ['الألوان','الأرضية M، والسيقان والورق والحبوب L، ورؤوس الزهور D'],
   ['التركيب','جاكار بتلات لحمات. أو دبل كلوث بلونين (M و L)، واللون التالت D بلحمة زيادة في صف الرؤوس بس (لازم تأكيد من المقاول)'],
@@ -96,7 +105,7 @@ const MODELS=[
   ['الخيوط','لونين: الوسطاني وD. في حدود 8 إبر']],
  pack:'علبة بغطا، والزهور مطبوعة طالعة من تحت العلبة، وشريطة قطن',
  open:['تأكيد المقاس 240 × 260','اللون التالت في النسيج: تلات لحمات ولا لحمة زيادة؟','عدد الخطافات (الوحدة 400 مم عرض)','الأوف وايت: الأرضية M بيج فاتح عشان الزهور تبان'],
- en_cov:'a woven cotton JACQUARD bedspread whose foot end is a meadow of tall slender wildflowers rising from the bottom edge: five thin stems per 40 cm, well spaced (about 8 cm apart, never crossing or overlapping, with calm ground showing between them), 38 to 63 cm tall, with narrow leaves, each ending in a different small flower head (a round globe, a tulip bud, a small daisy, a berry cluster); the stems and leaves are woven in the light yarn, the flower heads in the dark yarn, on a mid-tone ground; above the meadow the bedspread is calm with tiny woven seed dots; the flowers grow only from the foot end, upright, the same group repeating across the width',
+ en_cov:'a woven cotton JACQUARD bedspread whose foot end is a meadow of tall slender wildflowers rising from the bottom edge: five thin stems per 40 cm, well spaced (about 8 cm apart, never crossing or overlapping, with calm ground showing between them), 38 to 63 cm tall, with narrow leaves, each ending in a flower head from one family: rounded petals around a centre of concentric rings (a sun flower with 12 round petals, an open cup of 5 petals fanning upward, a star of 8 long petals, and a stem that forks into two small sun flowers); the stems and leaves are woven in the light yarn, the flower heads in the dark yarn, on a mid-tone ground; above the meadow the bedspread is calm with tiny woven seed dots; the flowers grow only from the foot end, upright, the same group repeating across the width',
  en_edge:'a plain 4 cm hem with a thin woven line just above it like the ground the flowers grow from, NO ruffle, NO fringe',
  en_sheet:'an off-white percale flat sheet; along the turn-down, a row of small wildflowers (up to 10 cm tall) growing up from a line 4 cm from the fold, fine stems and leaves in a mid tone, tiny satin flower heads in the dark colour, full width',
  en_cush:'two off-white 75x55 cm cushions with a 4 cm flat flange; three tall embroidered wildflower stems rise from the bottom edge in the centre of each cushion, same colours',
