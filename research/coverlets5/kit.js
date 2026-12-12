@@ -10,7 +10,7 @@ const strip=s=>s.replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'');
 // ---------- وصف كل موديل بالإنجليزي للبرومبت ----------
 const EN={
  ward:{name:'Ward Gouri (Damask Rose)',
-  cov:'a cotton DAMASK bedspread, single layer: trailing roses with leaves and curving stems, all-over in a half-drop 60x60 cm repeat; the roses and leaves are woven in lustrous warp-satin, the ground is matte plain weave, SAME colour (tone-on-tone), the pattern shows only by the sheen difference',
+  cov:'a cotton DAMASK bedspread, single layer: trailing roses with leaves and curving stems, all-over in a half-drop 60x60 cm repeat; the roses and leaves are woven in lustrous warp-satin, the ground is matte plain weave, SAME colour (tone-on-tone), the pattern shows only by the sheen difference. It looks exactly like a crisp hotel DAMASK TABLECLOTH stretched over the bed: smooth, tight, fine mercerised cotton with a gentle silky lustre on the roses, flat and thin, sharp folds; NOT soft, NOT brushed, NOT heathered, NOT fuzzy',
   edge:'an 8 cm gathered ruffle of the same fabric all around the bedspread',
   sheet:'an off-white percale flat sheet; along the turn-down edge a continuous embroidered rose vine (small roses, leaves, a fine wavy stem) in two thread colours',
   cush:'two off-white 75x55 cm cushions with a plain flat knife edge finished with a fine 0.5 cm self-fabric piping (NO ruffle, NO frill), a small embroidered rose sprig in the top right corner',
@@ -42,7 +42,7 @@ const EN={
   pack:'the folded set inside a natural cotton drawstring bag in the set colour, with a kraft paper hang tag',
   thread:c=>`wide stripe ${c.D}, narrow stripes ${c.mid}`},
  risha:{name:'Risha (Feather)',
-  cov:'a cotton jacquard bedspread with large FEATHERS (about 24 cm) scattered in a half-drop 48x48 cm repeat, drawn by a thick soft SLUB cotton yarn floating on the surface (lancé / extra weft), clearly tactile, on a flat matte plain-weave ground, tone-on-tone',
+  cov:'a cotton jacquard bedspread with large FEATHERS (about 24 cm) scattered in a half-drop 48x48 cm repeat, drawn by a thick soft SLUB cotton yarn floating on the surface (lancé / extra weft), clearly tactile, on a flat matte plain-weave ground, tone-on-tone. The ground is a FINE, TIGHT, SMOOTH plain-weave cotton like crisp canvas or poplin, flat and thin with clean sharp folds; the ONLY raised element is the feather yarn. NOT soft, NOT brushed, NOT fleecy, NOT fuzzy, NOT heathered',
   edge:'a plain stitched hem and four soft tassels, one on each corner',
   sheet:'an off-white percale flat sheet with three embroidered feathers floating diagonally in the centre of the turn-down (one placement, not a border)',
   cush:'two off-white 75x55 cm cushions, each with one large embroidered feather placed diagonally',
@@ -66,7 +66,7 @@ const SHOTS=e=>[
  {t:'متطبقة على بنش، 1:1',up:['01'],size:'1024x1024',p:`The bedspread folded in neat layers on a pale oak bench at the foot of the bed, the edge finish at the front, the texture visible on the folds; the two cushions beside it. Square 1:1.`},
  {t:'التغليف، 1:1',up:['01','03'],size:'1024x1024',p:`Packaging product shot on a pale oak table against a warm off-white wall: ${e.pack}. The bedspread and a cushion corner visible inside. Soft daylight. Square 1:1.`}
 ];
-const NEG='thick blanket, fleece, plush, fluffy or fuzzy surface, knitted throw, quilted, padded or puffy comforter, duvet, chunky texture, faint or blurred woven pattern, ruffles or frills on the cushions, medallions, printed pattern on the bedspread, embroidery on the bedspread, bed runner, duvet cover, pillowcases, extra pillows, throw blanket, wide satin fills, high-contrast colours, colours outside the Colours line, shiny polyester, text, logo, watermark.';
+const NEG='thick blanket, brushed or napped cotton, heathered melange look, soft cosy throw look, rounded puffy folds, fleece, plush, fluffy or fuzzy surface, knitted throw, quilted, padded or puffy comforter, duvet, chunky texture, faint or blurred woven pattern, ruffles or frills on the cushions, medallions, printed pattern on the bedspread, embroidery on the bedspread, bed runner, duvet cover, pillowcases, extra pillows, throw blanket, wide satin fills, high-contrast colours, colours outside the Colours line, shiny polyester, text, logo, watermark.';
 const FIX='Fix and regenerate, same room, light and colours: follow the bedspread construction and the edge finish exactly; the same pattern continues on the side drops; embroidery only on the sheet and the cushions; no extra pieces on the bed.';
 
 // ---------- السرير من فوق (سم) ----------

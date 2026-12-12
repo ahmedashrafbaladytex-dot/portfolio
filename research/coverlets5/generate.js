@@ -25,7 +25,12 @@ async function one(j){
  const out=`${DIR}renders-${TIER}/${j.model}/${j.colour}/shot-${j.shot}.png`;
  if(fs.existsSync(out)&&!arg('force')){console.log('موجودة',out);return}
  fs.mkdirSync(path.dirname(out),{recursive:true});
- const fd=new FormData();fd.append('model',MODEL);fd.append('prompt',j.prompt);fd.append('size',j.size);fd.append('quality',QUALITY);fd.append('n','1');
+ // لو فيه صورة ماكرو واقعية للنسيج (لقطة 3) بتترفع أول صورة كمرجع للقماش نفسه، عشان الكوفرتة ما تطلعش شبه بطانية.
+ const macro=['renders-final','renders-draft'].map(f=>`${DIR}${f}/${j.model}/${j.colour}/shot-3.png`).find(f=>fs.existsSync(f));
+ const useMacro=j.shot!==3&&j.shot!==5&&macro&&!arg('no-macro');
+ const prompt=useMacro?j.prompt+'\n\nFABRIC REFERENCE: the FIRST attached image is a real close-up photograph of the actual bedspread cloth. The bedspread in this image must be exactly that woven fabric: the same thin, crisp, flat woven structure, sheen and relief, seen from further away. The other attached images are only for layout, pattern scale and colours.':j.prompt;
+ const fd=new FormData();fd.append('model',MODEL);fd.append('prompt',prompt);fd.append('size',j.size);fd.append('quality',QUALITY);fd.append('n','1');
+ if(useMacro)fd.append('image[]',new Blob([fs.readFileSync(macro)],{type:'image/png'}),'fabric-closeup.png');
  for(const r of j.refs)fd.append('image[]',new Blob([fs.readFileSync(ROOT+r)],{type:'image/png'}),path.basename(r));
  for(let t=1;t<=3;t++){
   const res=await fetch('https://api.openai.com/v1/images/edits',{method:'POST',headers:{Authorization:'Bearer '+(process.env.OPENAI_API_KEY||'sk-proxy-injects-this')},body:fd});
