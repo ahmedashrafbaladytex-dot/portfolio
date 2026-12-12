@@ -9,7 +9,7 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-10 (57 مشاهدة من 3 تشغيلات، 15 براند). لسه مفيش مشاهدات من صفحات «الأكتر مبيعًا» مؤكدة، فالتصنيف معتمد على عدد البراندات بس.
+**آخر تحديث:** 2026-12-12 (69 مشاهدة من 4 تشغيلات، 17 براند). النهارده زاد: Ekru 4 منتجات، وGri/Taş 4، وPudra 4، وBej 2، وMint 1 (Pupilla Clarins)، وأسماء «Kahverengi» عند English Home من الروابط بس. لسه مفيش مشاهدات من صفحات «الأكتر مبيعًا» مؤكدة، فالتصنيف معتمد على عدد البراندات بس.
 
 ## ألوان الإنتاج الخمسة للكوفرتات (قرار صاحب الشغل، 2026-12-11)
 **كل موديل كوفرتة بيتعمل بـ 5 ألوان:** أوف وايت، وكافيه، ورصاصي، وموف غامق، وكشمير. وفي الكوفرتة الواحدة بنستخدم 2–3 درجات من نفس اللون، فاتحة وأساسية وغامقة، عشان قاعدة الـ 2–3 ألوان تفضل ماشية.
@@ -49,12 +49,12 @@
 ## شغال فعلًا
 | اللون | HEX تقريبي | عدد البراندات | البراندات | عدد المنتجات | أول ظهور |
 |---|---|---|---|---|---|
-| أبيض لبني (White / Milk / Cream / Beyaz / Ekru / Krem / Blanc) | `#F5F0E6` | 8 | IKEA، Frette، Maribor، Madame Coco، Özdilek، Alexandre Turpault، Karaca، Chakra (+ Krem عند Nazik Home، و Beyaz عند Dantela) | 24 | 2026-12-08 |
-| بيج رملي (Beige / Tan / Bej / Açıkbej) | `#CDB79E` | 8 | Frette، Dantela، Maribor، Madame Coco، Özdilek، Chakra، Pupilla، Karaca | 14 | 2026-12-08 |
-| وردي بودرة (Pink / Pudra) | `#F2C4CE` | 5 | Dunelm، IKEA، Pupilla، Madame Coco، Karaca (+ Dantela Lavinya Pudra من القايمة) | 10 | 2026-12-08 |
+| أبيض لبني (White / Milk / Cream / Beyaz / Ekru / Krem / Blanc) | `#F5F0E6` | 8 | IKEA، Frette، Maribor، Madame Coco، Özdilek، Alexandre Turpault، Karaca، Chakra (+ Krem عند Nazik Home، و Beyaz عند Dantela، و Ekru عند Pupilla) | 28 | 2026-12-08 |
+| بيج رملي (Beige / Tan / Bej / Açıkbej) | `#CDB79E` | 8 | Frette، Dantela، Maribor، Madame Coco، Özdilek، Chakra، Pupilla، Karaca | 15 | 2026-12-08 |
+| وردي بودرة (Pink / Pudra) | `#F2C4CE` | 5 | Dunelm، IKEA، Pupilla، Madame Coco، Karaca (+ Dantela Lavinya Pudra من القايمة، و Kaşmir Home) | 14 | 2026-12-08 |
 | أخضر نعناعي / Sage (Green / Mint / Eucalyptus / Seladon) | `#A9BFA0` | 5 | IKEA، Dunelm، Maribor (صورة)، Dantela (Mint)، Chakra (Seladon) (+ Eucalyptus عند Alexandre Turpault) | 6 | 2026-12-08 |
 | أزرق / كحلي (Blue / Lacivert / Koyu Mavi / Minuit) | `#2E3B5C` | 5 | IKEA، Dunelm، Dantela، Özdilek، Madame Coco | 6 | 2026-12-08 |
-| رمادي حجري فاتح (Slate / Açık Gri / Soft Gri / Sıcak Gri / Soğuk Gri / Gris galet) | `#B9B6AE` | 6 | Frette، Madame Coco، Özdilek، Chakra، Alexandre Turpault، Karaca (Carmine Gri) | 8 | 2026-12-08 |
+| رمادي حجري فاتح (Slate / Açık Gri / Soft Gri / Sıcak Gri / Soğuk Gri / Gris galet / Taş) | `#B9B6AE` | 6 | Frette، Madame Coco، Özdilek، Chakra، Alexandre Turpault، Karaca (Carmine Gri، و Kaşmir Home Freya Taş و Infinity Gri) | 12 | 2026-12-08 |
 | طوبي قرفة (Kiremit / Tarçın / Argile) | `#B5653F` | 3 | Madame Coco، Chakra، Alexandre Turpault | 5 | 2026-12-09 |
 | فيزون / موكا (Vizon / Kapiçino / Kahve) | `#9C8473` | 3 | Dantela، Chakra، Pupilla | 4 | 2026-12-08 |
 | أنتراسيت (Antrasit / Graphite) | `#3E4042` | 3 | Madame Coco (من القايمة)، Alexandre Turpault (اسم لون)، Dantela (Veria و Efra من القايمة) | 4 | 2026-12-09 (اترقّى 2026-12-10) |
@@ -80,3 +80,7 @@
 | فوشيا (Fuşya) | `#C2407E` | Dantela (Valeria Vita) | 1 |
 
 - **(2026-12-11) أحمد غيّر اللافندر لـ «موف غامق مايل للرصاصي»** في كل الموديلات (براويز والخمس موديلات الكاملة ولوحة الاتجاهات). الدرجات: فاتح `#EDE8EB`، وأساسي `#857680`، وغامق `#54484F`، كلها تقريبية وتتطابق على الكارتة. الكود في الملفات بقى MV بدل LV. والسيرفي اللي فوق (Lila) بقى مرجع قديم.
+
+## باليتة 2026-12-12 (كوفرتات)
+أوف وايت `#ECE6DB` (شغال، 28)، ورصاصي حجري `#A2A3A0` (شغال، 12)، وكشمير `#D6C2B2` (شغال، 15)، وكابتشينو `#A78C74` (شغال، 4 + أسماء English Home)، وموف غامق `#857680` (موجود، لون إنتاج)، وبودرة `#E6CFC9` (شغال، 14، للتطريز والطباعة بس). المصدر: أسماء الألوان في الصفحات، مش كتالوج صبغة.
+- **Descamps (فاخر):** أسماء ألوان من الطبيعة: Tempête، و Nymphéa، و Sycomore، و Cardamome، و Véronèse، و Pralin، و Forêt، و Argent. اتحطوا في «موضة» كأسماء بس، من غير HEX لأننا ماشفناش الصور.

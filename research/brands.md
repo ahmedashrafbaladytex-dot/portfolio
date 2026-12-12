@@ -5,10 +5,10 @@
 ## تركي
 | البراند | الأقسام اللي بنراقبها | رابط الأكتر مبيعًا / الجديد | الحالة |
 |---|---|---|---|
-| English Home | ملايات، كوفرتات، مناشف، أطفال | https://www.englishhome.com (مالقيناش قسم أطفال في القايمة) | اتأكدنا 2026-12-08 |
-| Madame Coco | ملايات، مناشف، جوبير | https://www.madamecoco.com/nevresim-takimi/ — مناشف: https://www.madamecoco.com/ceyizlik-havlu/ و https://www.madamecoco.com/havlu/ | اتأكدنا 2026-12-09 |
+| English Home | ملايات، كوفرتات، مناشف، أطفال | https://www.englishhome.com — كوفرتات: https://www.englishhome.com/c-yatak-odasi/yatak-ortusu (القايمة بتفتح، وصفحات المنتجات مابتتحملش) | اتأكدنا 2026-12-12 |
+| Madame Coco | ملايات، مناشف، جوبير، كوفرتات | https://www.madamecoco.com/nevresim-takimi/ — كوفرتات: https://www.madamecoco.com/yatak-ortusu/ (اتأكدنا 2026-12-12) — مناشف: https://www.madamecoco.com/ceyizlik-havlu/ و https://www.madamecoco.com/havlu/ | اتأكدنا 2026-12-09 |
 | Taç | ملايات مطبوعة، أطفال، كوفرتات | https://www.tac.com.tr (403) | مابيفتحش 2026-12-08 |
-| Karaca Home | ملايات، كوفرتات، مناشف، جوبير | https://www.karaca.com/nevresim-takimi (صفحات المنتجات بتفتح، صفحة «dantelli-nevresim-takimi» طلعت 404، والصور على cdn.karaca.com محجوبة). موديلات الدانتيل بنتابعها على Akakçe: https://www.akakce.com/nevresim-takimi/dantelli-nevresim-takimi,11.html | اتأكدنا 2026-12-10 |
+| Karaca Home | ملايات، كوفرتات، مناشف، جوبير | https://www.karaca.com/nevresim-takimi (صفحات المنتجات بتفتح، صفحة «dantelli-nevresim-takimi» طلعت 404، والصور على cdn.karaca.com محجوبة). موديلات الدانتيل بنتابعها على Akakçe: https://www.akakce.com/nevresim-takimi/dantelli-nevresim-takimi,11.html — كوفرتات: https://www.karaca.com/yatak-ortuleri (اتأكدنا 2026-12-12) | اتأكدنا 2026-12-12 |
 | Özdilek | مناشف جاكار، ملايات | https://www.ozdilekteyim.com/havlu (بتفتح على خط Cottons & Clouds) | اتأكدنا 2026-12-09 |
 | Linens | ملايات فاخرة، مناشف، جوبير | https://www.linens.com.tr (403) | مابيفتحش 2026-12-08 |
 | Chakra | ملايات قطن، مناشف | https://www.chakra.com.tr/bebek-cocuk/bebek-nevresimi/ (كانت فاضية 2026-12-08) — مناشف: https://www.chakra.com.tr/havlu | اتأكدنا 2026-12-09 |
@@ -19,7 +19,7 @@
 
 | البراند | الأقسام | الرابط | الحالة |
 |---|---|---|---|
-| Pupilla Collection (Üçkoç Tekstil) | نيفريسم، بيكيه، مناشف، برانس | https://www.pupillacollection.com/yatak-grubu — مناشف: https://www.pupillacollection.com/havlu | اتأكدنا 2026-12-09 |
+| Pupilla Collection (Üçkoç Tekstil) | نيفريسم، بيكيه، مناشف، برانس | https://www.pupillacollection.com/yatak-grubu — بيكيه: https://pupillacollection.com/pike — مناشف: https://www.pupillacollection.com/havlu (الأسعار مابتظهرش في القراية الآلية) | اتأكدنا 2026-12-12 |
 | Maribor Home (Yastıkcı Tekstil Nakış، Denizli) | نيفريسم مطرز، مفارش، مناشف بامبو، أطفال (طقم حمام بس) | https://maribor.com.tr/eng/product/ceyiz/nevresim.html (صفحة havlu.html طلعت 404 في 2026-12-09) | اتأكدنا 2026-12-08 (الكتالوج قديم، الصور مرفوعة 2020) |
 | Dantela / Dantela Vita | نيفريسم قطن ساتان مطرز ومشغول بالدانتيل | مالقيناش موقع رسمي (البايع على Hepsiburada اسمه «dantelastore»). بنتابعه على Akakçe: https://www.akakce.com/nevresim-takimi/dantela,4.html | الموقع الرسمي لسه (Akakçe اتأكد 2026-12-10) |
 | Tivolyo Home | بيكيه، نيفريسم | https://tivolyohome.com (ظهر في البحث، مافتحناهوش) | لسه |
@@ -34,10 +34,10 @@
 | H&M Home | ملايات، أطفال | (البروكسي رافض) | مابيفتحش 2026-12-08 |
 | IKEA | ملايات، مناشف، أطفال | https://www.ikea.com/gb/en/cat/childrens-bed-linen-18776/ | اتأكدنا 2026-12-08 |
 | JYSK | كوفرتات، ملايات | (مافتحتش) | مابيفتحش 2026-12-08 |
-| Dunelm (UK) | ملايات، كوفرتات، مناشف | https://www.dunelm.com/category/kids/kids-bedding | اتأكدنا 2026-12-08 |
+| Dunelm (UK) | ملايات، كوفرتات، مناشف | https://www.dunelm.com/category/kids/kids-bedding — كوفرتات: https://www.dunelm.com/category/home-and-furniture/bedding/bedspreads | اتأكدنا 2026-12-12 |
 | Next Home (UK) | ملايات، أطفال | (Access Denied) | مابيفتحش 2026-12-08 |
 | La Redoute Intérieurs (FR) | ملايات، كوفرتات | (403) | مابيفتحش 2026-12-08 |
-| Descamps (FR) | ملايات فاخرة، مناشف | https://www.descamps.com/ (الرئيسية فتحت، ماتدرستش) | اتأكدنا 2026-12-09 |
+| Descamps (FR) | ملايات فاخرة، مناشف | https://www.descamps.com/fr/linge-de-lit-descamps/tous | اتأكدنا 2026-12-12، اتدرس كبراند فاخر 2026-12-12 |
 | Yves Delorme (FR) | ملايات فاخرة، جوبير، مناشف | uk.yvesdelorme.com (البروكسي رافض) | مابيفتحش (مرتين: 2026-12-08 و 2026-12-10) |
 | Christy (UK) | مناشف | https://www.christy.co.uk (الرئيسية فتحت، /towels طلعت 404) | لسه |
 
@@ -62,6 +62,7 @@
 | Yves Delorme | فرنسا | مابيفتحش مرتين (2026-12-08 و 2026-12-10). يتشال من الدور لحد ما الشبكة تسمح |
 | Linens (الخط الفاخر) | تركيا | لسه |
 | Chakra | تركيا | اتأكدنا 2026-12-10: https://www.chakra.com.tr/yatak-odasi. اتدرس 2026-12-10 (بريميوم أكتر منه فاخر) |
+| Descamps | فرنسا | اتأكدنا 2026-12-12: https://www.descamps.com/fr/univers-descamps/descamps/notre-savoir-faire. اتدرس 2026-12-12 |
 | — براندات مصرية فاخرة — | مصر | **الفريق يدوّر عليها ويضيفها** بعد ما يتأكد من موقعها الرسمي ومنتجاتها. ماحطّتش أسماء لأني مش متأكد منها |
 
 ## توزيع البراندات على أيام الأسبوع
