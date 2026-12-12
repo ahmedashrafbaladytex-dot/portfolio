@@ -167,4 +167,4 @@ if(require.main===module)(async()=>{const b=await chromium.launch();const p=awai
  await p.goto('file://'+OUT+'index.html');await p.waitForTimeout(1500);fs.mkdirSync(OUT+'cards',{recursive:true});
  for(const [i,d] of D.entries()){const el=await p.$('#'+d.id);await el.screenshot({path:`${OUT}cards/${i+1}-${d.id}.png`})}
  await p.setViewportSize({width:390,height:800});const sw=await p.evaluate(()=>document.documentElement.scrollWidth);console.log('errors',errs,'mobile scrollWidth',sw);await b.close()})();
-module.exports={D,CW};
+module.exports={D,CW,lf,head,stem,meadow,flower5};

@@ -9,8 +9,9 @@
 // الصور بتتحفظ في session/renders-<tier>/<model>/<colour>/shot-<n>.png، واللي موجود قبل كده بيتساب (إلا مع --force).
 const fs=require('fs'),path=require('path');
 const ROOT='/home/user/portfolio/';
-const DIR=ROOT+'research/coverlets5/session/';
 const a=process.argv.slice(2),arg=n=>{const i=a.indexOf('--'+n);return i<0?null:(a[i+1]&&!a[i+1].startsWith('--')?a[i+1]:true)};
+// --dir research/karoh-zahr/karoh  → يقرا jobs.json من <dir>/session ويحفظ الصور هناك
+const DIR=ROOT+(arg('dir')?String(arg('dir')).replace(/\/$/,'')+'/session/':'research/coverlets5/session/');
 // --tier draft (الافتراضي): جودة متوسطة للفرز. --tier final: جودة عالية للموديلات المختارة. شغّله بـ NODE_USE_ENV_PROXY=1 عشان يعدي من الـ proxy.
 const TIERS={draft:{model:'gpt-image-2',quality:'medium'},final:{model:'gpt-image-2',quality:'high'}};
 const TIER=TIERS[arg('tier')]?arg('tier'):'draft';
@@ -30,7 +31,7 @@ async function one(j){
  const useMacro=j.shot!==3&&j.shot!==5&&macro&&!arg('no-macro')&&!arg('twotone');
  const prompt=useMacro?j.prompt+'\n\nFABRIC REFERENCE: the FIRST attached image is a real close-up photograph of the actual bedspread cloth. The bedspread in this image must be exactly that woven fabric: the same thin, crisp, flat woven structure, sheen and relief, seen from further away. The other attached images are only for layout, pattern scale and colours.':j.prompt;
  // --twotone: النقشة بخيط أوف وايت على أرضية بلون الطقم (زي صورة Kizza) عشان ملامح النسيج تبان من بعيد.
- const CW=require('./build.js').CW;const c=CW[j.colour];
+ const CW=(arg('dir')?require(ROOT+'research/karoh-zahr/build-colours.js'):require('./build.js')).CW;const c=CW[j.colour];
  const tt=arg('twotone')?`\n\nTWO-TONE WOVEN LOOK (overrides tone-on-tone): the bedspread ground is ${c.M} and the woven motif is in off-white #F8F5EF yarn, so the pattern reads strongly from across the room, like a real premium Turkish woven cotton bedspread in a catalogue photo. Coarse, clearly visible cotton yarns, a slightly rustic textured weave, real relief where the motif yarn floats over the ground, the cloth structure readable in every part of the image. Product-catalogue lighting, sharp focus on the bedspread.`:'';
  const fd=new FormData();fd.append('model',MODEL);fd.append('prompt',prompt+tt);fd.append('size',process.env.IMAGE_SIZE||(TIER==='final'?j.size.split('x').map(n=>n*2).join('x'):j.size));fd.append('quality',QUALITY);fd.append('n','1');
  if(useMacro)fd.append('image[]',new Blob([fs.readFileSync(macro)],{type:'image/png'}),'fabric-closeup.png');
