@@ -54,16 +54,19 @@ const karBand=(c,len,y0,prod)=>{const segs=[];for(let x=200,i=0;x<len;x+=400,i++
  let s=kBand(c,'h',0,y0,len,prod,segs.filter(([x,o])=>o).map(([x])=>[x-4,x+BW+4]));
  for(const [x,o] of segs)s+=kBand(c,'v',x,y0-30,BW+60,prod,o?[]:[[30-4,30+BW+4]]);return s};
 // =================== زهر بري ===================
-// وحدة الزهور: عرض 400 مم × ارتفاع 900 مم (بتتكرر 6 مرات بالعرض في رجل الكوفرتة)
-const ZS=[[40,.62,10,0],[122,.86,-8,1],[205,.52,9,2],[286,.76,-9,3],[362,.66,8,1]]; // 5 سيقان، مسافة حوالي 80 مم بينهم، من غير ما يتداخلوا
-const zStem=(x,base,h,bend,t,k,sc,hc)=>{const tx=x+bend,ty=base-h;let s=`<path d="M${x} ${base}C${x} ${base-h*.4} ${tx-bend*.2} ${ty+h*.3} ${tx} ${ty}" fill="none" stroke="${sc}" stroke-width="${2.2*k}"/>`;
- s+=lf(x+bend*.12,base-h*.3,17*k,bend>0?-70:-110,sc)+lf(x+bend*.3,base-h*.52,14*k,bend>0?-28:-152,sc)+lf(x+bend*.05,base-h*.16,15*k,bend>0?-120:-60,sc);return s+head(t,tx,ty,k,hc,sc)};
-const zUnit=(c,ox,oy,H,sc,hc,k=2.4)=>{let s='';for(const [x,f,b,t] of ZS)s+=zStem(ox+x,oy+H,f*H*.82,b*1.6,t,k,sc,hc);return s};
-const zSeeds=(W,H,col,step=32)=>{let s='';for(let y=step/2;y<H;y+=step)for(let x=(Math.round(y/step)%2)*step/2+step/4;x<W;x+=step)s+=`<circle cx="${x}" cy="${y}" r="3" fill="${col}"/>`;return s};
-// قلبة الملاية: زهور صغيرة طولها 100 مم، تكرار 400 مم
-const zSheetUnit=(c,ox,oy,prod)=>{let s='';const sc=prod?'#666':c.mid,hc=prod?'#000':c.D;const S=[[50,.8,4,0],[150,1,-4,1],[250,.72,4,2],[350,.92,-4,3]];
- for(const [x,f,b,t] of S)s+=zStem(ox+x,oy+100,f*86,b,t,.62,sc,hc);return s};
-const zCush=(c,prod)=>{const sc=prod?'#666':c.mid,hc=prod?'#000':c.D;return zStem(290,520,320,10,0,1.9,sc,hc)+zStem(380,520,380,-6,1,1.9,sc,hc)+zStem(470,520,280,10,2,1.9,sc,hc)};
+// وحدة الزهور (تعديل 2026-12-12 «زحمة ومافيش تجانس، محتاج حاجة أنعم وأرقى»): عرض 600 مم × ارتفاع 900 مم، بتتكرر 4 مرات بالعرض.
+// في كل وحدة باقة واحدة: 3 سيقان طالعين من نقطة واحدة وبيتفردوا لفوق، والباقي أرضية هادية.
+const ZW=600;
+const head4=(x,y,k,hc,sc)=>`<path d="M${x} ${y+4*k}C${x-7*k} ${y} ${x-6*k} ${y-12*k} ${x} ${y-16*k}C${x+6*k} ${y-12*k} ${x+7*k} ${y} ${x} ${y+4*k}Z" fill="${hc}"/><path d="M${x} ${y+2*k}V${y-11*k}" stroke="${sc}" stroke-width="${.9*k}"/>`; // برعم مقفول
+const zStem=(x,base,h,bend,t,k,sc,hc,side=1)=>{const tx=x+bend,ty=base-h;let s=`<path d="M${x} ${base}C${x+bend*.05} ${base-h*.45} ${tx-bend*.35} ${ty+h*.25} ${tx} ${ty}" fill="none" stroke="${sc}" stroke-width="${1.6*k}" stroke-linecap="round"/>`;
+ const px=f=>x+bend*(f*f*.9);s+=lf(px(.32),base-h*.32,18*k,side>0?-62:-118,sc)+lf(px(.55),base-h*.55,14*k,side>0?-128:-52,sc);
+ return s+(t===4?head4(tx,ty,k,hc,sc):head(0,tx,ty,k,hc,sc))};
+const bouquet=(cx,base,H,k,sc,hc)=>zStem(cx-14,base,H*.70,-H*.10,0,k*.72,sc,hc,-1)+zStem(cx+12,base,H*.56,H*.11,4,k,sc,hc,1)+zStem(cx,base,H*.94,H*.015,0,k,sc,hc,1);
+const zUnit=(c,ox,oy,H,sc,hc,k=2.4)=>bouquet(ox+ZW/2,oy+H,H*.78,k,sc,hc);
+const zSeeds=(W,H,col,step=48)=>{let s='';for(let y=step/2;y<H;y+=step)for(let x=(Math.round(y/step)%2)*step/2+step/4;x<W;x+=step)s+=`<circle cx="${x}" cy="${y}" r="2.2" fill="${col}"/>`;return s};
+// قلبة الملاية: باقة صغيرة (لحد 100 مم) كل 400 مم
+const zSheetUnit=(c,ox,oy,prod)=>{const sc=prod?'#666':c.mid,hc=prod?'#000':c.D;return bouquet(ox+200,oy+100,100,.7,sc,hc)};
+const zCush=(c,prod)=>{const sc=prod?'#666':c.mid,hc=prod?'#000':c.D;return bouquet(375,520,400,1.9,sc,hc)};
 
 // =================== تعريف الموديلين ===================
 const MODELS=[
@@ -92,23 +95,23 @@ const MODELS=[
 {id:'zahr',n:2,name:'زهر بري',en:'Zahr Barri (Wildflowers)',colours:3,
  story:'غيط زهور برية طالع من رجل الكوفرتة لفوق. سيقان طويلة رفيعة، وكل ساق في آخرها زهرة مختلفة، وفوق الكوفرتة هادي. والطقم أوف وايت عليه نفس الزهور مطرزة بنفس الألوان.',
  spec:[['المقاس','240 × 260 سم (يتأكد)'],['الخامة','100% قطن، خيوط متصبغة بتلات ألوان'],
-  ['الرسمة','وحدة 400 × 900 مم فيها 5 سيقان متباعدة (حوالي 8 سم بين كل ساق والتانية) بأطوال مختلفة من 38 لـ 63 سم، ومن غير ما يتداخلوا، عشان يبقى فيه مساحات. رؤوس الزهور 4 أنواع من نفس العيلة، كلها بتلات مدورة ومركز دواير جوه بعض: الشمسية (12 بتلة مدورة)، والكاسة (5 بتلات مفرودة لفوق)، والنجمة (8 بتلات طويلة)، والبرعم المزدوج (الساق بتتفرع لاتنين وفي آخر كل فرع شمسية صغيرة)'],
-  ['التكرار','بالعرض 400 مم (2400 ÷ 400 = 6). بالطول الزهور في آخر 90 سم من رجل الكوفرتة بس، وطالعة لفوق. باقي الطول حبوب صغيرة منسوجة كل 32 مم'],
+  ['الرسمة','وحدة 600 × 900 مم فيها باقة واحدة: 3 سيقان رفيعة طالعين من نقطة واحدة وبيتفردوا لفوق (الطويلة حوالي 66 سم، والتانية 49، والتالتة 39). الرؤوس من عيلة واحدة: شمسية كبيرة، وشمسية صغيرة، وبرعم مقفول. وبين كل باقة والتانية أرضية هادية'],
+  ['التكرار','بالعرض 600 مم (2400 ÷ 600 = 4). بالطول الزهور في آخر 90 سم من رجل الكوفرتة بس، وطالعة لفوق. باقي الطول حبوب صغيرة منسوجة كل 48 مم'],
   ['الألوان','الأرضية M، والسيقان والورق والحبوب L، ورؤوس الزهور D'],
   ['التركيب','جاكار بتلات لحمات. أو دبل كلوث بلونين (M و L)، واللون التالت D بلحمة زيادة في صف الرؤوس بس (لازم تأكيد من المقاول)'],
   ['التشطيب','حاشية سادة 4 سم، وفوقها خط منسوج 5 مم بلون L كأنه الأرض اللي الزهور طالعة منها. من غير كرانيش'],
   ['الغسيل','عينة 50 × 50 واختبار غسيل وثبات لون']],
- sheet:[['الملاية','بيركال قطن أوف وايت '+OFF+'، عرض 240 سم'],['التطريز','صف زهور صغيرة طالعة من خط القلبة، طولها لحد 100 مم: السيقان والورق Run Stitch مزدوج بلون وسطاني، والرؤوس ساتان صغير بلون D'],
+ sheet:[['الملاية','بيركال قطن أوف وايت '+OFF+'، عرض 240 سم'],['التطريز','باقة صغيرة كل 40 سم على القلبة (3 سيقان لحد 100 مم بنفس الرؤوس): السيقان والورق Run Stitch مزدوج بلون وسطاني، والرؤوس ساتان بلون D'],
   ['المكان','قاعدة الزهور على بعد 40 مم من حرف القلبة، بالعرض كله'],['التنفيذ','تكرار 400 مم على 6 رؤوس في الفييا 40'],
-  ['الغرز','حوالي 5,500 غرزة في التكرار، وحوالي 33,000 للملاية (تقريبي)'],
-  ['الخداديات','2 خدادية 75 × 55 أوف وايت، فلانش 4 سم. 3 سيقان طويلة (29 و33 و38 سم) طالعة من الحرف التحتاني في نص الخدادية بنفس الألوان. حوالي 9,000 غرزة للخدادية'],
+  ['الغرز','حوالي 2,500 غرزة في التكرار، وحوالي 15,000 للملاية (تقريبي)'],
+  ['الخداديات','2 خدادية 75 × 55 أوف وايت، فلانش 4 سم. باقة واحدة: 3 سيقان طالعين من نقطة واحدة في نص الحرف التحتاني وبيتفردوا لفوق (لحد 38 سم)، بنفس الرؤوس والألوان. حوالي 7,000 غرزة للخدادية'],
   ['الخيوط','لونين: الوسطاني وD. في حدود 8 إبر']],
  pack:'علبة بغطا، والزهور مطبوعة طالعة من تحت العلبة، وشريطة قطن',
- open:['تأكيد المقاس 240 × 260','اللون التالت في النسيج: تلات لحمات ولا لحمة زيادة؟','عدد الخطافات (الوحدة 400 مم عرض)','الأوف وايت: الأرضية M بيج فاتح عشان الزهور تبان'],
- en_cov:'a woven cotton JACQUARD bedspread whose foot end is a meadow of tall slender wildflowers rising from the bottom edge: five thin stems per 40 cm, well spaced (about 8 cm apart, never crossing or overlapping, with calm ground showing between them), 38 to 63 cm tall, with narrow leaves, each ending in a flower head from one family: rounded petals around a centre of concentric rings (a sun flower with 12 round petals, an open cup of 5 petals fanning upward, a star of 8 long petals, and a stem that forks into two small sun flowers); the stems and leaves are woven in the light yarn, the flower heads in the dark yarn, on a mid-tone ground; above the meadow the bedspread is calm with tiny woven seed dots; the flowers grow only from the foot end, upright, the same group repeating across the width',
+ open:['تأكيد المقاس 240 × 260','اللون التالت في النسيج: تلات لحمات ولا لحمة زيادة؟','عدد الخطافات (الوحدة 600 مم عرض)','الأوف وايت: الأرضية M بيج فاتح عشان الزهور تبان'],
+ en_cov:'a woven cotton JACQUARD bedspread whose foot end is a few refined bouquets of tall slender wildflowers rising from the bottom edge: every 60 cm one airy bouquet of three very thin stems growing from one point and fanning gently upward (the tallest about 66 cm), each with two slender leaves; the heads are one harmonious family: a sun flower with 12 small round petals around a centre of concentric rings, a smaller sun flower, and a closed bud; stems and leaves in the light yarn, heads in the dark yarn, on a mid-tone ground; wide calm ground between the bouquets and above them tiny sparse woven seed dots; elegant, minimal, lots of breathing space',
  en_edge:'a plain 4 cm hem with a thin woven line just above it like the ground the flowers grow from, NO ruffle, NO fringe',
- en_sheet:'an off-white percale flat sheet; along the turn-down, a row of small wildflowers (up to 10 cm tall) growing up from a line 4 cm from the fold, fine stems and leaves in a mid tone, tiny satin flower heads in the dark colour, full width',
- en_cush:'two off-white 75x55 cm cushions with a 4 cm flat flange; three tall embroidered wildflower stems rise from the bottom edge in the centre of each cushion, same colours',
+ en_sheet:'an off-white percale flat sheet; along the turn-down, a small three-stem bouquet (up to 10 cm tall) every 40 cm, fine stems and leaves in a mid tone, small satin flower heads in the dark colour',
+ en_cush:'two off-white 75x55 cm cushions with a 4 cm flat flange; one embroidered bouquet in the centre of each cushion: three slender stems rising from one point at the bottom edge and fanning upward, same flower family and colours, lots of empty space',
  en_macro:'one flower head woven in the dark yarn and the light stem and leaves floating over the mid-tone ground, the jacquard yarns clearly visible',
  en_pack:'a lidded box with wildflowers printed growing up from its bottom edge, tied with a cotton ribbon',
  colourLine:c=>`Colours (${c.en}): bedspread ground ${c.M}, stems, leaves and seed dots ${c.L}, flower heads ${c.D}; flat sheet and cushions off-white ${OFF}; embroidery: stems and leaves ${c.mid}, flower heads ${c.D}.`}
@@ -121,7 +124,7 @@ const swatch01=(m,c)=>m.id==='karoh'?svgDoc(400,400,DEFS+karCheck(c,400,400)) //
  :svgDoc(800,800,DEFS+`<rect width="800" height="800" fill="${c.M}"/>`+zSeeds(800,700,c.L)+`<rect y="0" width="800" height="800" fill="${c.M}" opacity="0"/>`+zFoot(c,800,800)+`<rect width="800" height="800" fill="url(#tx)"/>`); // رجل الكوفرتة 80 × 80 سم
 function zFoot(c,W,H){ // آخر H مم من رجل الكوفرتة: حاشية 40 + خط 5 + زهور 900 (بيتقص من فوق)
  const hem=40,line=5,base=H-hem-line-6;let s=`<rect x="0" y="${base-900}" width="${W}" height="${900+6}" fill="${c.M}"/>`+zSeeds(W,base-760,c.L);
- for(let x=0;x<W;x+=400)s+=zUnit(c,x,base-900,900,c.L,c.D);s+=`<rect x="0" y="${H-hem-line}" width="${W}" height="${line}" fill="${c.L}"/><rect x="0" y="${H-hem}" width="${W}" height="${hem}" fill="${mix(c.M,c.D,.12)}"/>`;return s}
+ for(let x=0;x<W;x+=ZW)s+=zUnit(c,x,base-900,900,c.L,c.D);s+=`<rect x="0" y="${H-hem-line}" width="${W}" height="${line}" fill="${c.L}"/><rect x="0" y="${H-hem}" width="${W}" height="${hem}" fill="${mix(c.M,c.D,.12)}"/>`;return s}
 // 02: السرير من فوق (240 × 260، بمقياس 1 بكسل = 5 مم)
 function bed02(m,c){const W=480,Hc=520;let cov;
  if(m.id==='karoh')cov=`<g transform="scale(.2)">${karCheck(c,2400,2600,{tex:false})}</g><rect width="${W}" height="${Hc}" fill="none" stroke="${c.D}" stroke-width="3"/>`;
@@ -146,7 +149,7 @@ function production(m){const P={};const lbl=(x,y,t,s=12)=>`<text x="${x}" y="${y
   P['cushion-placement-750x550.svg']=svgDoc(750,550,`<rect width="750" height="550" fill="none" stroke="#000" stroke-width="2"/>${karCorner(null,true)}`+lbl(10,30,'خدادية 750 × 550 – بيبينج 10 مم D – برواز شرائط على 70 مم من الحرف، متشابك فوق/تحت في الأركان – فييا 60',14),true);
  }else{
   const g={L:'#fff',M:'#bbb',D:'#000'};
-  P['coverlet-foot-unit-400x900.svg']=svgDoc(400,960,`<rect width="400" height="900" fill="#bbb"/>${zUnit(g,0,0,900,'#fff','#000')}`+lbl(4,930,'وحدة 400 × 900 مم: رمادي = أرضية M، أبيض = L (سيقان وورق)، أسود = D (رؤوس)',9),true);
+  P['coverlet-foot-unit-600x900.svg']=svgDoc(600,960,`<rect width="600" height="900" fill="#bbb"/>${zUnit(g,0,0,900,'#fff','#000')}`+lbl(4,930,'وحدة 600 × 900 مم: رمادي = أرضية M، أبيض = L (سيقان وورق)، أسود = D (رؤوس)',9),true);
   P['coverlet-layout-240x260.svg']=svgDoc(2400,2600,`<rect width="2400" height="2600" fill="#bbb"/>${zSeeds(2400,1650,'#fff')}${zFoot(g,2400,2600).replace(/fill="#bbb" opacity="0"/,'')}`+lbl(30,60,'الزهور في آخر 900 مم من رجل الكوفرتة، والحاشية 40 مم + خط 5 مم L',40),true);
   P['sheet-band-400mm-repeat.svg']=svgDoc(400,130,`<g transform="translate(0 10)">${zSheetUnit(null,0,0,true)}</g><line x1="0" y1="110" x2="400" y2="110" stroke="#c00" stroke-dasharray="4 3"/>`+lbl(2,126,'رمادي = سيقان وورق (وسطاني، Run مزدوج) – أسود = رؤوس (D، ساتان)',7),true);
   P['sheet-band-full-2400mm.svg']=svgDoc(2400,180,`<rect width="2400" height="180" fill="none" stroke="#999"/><g transform="translate(0 0)">${[0,400,800,1200,1600,2000].map(x=>zSheetUnit(null,x,0,true)).join('')}</g>`+lbl(4,170,'قاعدة الزهور على بعد 40 مم من حرف القلبة (الحرف تحت)',14),true);
