@@ -5,37 +5,30 @@
 // وsession/jobs.json لسكريبت التوليد (node research/coverlets5/generate.js --dir research/karoh-zahr/<id>)، و index.html للموديلين.
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
 const {lf}=require('../coverlets6/build.js');
-// رؤوس الزهور (2026-12-12): كلها من عيلة الزهرة اللي أحمد اختارها: بتلات مدورة + مركز دواير جوه بعض (خطوط بلون الساق)
-const rings=(x,y,r,hc,sc,k)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${hc}"/><circle cx="${x}" cy="${y}" r="${r*.64}" fill="none" stroke="${sc}" stroke-width="${1.1*k}"/><circle cx="${x}" cy="${y}" r="${r*.3}" fill="${hc}" stroke="${sc}" stroke-width="${.9*k}"/>`;
-const head=(t,x,y,k,hc,sc)=>{let g='';
- if(t===0){for(let i=0;i<12;i++){const a=i*30*Math.PI/180;g+=`<circle cx="${x+Math.sin(a)*15*k}" cy="${y-Math.cos(a)*15*k}" r="${3.7*k}" fill="${hc}"/>`}return g+rings(x,y,9.5*k,hc,sc,k)} // الشمسية (المختارة)
- if(t===1){for(const a of [-50,-25,0,25,50])g+=`<ellipse transform="rotate(${a} ${x} ${y})" cx="${x}" cy="${y-15*k}" rx="${4.2*k}" ry="${9*k}" fill="${hc}"/>`;return g+rings(x,y,7*k,hc,sc,k)} // الكاسة: 5 بتلات مفرودة لفوق
- if(t===2){for(let i=0;i<8;i++){const a=i*45+22.5;g+=`<ellipse transform="rotate(${a} ${x} ${y})" cx="${x}" cy="${y-13*k}" rx="${4*k}" ry="${8*k}" fill="${hc}"/><circle transform="rotate(${a} ${x} ${y})" cx="${x}" cy="${y-23*k}" r="${1.6*k}" fill="${hc}"/>`}return g+rings(x,y,8*k,hc,sc,k)} // النجمة المفرودة: 8 بتلات طويلة ونقطة في آخر كل بتلة
- // البرعم المزدوج: الساق بتتفرع لاتنين، وفي آخر كل فرع شمسية صغيرة
- const f=(dx,dy,s)=>{let h=`<path d="M${x} ${y}Q${x+dx*.2} ${y+dy*.6} ${x+dx} ${y+dy}" fill="none" stroke="${sc}" stroke-width="${2*k}"/>`;for(let i=0;i<10;i++){const a=i*36*Math.PI/180;h+=`<circle cx="${x+dx+Math.sin(a)*9.5*s*k}" cy="${y+dy-Math.cos(a)*9.5*s*k}" r="${2.6*s*k}" fill="${hc}"/>`}return h+rings(x+dx,y+dy,6*s*k,hc,sc,k)};
- return f(-17*k,-16*k,1)+f(15*k,-30*k,1.15)+rings(x,y,2.6*k,hc,sc,k)};
 const ROOT='/home/user/portfolio/',OUT=ROOT+'research/karoh-zahr/',TMP='/tmp/claude-0/s/692673877142/scratchpad/kz-tmp.html';
-const CW={OW:{n:'أوف وايت',en:'off-white',L:'#F8F5EF',M:'#E4DCCD',D:'#B5A996'},CF:{n:'كافيه',en:'café (cappuccino)',L:'#EFE7DC',M:'#A78C74',D:'#6B5646'},GR:{n:'رصاصي',en:'warm lead grey',L:'#EDECE8',M:'#A2A3A0',D:'#5B5E5E'},MV:{n:'موف غامق',en:'dark greyish mauve',L:'#EDE8EB',M:'#857680',D:'#54484F'},KS:{n:'كشمير',en:'cashmere (warm rosy beige)',L:'#F6EFE8',M:'#D6C2B2',D:'#9A8273'}};
+const CW={OW:{n:'أوف وايت',en:'off-white',L:'#F8F5EF',M:'#E4DCCD',D:'#B5A996'},CF:{n:'كافيه',en:'café (cappuccino)',L:'#EFE7DC',M:'#A78C74',D:'#6B5646'},GR:{n:'رمادي دافي',en:'warm greige',L:'#EDEBE7',M:'#A39E96',D:'#5E5A55'},MV:{n:'موف ترابي',en:'dusty heather mauve',L:'#EFE9EA',M:'#A8969A',D:'#6E5C62'},KS:{n:'كشمير',en:'cashmere (warm rosy beige)',L:'#F6EFE8',M:'#D6C2B2',D:'#9A8273'}};
 const K=Object.keys(CW),OFF='#F8F5EF';
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),toH=a=>'#'+a.map(v=>Math.round(v).toString(16).padStart(2,'0')).join('').toUpperCase();
 const mix=(a,b,t)=>{const x=hex(a),y=hex(b);return toH(x.map((v,i)=>v+(y[i]-v)*t))};
-for(const k of K){const c=CW[k];c.mid=mix(c.M,c.D,.45)} // لون خيط التطريز الوسطاني
+for(const k of K){const c=CW[k];c.mid=mix(c.M,c.D,.45);c.B=mix(c.M,c.D,.32)} // الوسطاني = خيط التطريز، وB = حزام الكاروه (درجة واحدة أغمق من الأرضية)
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const svgDoc=(w,h,body,mm)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}"${mm?` width="${w}mm" height="${h}mm"`:''}>${body}</svg>`;
 const weaveTex=(id,dark)=>`<pattern id="${id}" width="2" height="2" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="${dark}" opacity=".10"/><rect x="1" y="1" width="1" height="1" fill="${dark}" opacity=".10"/></pattern>`;
 
 // =================== كاروه المحلة ===================
-// ترتيب الألوان في 80 مم، نفس الترتيب في السدا واللحمة (كاروه متماثل)
-const KAR_SEQ=[['M',24],['D',30],['M',10],['L',4],['M',4],['L',4],['M',4]];
+// تعديل 2026-12-12 (تقييم خبير اللاكشري): تكرار 200 مم بدل 80، والحزام B درجة واحدة بس أغمق من الأرضية وتويل على هوبساك،
+// فالكاروه طالع من فرق النسجة، والخطين L الرفيعين هما التفصيلة. نفس الترتيب في السدا واللحمة.
+const KAR_SEQ=[['M',70],['B',56],['M',24],['L',5],['M',6],['L',5],['M',34]];
 const karCheck=(c,W,H,o={})=>{let s=`<rect width="${W}" height="${H}" fill="${c.M}"/>`;
- for(let base=0;base<Math.max(W,H);base+=80){let p=base;for(const [k,w] of KAR_SEQ){if(k!=='M'){const op=k==='D'?.62:.92;
-  if(p<W)s+=`<rect x="${p}" y="0" width="${w}" height="${H}" fill="${c[k]}" opacity="${op}"/>`;if(p<H)s+=`<rect x="0" y="${p}" width="${W}" height="${w}" fill="${c[k]}" opacity="${op}"/>`}p+=w}}
+ for(let base=0;base<Math.max(W,H);base+=200){let p=base;for(const [k,w] of KAR_SEQ){if(k!=='M'){const op=k==='B'?.85:.92,tw=k==='B'&&o.tex!==false;
+  if(p<W)s+=`<rect x="${p}" y="0" width="${w}" height="${H}" fill="${c[k]}" opacity="${op}"/>`+(tw?`<rect x="${p}" y="0" width="${w}" height="${H}" fill="url(#tw)"/>`:'');if(p<H)s+=`<rect x="0" y="${p}" width="${W}" height="${w}" fill="${c[k]}" opacity="${op}"/>`+(tw?`<rect x="0" y="${p}" width="${W}" height="${w}" fill="url(#tw)"/>`:'')}p+=w}}
  if(o.tex!==false)s+=`<rect width="${W}" height="${H}" fill="url(#tx)"/>`;return s};
 // شريط التطريز على قلبة الملاية: نفس ترتيب خطوط الكاروه (حزام غامق + خطين رفيعين)
-const KAR_BAND=[{t:'fill',w:12,col:'D'},{t:'gap',w:6},{t:'satin',w:2.5,col:'mid'},{t:'gap',w:2.5},{t:'satin',w:2.5,col:'mid'}]; // 25.5 مم
+// تعديل الخبير: الشريط أخف: حزام 10 مم بلون الأرضية M + خطين ساتان D رفيعين
+const KAR_BAND=[{t:'fill',w:10,col:'M'},{t:'gap',w:4},{t:'satin',w:2,col:'D'},{t:'gap',w:2.5},{t:'satin',w:2,col:'D'}]; // 20.5 مم
 const karBandPlain=(c,len,y0,prod)=>{let s='',y=y0;for(const b of KAR_BAND){if(b.t!=='gap')s+=prod?`<rect x="0" y="${y}" width="${len}" height="${b.w}" fill="${b.t==='fill'?'#000':'#666'}"/>`:`<rect x="0" y="${y}" width="${len}" height="${b.w}" fill="${c[b.col]}"/>`;y+=b.w}return s};
 // شريط الكاروه أفقي أو رأسي، ولو under=true بيتقطع مكان ما الشريط التاني معدّي فوقه (فوق/تحت زي النسيج)
-const BW=25.5;
+const BW=20.5;
 const kBand=(c,o,x,y,len,prod,cuts=[])=>{let s='',p=0;const col=b=>prod?(b.t==='fill'?'#000':'#666'):c[b.col];
  for(const b of KAR_BAND){if(b.t!=='gap'){let segs=[[0,len]];for(const [a0,a1] of cuts)segs=segs.flatMap(([s0,s1])=>a1<=s0||a0>=s1?[[s0,s1]]:[[s0,Math.max(s0,a0)],[Math.min(s1,a1),s1]].filter(([u,v])=>v-u>.5));
   for(const [s0,s1] of segs)s+=o==='h'?`<rect x="${x+s0}" y="${y+p}" width="${s1-s0}" height="${b.w}" fill="${col(b)}"/>`:`<rect x="${x+p}" y="${y+s0}" width="${b.w}" height="${s1-s0}" fill="${col(b)}"/>`}p+=b.w}return s};
@@ -45,123 +38,126 @@ const karCorner=(c,prod)=>{const I=70,E=40,W=750,H=550,g=4;const xs=[I,W-I-BW],y
  const over={'0,0':true,'1,0':false,'0,1':false,'1,1':true};
  for(const [j,y] of ys.entries()){const cuts=[];for(const [i,x] of xs.entries())if(!over[i+','+j])cuts.push([x-I+E-g,x-I+E+BW+g]);s+=kBand(c,'h',I-E,y,W-2*(I-E),prod,cuts)}
  for(const [i,x] of xs.entries()){const cuts=[];for(const [j,y] of ys.entries())if(over[i+','+j])cuts.push([y-I+E-g,y-I+E+BW+g]);s+=kBand(c,'v',x,I-E,H-2*(I-E),prod,cuts)}
- // كارت كاروه صغير 90 × 90 مم جوه البرواز في الركن التحتاني اليمين، زي التيكت المنسوج
- const tx=W-I-BW-30-90,ty=H-I-BW-30-90,col=k=>prod?(k==='D'?'#000':'#666'):c[k];s+=`<rect x="${tx}" y="${ty}" width="90" height="90" fill="none" stroke="${col('D')}" stroke-width="2"/>`;
- for(const o of [14,58]){s+=`<rect x="${tx+o}" y="${ty+2}" width="9" height="86" fill="${col('D')}" opacity="${prod?1:.85}"/><rect x="${tx+2}" y="${ty+o}" width="86" height="9" fill="${col('D')}" opacity="${prod?1:.85}"/>`;
-  for(const d of [14,18])s+=`<rect x="${tx+o+d+5}" y="${ty+2}" width="1.6" height="86" fill="${col('mid')}"/><rect x="${tx+2}" y="${ty+o+d+5}" width="86" height="1.6" fill="${col('mid')}"/>`}
+ // تعديل الخبير: من غير التيكت
  return s};
-const karBand=(c,len,y0,prod)=>{const segs=[];for(let x=200,i=0;x<len;x+=400,i++)segs.push([x-BW/2,i%2===0]);
- let s=kBand(c,'h',0,y0,len,prod,segs.filter(([x,o])=>o).map(([x])=>[x-4,x+BW+4]));
- for(const [x,o] of segs)s+=kBand(c,'v',x,y0-30,BW+60,prod,o?[]:[[30-4,30+BW+4]]);return s};
+const karBand=(c,len,y0,prod)=>kBand(c,'h',0,y0,len,prod); // تعديل الخبير: شريط واحد نضيف من غير شرايط رأسية
 // =================== زهر بري ===================
-// وحدة الزهور (تعديل 2026-12-12 «زحمة ومافيش تجانس، محتاج حاجة أنعم وأرقى»): عرض 600 مم × ارتفاع 900 مم، بتتكرر 4 مرات بالعرض.
-// في كل وحدة باقة واحدة: 3 سيقان طالعين من نقطة واحدة وبيتفردوا لفوق، والباقي أرضية هادية.
-const ZW=600;
-const head4=(x,y,k,hc,sc)=>`<path d="M${x} ${y+4*k}C${x-7*k} ${y} ${x-6*k} ${y-12*k} ${x} ${y-16*k}C${x+6*k} ${y-12*k} ${x+7*k} ${y} ${x} ${y+4*k}Z" fill="${hc}"/><path d="M${x} ${y+2*k}V${y-11*k}" stroke="${sc}" stroke-width="${.9*k}"/>`; // برعم مقفول
-const zStem=(x,base,h,bend,t,k,sc,hc,side=1)=>{const tx=x+bend,ty=base-h;let s=`<path d="M${x} ${base}C${x+bend*.05} ${base-h*.45} ${tx-bend*.35} ${ty+h*.25} ${tx} ${ty}" fill="none" stroke="${sc}" stroke-width="${1.6*k}" stroke-linecap="round"/>`;
- const px=f=>x+bend*(f*f*.9);s+=lf(px(.32),base-h*.32,18*k,side>0?-62:-118,sc)+lf(px(.55),base-h*.55,14*k,side>0?-128:-52,sc);
- return s+(t===4?head4(tx,ty,k,hc,sc):head(0,tx,ty,k,hc,sc))};
-// تعديل 2026-12-12: «الكنار فاضي من تحت… وبلاش الفرع يطلع منه 3 و4 وردات، كل فرع فيه وردته وورقه».
-// كل ساق لوحدها بوردة واحدة وورقها. طويلة وقصيرة بالتبادل عشان الرجل تتملي من تحت بنعومة.
-// [x, الطول من ارتفاع المنطقة, الميل, نوع الرأس (0 شمسية / 4 برعم), حجم الرأس]
-const ZS=[[45,.90,14,0,1],[120,.36,-6,4,.85],[195,.66,-12,0,.8],[270,.30,7,0,.62],[350,.82,10,0,1],[425,.44,-8,4,.9],[500,.60,12,0,.78],[565,.27,-5,0,.6]];
-const zUnit=(c,ox,oy,H,sc,hc,k=2.4)=>{let s='';ZS.forEach(([x,f,b,t,hk],i)=>{s+=zStem(ox+x,oy+H,f*H*.8,b*1.6,t,k*hk,sc,hc,i%2?-1:1)});return s};
-// باقي الكوفرتة فوق الكنار (2026-12-12 «شغل هادي ورقيق»): زهيرات صغيرة 2 سم من نفس العيلة (8 نقط حوالين مركز) بخيط L بس،
-// نص نقلة 120 × 120 مم (2400 ÷ 120 = 20)، وبينها نقطتين صغيرين. لون واحد على الأرضية، فهادية جدًا.
-const floret=(x,y,col)=>{let g=`<circle cx="${x}" cy="${y}" r="2.6" fill="${col}"/><circle cx="${x}" cy="${y}" r="5.2" fill="none" stroke="${col}" stroke-width="1.1"/>`;for(let i=0;i<8;i++){const a=i*45*Math.PI/180;g+=`<circle cx="${x+Math.sin(a)*9}" cy="${y-Math.cos(a)*9}" r="2.1" fill="${col}"/>`}return g};
-const zField=(W,H,col)=>{let s='';for(let r=0,y=60;y<H;y+=120,r++)for(let x=(r%2)*60+30;x<W+60;x+=120){s+=floret(x,y,col);s+=`<circle cx="${x+60}" cy="${y+20}" r="1.8" fill="${col}"/><circle cx="${x+68}" cy="${y+30}" r="1.4" fill="${col}"/>`}return s};
-const zSeeds=(W,H,col,step=48)=>{let s='';for(let y=step/2;y<H;y+=step)for(let x=(Math.round(y/step)%2)*step/2+step/4;x<W;x+=step)s+=`<circle cx="${x}" cy="${y}" r="2.2" fill="${col}"/>`;return s};
-// قلبة الملاية: 4 سيقان لوحدها كل 400 مم، طويلة وقصيرة بالتبادل
-const zSheetUnit=(c,ox,oy,prod)=>{const sc=prod?'#666':c.mid,hc=prod?'#000':c.D;let s='';[[50,.95,4,0,1],[150,.5,-3,4,.9],[250,.8,-4,0,.85],[340,.42,3,0,.65]].forEach(([x,f,b,t,hk],i)=>{s+=zStem(ox+x,oy+100,f*96,b,t,.7*hk,sc,hc,i%2?-1:1)});return s};
-// الخدادية: 3 سيقان منفصلة طالعة من الحرف التحتاني، كل واحدة بوردتها وورقها
-const zCush=(c,prod)=>{const sc=prod?'#666':c.mid,hc=prod?'#000':c.D;return zStem(285,520,250,-14,4,1.8,sc,hc,-1)+zStem(370,520,390,8,0,1.9,sc,hc,1)+zStem(460,520,300,16,0,1.5,sc,hc,-1)};
+// تعديل 2026-12-12 (تقييم خبير اللاكشري): رسم نباتي رفيع بدل الرؤوس المدورة، والرؤوس ساتان لون في لون (خيط M)،
+// والكنار بانل واحد بالعرض كله من غير تكرار، وبين السيقان حشايش، والحقل فوقه منثور من غير شبكة وبيخف لفوق. الكوفرتة بلونين بس.
+const zr=seed=>{let a=seed>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
+const hCham=(x,y,r,col,rot=0,n=13)=>{let g='';for(let i=0;i<n;i++){const a=rot+i*360/n;g+=`<ellipse transform="rotate(${a} ${x} ${y})" cx="${x}" cy="${y-r*.58}" rx="${r*.085}" ry="${r*.38}" fill="${col}"/>`}return g+`<circle cx="${x}" cy="${y}" r="${r*.2}" fill="${col}"/>`}; // بابونج
+const hUmbel=(x,y,r,col,sw)=>{let g='';const n=9;for(let i=0;i<n;i++){const a=(-60+i*120/(n-1))*Math.PI/180,ex=x+Math.sin(a)*r,ey=y-Math.cos(a)*r*1.05;g+=`<path d="M${x} ${y}L${ex} ${ey}" stroke="${col}" stroke-width="${Math.max(.6,sw*.6)}" stroke-linecap="round"/>`;for(const [dx,dy] of [[0,-1],[-.9,.15],[.9,.15],[0,0]])g+=`<circle cx="${ex+dx*r*.075}" cy="${ey+dy*r*.075}" r="${r*.055}" fill="${col}"/>`}return g}; // شمر بري
+const hCorn=(x,y,r,col)=>{let g='';for(let i=0;i<8;i++){const a=i*45+22.5;g+=`<path transform="rotate(${a} ${x} ${y})" d="M${x-r*.07} ${y-r*.22}L${x-r*.2} ${y-r}L${x-r*.06} ${y-r*.84}L${x} ${y-r*1.02}L${x+r*.06} ${y-r*.84}L${x+r*.2} ${y-r}L${x+r*.07} ${y-r*.22}Z" fill="${col}"/>`}return g+`<circle cx="${x}" cy="${y}" r="${r*.17}" fill="${col}"/>`}; // ترنجان
+const hBud=(x,y,r,col)=>`<path d="M${x} ${y+r*.3}C${x-r*.55} ${y-r*.2} ${x-r*.35} ${y-r*1.1} ${x} ${y-r*1.5}C${x+r*.35} ${y-r*1.1} ${x+r*.55} ${y-r*.2} ${x} ${y+r*.3}Z" fill="${col}"/>`;
+const zHead=(t,x,y,r,col,sw)=>t==='c'?hCham(x,y,r,col):t==='u'?hUmbel(x,y,r,col,sw):t==='f'?hCorn(x,y,r,col):hBud(x,y,r,col);
+const leaf=(x,y,l,rot,f)=>`<path transform="translate(${x} ${y}) rotate(${rot})" d="M0 0C${l*.3} ${-l*.15} ${l*.7} ${-l*.12} ${l} 0C${l*.7} ${l*.12} ${l*.3} ${l*.15} 0 0Z" fill="${f}"/>`;
+const zStem=(x,base,h,bend,t,r,sc,hc,sw,side=1)=>{const tx=x+bend,ty=base-h;let s=`<path d="M${x} ${base}C${x+bend*.05} ${base-h*.45} ${tx-bend*.35} ${ty+h*.25} ${tx} ${ty}" fill="none" stroke="${sc}" stroke-width="${sw}" stroke-linecap="round"/>`;
+ const px=f=>x+bend*(f*f*.9),L=Math.min(70,h*.16);s+=leaf(px(.28),base-h*.28,L,side>0?-58:-122,sc)+leaf(px(.5),base-h*.5,L*.8,side>0?-128:-52,sc);return s+zHead(t,tx,ty,r,hc,sw)};
+// الكوفرتة كلها (2400 × 2600 مم) بتترسم مرة واحدة: كنار من غير تكرار + حشايش + حقل زهيرات بيخف لفوق
+const ZD=(()=>{const R=zr(11),W=2400,base=2555,st=[],gr=[];let x=26,i=0;const types=['c','u','f','c','b','u','c','f'];
+ while(x<W-15){let h=Math.max(170,Math.min(690,[.92,.42,.7,.33,.82,.5,.62,.3][i%8]*690*(.82+R()*.3)));const t=types[Math.floor(R()*types.length)],r=t==='b'?10+R()*3:t==='u'?21+R()*7:t==='f'?16+R()*6:17+R()*9,bend=(R()-.5)*110;
+  for(let k=0;k<6;k++){const hx=x+bend,hy=base-h;if(st.slice(-4).every(q=>Math.hypot(q.hx-hx,q.hy-hy)>q.r+r+40))break;h=h>380?h-110:h+120}
+  st.push({x,h,bend,t,r,hx:x+bend,hy:base-h,side:i%2?-1:1});
+  const gx=x+30+R()*25,n=1+Math.floor(R()*2);for(let g=0;g<n;g++)gr.push({x:gx+(R()-.5)*30,h:50+R()*120,b:(R()-.5)*60});
+  x+=66+R()*48;i++}
+ const top=px=>{let m=base-200;for(const q of st)if(Math.abs(q.hx-px)<140)m=Math.min(m,q.hy-q.r*1.6-55);return m};
+ const fl=[],cand=[];for(let y=40;y<base;y+=26)for(let cx=15;cx<W;cx+=26)cand.push([cx+(R()-.5)*22,y+(R()-.5)*22,R()]);cand.sort((a,b)=>a[2]-b[2]);
+ for(const [px,py] of cand){const p=Math.pow(Math.max(0,Math.min(1,(py-380)/1450)),1.5)*.95;if(R()>p||py>top(px)||fl.some(f=>Math.hypot(f.x-px,f.y-py)<95))continue;fl.push({x:px,y:py,r:6+R()*3,rot:R()*40})}
+ return {st,gr,fl,base}})();
+const zDraw=(c,prod)=>{const G=prod?'#bbb':c.M,L=prod?'#fff':c.L,Hh=prod?'#888':mix(c.M,c.L,.34);let s=`<rect width="2400" height="2600" fill="${G}"/>`;
+ for(const f of ZD.fl)s+=hCham(f.x,f.y,f.r,L,f.rot,8);
+ for(const g of ZD.gr)s+=`<path d="M${g.x} ${ZD.base}Q${g.x+g.b*.2} ${ZD.base-g.h*.6} ${g.x+g.b} ${ZD.base-g.h}" fill="none" stroke="${L}" stroke-width="2" stroke-linecap="round"/>`;
+ for(const t of ZD.st)s+=zStem(t.x,ZD.base,t.h,t.bend,t.t,t.r,L,Hh,2.6,t.side);return s};
+// التطريز: مجموعة واحدة (3 سيقان + حشايش) بلون واحد
+const zCluster=(cx,base,H,col,sw)=>{let s='';
+ for(const [dx,f,b] of [[-.16,.3,-.05],[-.05,.2,.05],[.06,.26,-.04],[.15,.18,.06]])s+=`<path d="M${cx+dx*H} ${base}Q${cx+dx*H+b*H*.2} ${base-f*H*.6} ${cx+dx*H+b*H} ${base-f*H}" fill="none" stroke="${col}" stroke-width="${sw*.8}" stroke-linecap="round"/>`;
+ for(const [dx,f,b,t,r,sd] of [[-.1,.6,-.08,'u',.075,-1],[0,1,.03,'c',.08,1],[.1,.74,.09,'f',.065,-1]])s+=zStem(cx+dx*H,base,f*H,b*H,t,r*H,col,col,sw,sd);return s};
+const zSheet=(c,cx,oy,prod)=>zCluster(cx,oy+100,95,prod?'#000':c.mid,1); // مجموعة واحدة في نص القلبة
+const zCush=(c,prod)=>zCluster(500,520,300,prod?'#000':c.mid,1.6); // مجموعة واحدة ناحية اليمين
 
 // =================== تعريف الموديلين ===================
 const MODELS=[
 {id:'karoh',n:1,name:'كاروه المحلة',en:'Karoh El-Mahalla (Woven Check)',colours:3,
- story:'كاروه كلاسيكي دافي بتلات ألوان، من روح قمصان المحلة وبطاطين الصوف القديمة. النسيج نفسه هو التصميم، فبيبان «نسيج» من أول نظرة. والطقم أوف وايت مطرز بنفس خطوط الكاروه.',
+ story:'كاروه كبير هادي بتلات ألوان، من روح قمصان المحلة وبطاطين الصوف القديمة، بس بلغة البلايد الفاخر: المربع 20 سم، والحزام درجة واحدة أغمق من الأرضية فبيبان من النسجة أكتر من اللون، وإطار سادة بيقفل الكاروه بنضافة. والطقم أوف وايت مطرز بنفس الخطوط.',
  spec:[['المقاس','240 × 260 سم (يتأكد)'],['الخامة','100% قطن، خيوط متصبغة قبل النسيج (Yarn-dyed) بتلات ألوان'],
-  ['الكاروه','تكرار 80 × 80 مم، متماثل في السدا واللحمة (2400 ÷ 80 = 30 تكرار بالعرض)'],
-  ['ترتيب الألوان في 80 مم','M 24 مم ← D 30 مم ← M 10 ← L 4 ← M 4 ← L 4 ← M 4. نفس الترتيب في السدا واللحمة. عدد الخيوط = المم × عدد الفتل في السم ÷ 10 (حسب كثافة المقاول)'],
-  ['التركيب','الأرضية سادة (1/1)، والحزام الغامق D تويل 2/2 عشان يبان ملمسه. ينفع على دوبي من غير جاكار'],
-  ['التشطيب','حاشية 2 سم مقلوبة بخياطة، وبيبينج 1 سم من قماش سادة بلون D داير ما يدور. من غير كرانيش ومن غير شراشيب'],
+  ['الكاروه','تكرار 200 × 200 مم، متماثل في السدا واللحمة (2400 ÷ 200 = 12 تكرار بالعرض). مربعات كبيرة هادية زي البلايد الفاخر'],
+  ['ترتيب الألوان في 200 مم','M 70 مم ← B 56 (الحزام) ← M 24 ← L 5 ← M 6 ← L 5 ← M 34. نفس الترتيب في السدا واللحمة. عدد الخيوط = المم × عدد الفتل في السم ÷ 10 (حسب كثافة المقاول)'],
+  ['الألوان','الأرضية M، والحزام B (درجة واحدة بس أغمق من M)، والخطوط الرفيعة L. وD للبيبينج والتطريز بس'],
+  ['التركيب','الأرضية هوبساك 2/2، والحزام B تويل 2/2، فالكاروه طالع من فرق النسجة أكتر من فرق اللون. ينفع على دوبي'],
+  ['التشطيب','إطار سادة 5 سم من جوه بلون الأرضية M (من غير كاروه) عشان الكاروه يخلص بنضافة، وبعده حاشية 2 سم مقلوبة وبيبينج 1 سم من قماش سادة بلون D. من غير كرانيش ومن غير شراشيب'],
   ['الغسيل','عينة 50 × 50 واختبار غسيل وانكماش وثبات لون قبل الإنتاج (لازم مع الخيوط المتصبغة)']],
- sheet:[['الملاية','بيركال قطن أوف وايت '+OFF+'، عرض 240 سم'],['التطريز','شريط على القلبة بنفس خطوط الكاروه: حزام 12 مم (غرزة فيل/تاتامي) بلون D، وبعده 6 مم فاضي، وخطين ساتان 2.5 مم بلون وسطاني (بينهم 2.5 مم). عرض الشريط كله 25.5 مم. وكل 40 سم شريط رأسي قصير (85 مم) بيعدّي عليه، مرة فوقه ومرة تحته، كأن الخيوط متنسجة في بعض'],
+ sheet:[['الملاية','بيركال قطن أوف وايت '+OFF+'، عرض 240 سم'],['التطريز','شريط واحد نضيف بالعرض كله، من غير شرايط رأسية: حزام 10 مم (فيل/تاتامي) بلون M بتاع الكوفرتة، وبعده 4 مم فاضي، وخطين ساتان 2 مم بلون D (بينهم 2.5 مم). عرض الشريط 20.5 مم'],
   ['المكان','على بعد 60 مم من حرف القلبة، بالعرض كله 2400 مم'],['التنفيذ','تكرار 400 مم = مسافة الرؤوس في الفييا 40، فالشريط بيتعمل في مرة واحدة على 6 رؤوس ويتقابل من غير فواصل'],
-  ['الغرز','حوالي 6,300 غرزة في التكرار، وحوالي 37,500 للملاية (تقريبي، يتأكد من برنامج التطريز)'],
-  ['الخداديات','2 خدادية 75 × 55 أوف وايت، بيبينج 1 سم بلون D. عليها برواز من نفس شريط الملاية على بعد 7 سم من الحرف، والشرايط بتطلع 4 سم بعد كل تقاطع. وفي كل ركن شريط فوق والتاني تحت بالتبادل، والشريط اللي تحت بيتقطع 4 مم من الناحيتين، فيبان كأن الشرايط متنسجة في بعض زي خيوط الكاروه. وجوه البرواز في الركن التحتاني «تيكت» كاروه صغير 9 × 9 سم مطرز بنفس الخطوط، كأنه علامة منسوجة. تتطرز على الفييا 60. حوالي 35,000 غرزة للخدادية (تقريبي)'],
-  ['الخيوط','لونين: D والوسطاني. في حدود 8 إبر']],
+  ['الغرز','حوالي 4,300 غرزة في التكرار، وحوالي 26,000 للملاية (تقريبي، يتأكد من برنامج التطريز)'],
+  ['الخداديات','2 خدادية 75 × 55 أوف وايت، بيبينج 1 سم بلون D. عليها برواز من نفس شريط الملاية على بعد 7 سم من الحرف، والشرايط بتطلع 4 سم بعد كل تقاطع. وفي كل ركن شريط فوق والتاني تحت بالتبادل (الشريط اللي تحت بيتقطع 4 مم)، كأن الشرايط متنسجة في بعض. ومن غير تيكت. تتطرز على الفييا 60، حوالي 24,000 غرزة للخدادية (تقريبي)'],
+  ['الخيوط','لونين: M وD. في حدود 8 إبر']],
  pack:'علبة كرتون بغطا، وحزام من قماش الكاروه نفسه ملفوف حواليها',
- open:['تأكيد المقاس 240 × 260','كثافة السدا واللحمة (فتلة/سم) عشان نحوّل الترتيب لعدد خيوط','الخيوط المتصبغة بالتلات ألوان لكل لون من الخمسة (كروت صباغة)','الأوف وايت: الأرضية M بيج فاتح عشان الكاروه يبان'],
- en_cov:'a YARN-DYED woven cotton CHECK bedspread (plaid) in three colours, 8 cm repeat: a wide 3 cm band in the darkest colour crossing in both directions, thin double pinstripes in the lightest colour, on a mid-tone ground; plain weave ground with the dark band in 2/2 twill, the check is formed by the coloured yarns themselves (woven, not printed)',
- en_edge:'a 2 cm turned hem and a 1 cm piping in the dark colour all around, NO fringe, NO ruffle',
- en_sheet:'an off-white percale flat sheet; across the turn-down, 6 cm from the fold, an embroidered stripe band echoing the check: a 12 mm solid fill stripe in the dark colour, a gap, then two 2.5 mm satin pinstripes in a mid tone, running the full width; every 40 cm a short vertical piece of the same stripe band crosses it, alternately passing over and under, like interlaced woven ribbons',
- en_cush:'two off-white 75x55 cm cushions with a 1 cm piping in the dark colour; an embroidered frame made of the same stripe band, 7 cm in from the edge; the bands extend 4 cm past each crossing and at every corner one band passes over and the other under (a small gap), alternating, like interlaced woven ribbons; inside the frame near the lower corner a small 9 cm embroidered check square like a woven label',
- en_macro:'the crossing of the check: dark twill band over the mid-tone plain-weave ground, thin light pinstripes, every coloured yarn visible',
+ open:['تأكيد المقاس 240 × 260','كثافة السدا واللحمة (فتلة/سم) عشان نحوّل الترتيب لعدد خيوط','الخيوط المتصبغة: M وB وL لكل لون من الخمسة (كروت صباغة)، وB درجة واحدة بس أغمق من M','الإطار السادة 5 سم: على الجنبين اللحمات الملونة هتعدي فيه، فمحتاج نسجة تخبيها أو دبل كلوث (يتأكد من المقاول)','الأوف وايت: الأرضية M بيج فاتح عشان الكاروه يبان'],
+ en_cov:'a YARN-DYED woven cotton CHECK bedspread: a large, calm windowpane plaid with a 20 cm repeat. A 5.6 cm band only ONE shade darker than the ground, woven in 2/2 twill against a hopsack ground, so the check reads mainly through the weave texture; fine double pinstripes in the lightest colour are the crisp detail. Woven, not printed, like a luxury wool-look plaid',
+ en_edge:'a 5 cm plain woven frame in the ground colour inside the edge so the check ends cleanly, then a 2 cm turned hem and a 1 cm piping in the dark colour all around, NO fringe, NO ruffle',
+ en_sheet:'an off-white percale flat sheet; across the turn-down, 6 cm from the fold, ONE clean embroidered stripe band running the full width, with no vertical pieces: a 10 mm fill stripe in the bedspread ground colour, a small gap, then two 2 mm satin pinstripes in the dark colour',
+ en_cush:'two off-white 75x55 cm cushions with a 1 cm piping in the dark colour; an embroidered frame made of the same stripe band, 7 cm in from the edge; the bands extend 4 cm past each crossing and at every corner one band passes over and the other under (a small gap), like interlaced woven ribbons; nothing else on the cushion, no label',
+ en_macro:'the crossing of the large check: the slightly darker 2/2 twill band over the hopsack ground, the fine light double pinstripes, every yarn and both weave structures clearly visible',
  en_pack:'a lidded cardboard box in the set colour, wrapped with a band made of the same check fabric',
- colourLine:c=>`Colours (${c.en}): bedspread check in three yarn colours: ground ${c.M}, wide band ${c.D}, pinstripes ${c.L}; flat sheet and cushions off-white ${OFF}; embroidery: wide stripe ${c.D}, pinstripes ${c.mid}; piping ${c.D}.`},
-{id:'zahr',n:2,name:'زهر بري',en:'Zahr Barri (Wildflowers)',colours:3,
- story:'غيط زهور برية طالع من رجل الكوفرتة لفوق. سيقان طويلة رفيعة، وكل ساق في آخرها زهرة مختلفة، وفوق الكوفرتة هادي. والطقم أوف وايت عليه نفس الزهور مطرزة بنفس الألوان.',
- spec:[['المقاس','240 × 260 سم (يتأكد)'],['الخامة','100% قطن، خيوط متصبغة بتلات ألوان'],
-  ['الرسمة','وحدة 600 × 900 مم فيها 8 سيقان، كل ساق لوحدها بوردة واحدة وورقها. السيقان طويلة وقصيرة بالتبادل (من 19 لـ 65 سم)، عشان الكنار يتملي من تحت بنعومة من غير زحمة. الرؤوس من عيلة واحدة: الشمسية بأحجام مختلفة، وبرعم مقفول'],
-  ['التكرار','بالعرض 600 مم (2400 ÷ 600 = 4). بالطول الزهور في آخر 90 سم من رجل الكوفرتة بس، وطالعة لفوق. باقي الكوفرتة فوق الكنار: زهيرات صغيرة 2 سم من نفس العيلة (8 نقط حوالين مركز) بخيط L بس، نص نقلة 120 × 120 مم (2400 ÷ 120 = 20)، وبينها نقطتين صغيرين. لون واحد، فبتبقى هادية ورقيقة'],
-  ['الألوان','الأرضية M، والسيقان والورق والحبوب L، ورؤوس الزهور D'],
-  ['التركيب','جاكار بتلات لحمات. أو دبل كلوث بلونين (M و L)، واللون التالت D بلحمة زيادة في صف الرؤوس بس (لازم تأكيد من المقاول)'],
+ colourLine:c=>`Colours (${c.en}): bedspread check in three yarn colours: ground ${c.M}, band ${c.B} (only one shade darker than the ground), pinstripes ${c.L}; plain frame ${c.M}; flat sheet and cushions off-white ${OFF}; embroidery: wide stripe ${c.M}, pinstripes ${c.D}; piping ${c.D}.`},
+{id:'zahr',n:2,name:'زهر بري',en:'Zahr Barri (Wildflowers)',colours:2,
+ story:'مرج زهور برية طالع من رجل الكوفرتة، مرسوم برسم نباتي رفيع: بابونج وشمر بري وترنجان وبراعم، وبينهم حشايش. الكنار قطعة واحدة بالعرض كله من غير تكرار، والورد لون في لون بيلمع على النسيج، وفوقه زهيرات منثورة بتخف لحد ما تختفي. والطقم أوف وايت عليه مجموعة صغيرة واحدة مطرزة بلون واحد.',
+ spec:[['المقاس','240 × 260 سم (يتأكد)'],['الخامة','100% قطن، خيوط متصبغة بلونين'],
+  ['الرسمة','كنار واحد بالعرض كله 2400 مم من غير تكرار، ارتفاعه لحد 70 سم: سيقان رفيعة بارتفاعات وميلات مختلفة، كل ساق بوردة واحدة وورقتين رفيعين، وتحت بينها حشايش رفيعة. الورد رسم نباتي رفيع لحد 6 سم: بابونج، وشمر بري (أشعة رفيعة في آخرها نقط)، وترنجان، وبرعم مقفول'],
+  ['الحقل فوق الكنار','زهيرات بابونج صغيرة 1.2 لـ 1.8 سم بخيط L، منثورة من غير شبكة (أقل مسافة 9.5 سم)، أكتر شوية قريب من الكنار وبتخف لحد ما تختفي قبل راس السرير'],
+  ['الألوان','لونين بس: الأرضية M، والسيقان والورق والحشايش والزهيرات L. ورؤوس الورد ساتان بنفس خيط M (لون في لون)، فبتبان باللمعة والملمس مش باللون'],
+  ['التركيب','جاكار (أو دبل كلوث) بلونين M وL، والرؤوس نسجة ساتان من خيط M. الكوفرتة كلها تصميم مكان'],
   ['التشطيب','حاشية سادة 4 سم بنفس لون الأرضية M، من غير أي خط أو برواز على الأطراف التلاتة. من غير كرانيش'],
   ['الغسيل','عينة 50 × 50 واختبار غسيل وثبات لون']],
- sheet:[['الملاية','بيركال قطن أوف وايت '+OFF+'، عرض 240 سم'],['التطريز','4 سيقان صغيرة كل 40 سم على القلبة (لحد 100 مم، طويلة وقصيرة بالتبادل، وردة واحدة لكل ساق): السيقان والورق Run Stitch مزدوج بلون وسطاني، والرؤوس ساتان بلون D'],
-  ['المكان','قاعدة الزهور على بعد 40 مم من حرف القلبة، بالعرض كله'],['التنفيذ','تكرار 400 مم على 6 رؤوس في الفييا 40'],
-  ['الغرز','حوالي 3,500 غرزة في التكرار، وحوالي 21,000 للملاية (تقريبي)'],
-  ['الخداديات','2 خدادية 75 × 55 أوف وايت، فلانش 4 سم. 3 سيقان منفصلة طالعة من الحرف التحتاني قريب من النص (25 و39 و30 سم)، كل ساق بوردتها وورقها، بنفس الرؤوس والألوان. حوالي 7,500 غرزة للخدادية'],
-  ['الخيوط','لونين: الوسطاني وD. في حدود 8 إبر']],
+ sheet:[['الملاية','بيركال قطن أوف وايت '+OFF+'، عرض 240 سم'],['التطريز','مجموعة واحدة في نص القلبة بس: 3 سيقان (لحد 95 مم) بورودها وورقها، وحشايش رفيعة، كلها بلون واحد (الوسطاني). السيقان والحشايش Stem Stitch رفيع، والرؤوس ساتان 2 مم. وباقي القلبة سادة'],
+  ['المكان','قاعدة المجموعة على بعد 40 مم من حرف القلبة، في النص بالظبط'],['التنفيذ','رأس واحد، قطعة واحدة لكل ملاية'],
+  ['الغرز','حوالي 2,500 غرزة للملاية (تقريبي)'],
+  ['الخداديات','2 خدادية 75 × 55 أوف وايت، فلانش 4 سم. مجموعة واحدة مش في النص (ناحية اليمين): 3 سيقان (حوالي 18 و30 و22 سم) بورودها، وحشايش طالعة من الحرف التحتاني، بلون واحد. حوالي 6,000 غرزة للخدادية (تقريبي)'],
+  ['الخيوط','لون واحد: الوسطاني']],
  pack:'علبة بغطا، والزهور مطبوعة طالعة من تحت العلبة، وشريطة قطن',
- open:['تأكيد المقاس 240 × 260','اللون التالت في النسيج: تلات لحمات ولا لحمة زيادة؟','عدد الخطافات (الوحدة 600 مم عرض)','الأوف وايت: الأرضية M بيج فاتح عشان الزهور تبان'],
- en_cov:'a woven cotton JACQUARD bedspread whose foot end is a soft, evenly flowing border of slender wildflowers rising from the bottom edge: single stems, each carrying ONE flower and its own two or three slender leaves (never several flowers on one stem); tall and short stems alternate (about 20 to 65 cm) so the lower part of the border is gently filled and the tops form a soft wave; the heads are one harmonious family: sun flowers of different sizes with small round petals around a centre of concentric rings, and a few closed buds; stems and leaves in the light yarn, heads in the dark yarn, on a mid-tone ground; calm, refined spacing, above the border the rest of the bedspread has a calm, delicate all-over pattern: tiny 2 cm florets (eight dots around a small ring, same flower family) woven only in the light yarn, in a sparse half-drop 12 cm grid with two tiny dots between them, very quiet and refined',
+ open:['تأكيد المقاس 240 × 260','الكنار والحقل من غير تكرار بالعرض: محتاج جاكار يغطي الـ2400 مم كلها (عدد الخطافات)، ولو مش متاح نعمل الرسمة مرآة على 1200 مم','الرؤوس ساتان بنفس خيط M: نتأكد في العينة إنها بتبان كفاية','الأوف وايت: الأرضية M بيج فاتح عشان السيقان تبان'],
+ en_cov:'a woven cotton JACQUARD bedspread in only two yarn colours. Its foot end is ONE continuous, non-repeating meadow border across the full width, up to 70 cm high: slender single stems of varied heights and gentle curves, each carrying ONE small, finely drawn botanical flower (chamomile with fine slender petals, a wild-carrot umbel made of fine rays tipped with tiny dot clusters, a cornflower with slim fringed rays, and closed buds), none wider than 6 cm, two slender leaves per stem and fine grasses low between the stems. Stems, leaves and grasses are woven in the light yarn; the flower heads are TONE-ON-TONE satin in the ground yarn, so they read by sheen and texture, not by colour. Above the border a sparse, irregular scatter of tiny 1.5 cm chamomile florets in the light yarn, a little denser near the border and fading out completely toward the head of the bed. Botanical, airy and refined, never cartoonish',
  en_edge:'a plain 4 cm hem in exactly the same ground colour, the stems simply start just above the hem; absolutely NO white or light line, NO frame, NO border stripe along the bottom or the two side edges, NO ruffle, NO fringe',
- en_sheet:'an off-white percale flat sheet; along the turn-down, small single wildflower stems (up to 10 cm, tall and short alternating, one flower per stem) across the full width, fine stems and leaves in a mid tone, small satin flower heads in the dark colour',
- en_cush:'two off-white 75x55 cm cushions with a 4 cm flat flange; three separate slender stems rising from the bottom edge near the centre of each cushion, each with one flower and its leaves, different heights, same flower family and colours, lots of empty space',
- en_macro:'one flower head woven in the dark yarn and the light stem and leaves floating over the mid-tone ground, the jacquard yarns clearly visible',
+ en_sheet:'an off-white percale flat sheet; at the exact centre of the turn-down ONE small embroidered cluster of three slender wildflower stems (up to 10 cm) with fine grasses, all in ONE mid-tone thread, fine stem stitch and tiny satin heads; the rest of the turn-down is plain',
+ en_cush:'two off-white 75x55 cm cushions with a 4 cm flat flange; ONE small cluster of three slender wildflower stems with fine grasses rising from the bottom edge, placed off-centre toward the right, embroidered in one mid tone only, fine stem stitch and small satin heads, lots of empty space',
+ en_macro:'a small chamomile head woven as tone-on-tone satin in the ground yarn beside a fine light stem and slender leaves floating over the mid-tone ground, the jacquard yarns and the satin sheen clearly visible',
  en_pack:'a lidded box with wildflowers printed growing up from its bottom edge, tied with a cotton ribbon',
- colourLine:c=>`Colours (${c.en}): bedspread ground ${c.M}, stems, leaves and seed dots ${c.L}, flower heads ${c.D}; flat sheet and cushions off-white ${OFF}; embroidery: stems and leaves ${c.mid}, flower heads ${c.D}.`}
+ colourLine:c=>`Colours (${c.en}): bedspread in two yarns: ground ${c.M} (the flower heads are the same ${c.M} yarn in satin), stems, leaves, grasses and tiny florets ${c.L}; flat sheet and cushions off-white ${OFF}; all embroidery in one thread ${c.mid}.`}
 ];
 
 // =================== الرسومات ===================
-const DEFS=`<defs>${weaveTex('tx','#000')}</defs>`;
+const DEFS=`<defs>${weaveTex('tx','#000')}<pattern id="tw" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4L4 0M-1 1L1 -1M3 5L5 3" stroke="#000" stroke-opacity=".13" stroke-width="1"/></pattern></defs>`;
 // 01: عينة النسيج
-const swatch01=(m,c)=>m.id==='karoh'?svgDoc(400,400,DEFS+karCheck(c,400,400)) // 40 × 40 سم
- :svgDoc(800,1200,DEFS+`<rect width="800" height="1200" fill="${c.M}"/>`+zField(800,1200,c.L)+zFoot(c,800,1200)+`<rect width="800" height="1200" fill="url(#tx)"/>`); // رجل الكوفرتة 80 × 120 سم (الكنار + الشغل اللي فوقه)
-function zFoot(c,W,H){ // آخر H مم من رجل الكوفرتة: حاشية سادة 45 بلون الأرضية (من غير خط) + زهور 900 (بيتقص من فوق)
- const hem=40,line=5,base=H-hem-line-6;let s=`<rect x="0" y="${base-900}" width="${W}" height="${900+6}" fill="${c.M}"/>`+zField(W,base-760,c.L);
- for(let x=0;x<W;x+=ZW)s+=zUnit(c,x,base-900,900,c.L,c.D);s+=`<rect x="0" y="${H-hem-line}" width="${W}" height="${hem+line}" fill="${c.M}"/>`;return s}
+const swatch01=(m,c)=>m.id==='karoh'?svgDoc(600,600,DEFS+karCheck(c,600,600)+`<rect x="0" y="0" width="60" height="600" fill="${c.M}"/><rect x="0" y="540" width="600" height="60" fill="${c.M}"/><rect x="0" y="0" width="60" height="600" fill="url(#tx)"/><rect x="60" y="540" width="540" height="60" fill="url(#tx)"/><rect x="0" y="0" width="10" height="600" fill="${c.D}"/><rect x="0" y="590" width="600" height="10" fill="${c.D}"/>`) // ركن الكوفرتة 60 × 60 سم: الكاروه + الإطار السادة 5 سم + البيبينج
+ :svgDoc(800,1200,DEFS+`<g transform="translate(0 -1400)">${zDraw(c)}</g><rect width="800" height="1200" fill="url(#tx)"/>`); // رجل الكوفرتة 80 × 120 سم (الكنار + الحقل اللي فوقه)
 // 02: السرير من فوق (240 × 260، بمقياس 1 بكسل = 5 مم)
 function bed02(m,c){const W=480,Hc=520;let cov;
- if(m.id==='karoh')cov=`<g transform="scale(.2)">${karCheck(c,2400,2600,{tex:false})}</g><rect width="${W}" height="${Hc}" fill="none" stroke="${c.D}" stroke-width="3"/>`;
- else cov=`<g transform="scale(.2)"><rect width="2400" height="2600" fill="${c.M}"/>${zField(2400,1650,c.L)}${zFoot(c,2400,2600).replace(/<rect x="0" y="[^"]*" width="2400" height="906" fill="[^"]*"\/>/,'')}</g>`;
- const sheet=m.id==='karoh'?`<rect y="0" width="${W}" height="70" fill="${OFF}"/><g transform="translate(0 12) scale(.2)">${karBand(c,2400,0)}</g>`:`<rect y="0" width="${W}" height="70" fill="${OFF}"/><g transform="translate(0 8) scale(.2)">${[0,400,800,1200,1600,2000].map(x=>zSheetUnit(c,x,0)).join('')}</g>`;
+ if(m.id==='karoh')cov=`<g transform="scale(.2)">${karCheck(c,2400,2600,{tex:false})}<rect x="25" y="25" width="2350" height="2550" fill="none" stroke="${c.M}" stroke-width="50"/></g><rect width="${W}" height="${Hc}" fill="none" stroke="${c.D}" stroke-width="3"/>`;
+ else cov=`<g transform="scale(.2)">${zDraw(c)}</g>`;
+ const sheet=m.id==='karoh'?`<rect y="0" width="${W}" height="70" fill="${OFF}"/><g transform="translate(0 12) scale(.2)">${karBand(c,2400,0)}</g>`:`<rect y="0" width="${W}" height="70" fill="${OFF}"/><g transform="translate(0 8) scale(.2)">${zSheet(c,1200,0)}</g>`;
  const cush=x=>`<g transform="translate(${x} -88) scale(.2)"><rect width="750" height="550" rx="${m.id==='zahr'?0:14}" fill="${OFF}" stroke="${m.id==='karoh'?c.D:'#0002'}" stroke-width="${m.id==='karoh'?16:4}"/>${m.id==='karoh'?karCorner(c):`<rect x="40" y="40" width="670" height="470" fill="none" stroke="#0001" stroke-width="3"/>`+zCush(c)}</g>`;
  return svgDoc(W+40,Hc+150,`<rect width="${W+40}" height="${Hc+150}" fill="#efe9df"/><g transform="translate(20 120)"><rect x="-6" y="-110" width="${W+12}" height="60" rx="6" fill="#c9bba6"/>${cov}${sheet}<rect y="70" width="${W}" height="4" fill="#0001"/>${cush(70)}${cush(260)}</g>`)}
 // 03: الخدادية على الملاية
-function cush03(m,c){return svgDoc(900,760,`<rect width="900" height="760" fill="#efe9df"/><g transform="translate(40 40)"><rect x="0" y="560" width="820" height="160" fill="${OFF}"/>${m.id==='karoh'?`<g transform="translate(0 620)">${karBand(c,820,0)}</g>`:`<g transform="translate(0 590)">${zSheetUnit(c,0,0)+zSheetUnit(c,400,0)}</g>`}
+function cush03(m,c){return svgDoc(900,760,`<rect width="900" height="760" fill="#efe9df"/><g transform="translate(40 40)"><rect x="0" y="560" width="820" height="160" fill="${OFF}"/>${m.id==='karoh'?`<g transform="translate(0 620)">${karBand(c,820,0)}</g>`:`<g transform="translate(0 590)">${zSheet(c,410,0)}</g>`}
  <g transform="translate(35 0)"><rect width="750" height="550" rx="${m.id==='karoh'?14:0}" fill="${OFF}" stroke="${m.id==='karoh'?c.D:'#0002'}" stroke-width="${m.id==='karoh'?16:4}"/>${m.id==='karoh'?karCorner(c):`<rect x="40" y="40" width="670" height="470" fill="none" stroke="#0002" stroke-width="3" stroke-dasharray="10 8"/>`+zCush(c)}</g></g>`)}
 // 04: الملاية لوحدها (قلبة 120 سم من العرض)
-function sheet04(m,c){return svgDoc(1200,420,`<rect width="1200" height="420" fill="${OFF}"/><rect y="0" width="1200" height="12" fill="#0001"/>${m.id==='karoh'?`<g transform="translate(0 60)">${karBand(c,1200,0)}</g>`:`<g transform="translate(0 40)">${zSheetUnit(c,0,0)+zSheetUnit(c,400,0)+zSheetUnit(c,800,0)}</g>`}<rect y="300" width="1200" height="120" fill="#f1ece4"/>`)}
+function sheet04(m,c){return svgDoc(1200,420,`<rect width="1200" height="420" fill="${OFF}"/><rect y="0" width="1200" height="12" fill="#0001"/>${m.id==='karoh'?`<g transform="translate(0 60)">${karBand(c,1200,0)}</g>`:`<g transform="translate(0 40)">${zSheet(c,600,0)}</g>`}<rect y="300" width="1200" height="120" fill="#f1ece4"/>`)}
 
 // =================== ملفات الإنتاج (أسود ورمادي، بالمم) ===================
 function production(m){const P={};const lbl=(x,y,t,s=12)=>`<text x="${x}" y="${y}" font-size="${s}" font-family="sans-serif" fill="#c00">${esc(t)}</text>`;
  if(m.id==='karoh'){
-  let u='',p=0;for(const [k,w] of KAR_SEQ){u+=`<rect x="${p}" y="0" width="${w}" height="80" fill="${k==='D'?'#000':k==='L'?'#fff':'#bbb'}" stroke="#000" stroke-width=".2"/>`+lbl(p+1,92+(w<6?(p%3)*8:0),`${k} ${w}`,4);p+=w}
-  P['coverlet-check-80mm.svg']=svgDoc(80,110,u+lbl(0,108,'ترتيب الألوان في 80 مم – نفسه في السدا واللحمة',4),true);
-  const g={L:'#fff',M:'#bbb',D:'#000'};P['coverlet-layout-240x260.svg']=svgDoc(2400,2600,karCheck(g,2400,2600,{tex:false})+`<rect x="10" y="10" width="2380" height="2580" fill="none" stroke="#c00" stroke-width="4" stroke-dasharray="20 10"/>`+lbl(30,60,'حاشية 20 مم + بيبينج 10 مم بلون D – المقاس 2400 × 2600',40),true);
-  P['sheet-band-400mm-repeat.svg']=svgDoc(400,60,`<g transform="translate(0 10)">${karBand(null,400,0,true)}</g>`+lbl(2,56,'شريط 25.5 مم: فيل 12 (D) + فاضي 6 + ساتان 2.5 + 2.5 + ساتان 2.5 (وسطاني) – وفي النص شريط رأسي 85 مم معدّي فوقه',5),true);
+  let u='',p=0;for(const [k,w] of KAR_SEQ){u+=`<rect x="${p}" y="0" width="${w}" height="200" fill="${k==='B'?'#777':k==='L'?'#fff':'#bbb'}" stroke="#000" stroke-width=".3"/>`+lbl(p+1,214+(w<8?(p%3)*9:0),`${k} ${w}`,7);p+=w}
+  P['coverlet-check-200mm.svg']=svgDoc(200,250,u+lbl(0,246,'ترتيب الألوان في 200 مم – نفسه في السدا واللحمة – B تويل 2/2، والباقي هوبساك',7),true);
+  const g={L:'#fff',M:'#bbb',B:'#777',D:'#000'};P['coverlet-layout-240x260.svg']=svgDoc(2400,2600,karCheck(g,2400,2600,{tex:false})+`<rect x="25" y="25" width="2350" height="2550" fill="none" stroke="#bbb" stroke-width="50"/><rect x="10" y="10" width="2380" height="2580" fill="none" stroke="#c00" stroke-width="4" stroke-dasharray="20 10"/>`+lbl(80,120,'إطار سادة 50 مم (M) + حاشية 20 مم + بيبينج 10 مم بلون D – المقاس 2400 × 2600',40),true);
+  P['sheet-band-400mm-repeat.svg']=svgDoc(400,60,`<g transform="translate(0 10)">${karBand(null,400,0,true)}</g>`+lbl(2,56,'شريط 20.5 مم: فيل 10 (M، أسود هنا) + فاضي 4 + ساتان 2 + 2.5 + ساتان 2 (D، رمادي هنا) – من غير شرايط رأسية',5),true);
   P['sheet-band-full-2400mm.svg']=svgDoc(2400,120,`<rect width="2400" height="120" fill="none" stroke="#999"/><g transform="translate(0 60)">${karBand(null,2400,0,true)}</g>`+lbl(4,30,'حرف القلبة ↑ – الشريط يبدأ على بعد 60 مم',14),true);
-  P['cushion-placement-750x550.svg']=svgDoc(750,550,`<rect width="750" height="550" fill="none" stroke="#000" stroke-width="2"/>${karCorner(null,true)}`+lbl(10,30,'خدادية 750 × 550 – بيبينج 10 مم D – برواز شرائط على 70 مم من الحرف، متشابك فوق/تحت في الأركان – فييا 60',14),true);
+  P['cushion-placement-750x550.svg']=svgDoc(750,550,`<rect width="750" height="550" fill="none" stroke="#000" stroke-width="2"/>${karCorner(null,true)}`+lbl(10,30,'خدادية 750 × 550 – بيبينج 10 مم D – برواز شرائط على 70 مم من الحرف، متشابك فوق/تحت في الأركان، من غير تيكت – فييا 60',14),true);
  }else{
   const g={L:'#fff',M:'#bbb',D:'#000'};
-  P['coverlet-foot-unit-600x900.svg']=svgDoc(600,960,`<rect width="600" height="900" fill="#bbb"/>${zUnit(g,0,0,900,'#fff','#000')}`+lbl(4,930,'وحدة 600 × 900 مم: رمادي = أرضية M، أبيض = L (سيقان وورق)، أسود = D (رؤوس)',9),true);
-  P['coverlet-layout-240x260.svg']=svgDoc(2400,2600,`<rect width="2400" height="2600" fill="#bbb"/>${zField(2400,1650,'#fff')}${zFoot(g,2400,2600).replace(/fill="#bbb" opacity="0"/,'')}`+lbl(30,60,'الزهور في آخر 900 مم من رجل الكوفرتة، والحاشية 40 مم + خط 5 مم L',40),true);
-  P['sheet-band-400mm-repeat.svg']=svgDoc(400,130,`<g transform="translate(0 10)">${zSheetUnit(null,0,0,true)}</g><line x1="0" y1="110" x2="400" y2="110" stroke="#c00" stroke-dasharray="4 3"/>`+lbl(2,126,'رمادي = سيقان وورق (وسطاني، Run مزدوج) – أسود = رؤوس (D، ساتان)',7),true);
-  P['sheet-band-full-2400mm.svg']=svgDoc(2400,180,`<rect width="2400" height="180" fill="none" stroke="#999"/><g transform="translate(0 0)">${[0,400,800,1200,1600,2000].map(x=>zSheetUnit(null,x,0,true)).join('')}</g>`+lbl(4,170,'قاعدة الزهور على بعد 40 مم من حرف القلبة (الحرف تحت)',14),true);
-  P['cushion-placement-750x550.svg']=svgDoc(750,550,`<rect width="750" height="550" fill="none" stroke="#000" stroke-width="2"/><rect x="40" y="40" width="670" height="470" fill="none" stroke="#999" stroke-dasharray="8 6"/>${zCush(null,true)}`+lbl(10,30,'خدادية 750 × 550 – فلانش 40 مم – 3 سيقان من الحرف التحتاني',14),true);
+  P['coverlet-foot-panel-2400x1100.svg']=svgDoc(2400,1160,`<g transform="translate(0 -1500)">${zDraw(null,true)}</g>`+lbl(20,1145,'الكنار كله 2400 مم من غير تكرار: رمادي = أرضية M، أبيض = L (سيقان وورق وحشايش وزهيرات)، رمادي غامق = رؤوس ساتان بخيط M',30),true);
+  P['coverlet-layout-240x260.svg']=svgDoc(2400,2600,zDraw(null,true)+lbl(30,60,'الكوفرتة كلها تصميم مكان من غير تكرار بالعرض – الكنار لحد 700 مم – الحقل بيخف لفوق – حاشية 45 مم سادة',40),true);
+  P['sheet-centre-cluster.svg']=svgDoc(220,130,`<g transform="translate(-490 0)">${zSheet(null,600,0,true)}</g><line x1="0" y1="100" x2="220" y2="100" stroke="#c00" stroke-dasharray="4 3"/>`+lbl(2,122,'مجموعة واحدة في نص القلبة – لون واحد (الوسطاني) – الخط الأحمر على 40 مم من حرف القلبة',6),true);
+  P['cushion-placement-750x550.svg']=svgDoc(750,550,`<rect width="750" height="550" fill="none" stroke="#000" stroke-width="2"/><rect x="40" y="40" width="670" height="470" fill="none" stroke="#999" stroke-dasharray="8 6"/>${zCush(null,true)}`+lbl(10,30,'خدادية 750 × 550 – فلانش 40 مم – مجموعة واحدة ناحية اليمين، لون واحد',14),true);
  }return P}
 
 // =================== البرومبتات ===================

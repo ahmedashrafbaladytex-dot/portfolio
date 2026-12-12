@@ -1,2 +1,2 @@
 // ألوان الموديلين لسكريبت التوليد (من غير ما يشغّل البناء)
-module.exports={CW:{OW:{M:'#E4DCCD'},CF:{M:'#A78C74'},GR:{M:'#A2A3A0'},MV:{M:'#857680'},KS:{M:'#D6C2B2'}}};
+module.exports={CW:{OW:{M:'#E4DCCD'},CF:{M:'#A78C74'},GR:{M:'#A39E96'},MV:{M:'#A8969A'},KS:{M:'#D6C2B2'}}};
