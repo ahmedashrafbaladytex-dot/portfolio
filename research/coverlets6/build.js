@@ -23,6 +23,18 @@ const bird=(x,y,s,f)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="${f
 const jas=(x,y,r,f,cc)=>{let s='';for(let i=0;i<5;i++){const a=i*72;s+=`<ellipse transform="rotate(${a} ${x} ${y})" cx="${x}" cy="${y-r*.6}" rx="${r*.26}" ry="${r*.6}" fill="${f}"/>`}return s+`<circle cx="${x}" cy="${y}" r="${r*.18}" fill="${cc}"/>`};
 const vine=(len,f,cc,lc)=>{let s=`<path d="M0 0${Array.from({length:Math.ceil(len/80)},(_,i)=>`C${i*80+20} -16 ${i*80+60} 16 ${i*80+80} 0`).join('').replace(/C/g,' C')}" fill="none" stroke="${f}" stroke-width="3"/>`;
  for(let x=0;x<len;x+=80){const up=(x/80)%2?1:-1;s+=lf(x+30,0,22,up*-55,lc)+lf(x+52,0,18,up*-125,lc)+`<path d="M${x+40} 0q6 ${up*-10} 2 ${up*-20}" stroke="${f}" stroke-width="2" fill="none"/>`+jas(x+42,up*-24,10,f,cc)+lf(x+8,0,16,up*60,lc)+`<path d="M${x+14} 0q-4 ${up*10} 0 ${up*18}" stroke="${f}" stroke-width="2" fill="none"/>`+jas(x+14,up*22,7,f,cc)+`<circle cx="${x+64}" cy="${up*10}" r="3" fill="${f}"/><circle cx="${x+70}" cy="${up*14}" r="2.4" fill="${f}"/>`}return s};
+
+// زهور برية: سيقان طويلة من تحت لفوق، ورؤوس مختلفة
+const head=(t,x,y,k,hc,sc,bg)=>{if(t===0){let g='';for(let i=0;i<12;i++){const a=i*30*Math.PI/180;g+=`<path d="M${x} ${y}L${x+Math.sin(a)*14*k} ${y-Math.cos(a)*14*k}" stroke="${sc}" stroke-width="${1.2*k}"/><circle cx="${x+Math.sin(a)*15*k}" cy="${y-Math.cos(a)*15*k}" r="${3*k}" fill="${hc}"/>`}return g+`<circle cx="${x}" cy="${y}" r="${4*k}" fill="${hc}"/>`}
+ if(t===1)return `<path d="M${x} ${y+4*k}C${x-12*k} ${y} ${x-10*k} ${y-16*k} ${x-6*k} ${y-20*k}L${x-2*k} ${y-12*k}L${x} ${y-22*k}L${x+2*k} ${y-12*k}L${x+6*k} ${y-20*k}C${x+10*k} ${y-16*k} ${x+12*k} ${y} ${x} ${y+4*k}Z" fill="${hc}"/>`;
+ if(t===2){let g='';for(let i=0;i<8;i++){const a=i*45;g+=`<ellipse transform="rotate(${a} ${x} ${y})" cx="${x}" cy="${y-8*k}" rx="${3*k}" ry="${7*k}" fill="${hc}"/>`}return g+`<circle cx="${x}" cy="${y}" r="${3.5*k}" fill="${sc}"/>`}
+ let g='';for(let i=0;i<5;i++)g+=`<ellipse cx="${x+(i%2?4:-4)*k}" cy="${y-i*7*k}" rx="${3.4*k}" ry="${4.2*k}" fill="${hc}"/>`;return g};
+const stem=(x,base,h,bend,t,k,sc,hc,bg)=>{const tx=x+bend,ty=base-h;let s=`<path d="M${x} ${base}C${x} ${base-h*.4} ${tx-bend*.2} ${ty+h*.3} ${tx} ${ty}" fill="none" stroke="${sc}" stroke-width="${2*k}"/>`;
+ const ly=base-h*.35,lx=x+bend*.15;s+=lf(lx,ly,26*k,bend>0?-70:-110,sc)+lf(x+bend*.3,base-h*.55,20*k,bend>0?-30:-150,sc);return s+head(t,tx,ty,k,hc,sc,bg)};
+const meadow=(c,w,h,k,sc,hc,bg,full)=>{let s=full?`<rect width="${w}" height="${h}" fill="${bg}"/>`:'';if(full){for(let y=10;y<h*.32;y+=16)for(let x=8+(y/16%2)*8;x<w;x+=16)s+=`<circle cx="${x}" cy="${y}" r="1.6" fill="${sc}" opacity=".8"/>`;s+=`<rect y="${h-14}" width="${w}" height="3" fill="${sc}"/>`}
+ const base=full?h-16:h-4;const S=[[18,.62,10,0],[46,.78,-8,1],[70,.55,14,2],[98,.86,6,3],[122,.66,-12,0],[150,.5,8,1],[176,.8,-6,2],[200,.6,12,3],[228,.72,-10,0],[256,.84,6,1],[280,.56,-8,2],[306,.7,10,3],[332,.82,-6,0],[358,.6,8,1],[382,.74,-10,2]];
+ for(const [x,f,b,t] of S)s+=stem(x*w/400,base,f*(full?h*.66:h*.9)/(full?1:1),b*k,t,k,sc,hc,bg);return s};
+const meadowFew=(c)=>stem(70,158,110,10,0,1.1,c.M,c.D,OFF)+stem(110,158,128,-6,1,1.1,c.M,c.D,OFF)+stem(150,158,96,12,2,1.1,c.M,c.D,OFF);
 const pat=(id,w,h,body,bg)=>`<pattern id="${id}" width="${w}" height="${h}" patternUnits="userSpaceOnUse">${bg?`<rect width="${w}" height="${h}" fill="${bg}"/>`:''}${body}</pattern>`;
 const weave=(id,col)=>pat(id,4,4,`<rect width="2" height="2" fill="${col}" opacity=".18"/><rect x="2" y="2" width="2" height="2" fill="${col}" opacity=".18"/>`);
 
@@ -106,22 +118,20 @@ const D=[
  tile:(c)=>{let s=`<rect width="400" height="400" fill="${c.D}"/>`;for(let y=0;y<400;y+=100)for(let x=0;x<400;x+=100){s+=`<path d="M${x+50} ${y+30}V${y+70}M${x+30} ${y+50}H${x+70}" stroke="${c.L}" stroke-width="5" stroke-linecap="round"/>`;for(let k=0;k<4;k++)s+=`<path d="M${x+5+k*24} ${y+2}h12M${x+5+k*24} ${y+98}h12" stroke="${c.L}" stroke-width="3" stroke-linecap="round" opacity=".85"/>`}return s},
  sheetSVG:(c)=>`<rect width="400" height="130" fill="${c.M}"/>`,
  cushSVG:(c)=>{let s='';for(let y=20;y<160;y+=34)for(let x=20;x<220;x+=34)s+=`<path d="M${x} ${y-8}V${y+8}M${x-8} ${y}H${x+8}" stroke="${c.D}" stroke-width="2" stroke-dasharray="4 3"/>`;return s}},
-{id:'kenar',name:'كنار الياسمين',colours:2,world:'كوفرتات المفارش الكلاسيك بكنار، بروح الياسمين البلدي على الأسوار',
- spirit:'الكنار هو البطل: فرع ياسمين طويل ماشي داير ما يدور حوالين الكوفرتة، والنص هادي. ورد من غير ما يبقى نقشة مالية الكوفرتة كلها.',
- constr:'دبل كلوث جاكار بلونين: الفرع والورد بخيط L على أرضية M. النص حبوب صغيرة منسوجة بلون L عشان يبان نسيج مش سادة. الكنار عرضه 30 سم في الأربع جهات، وأركانه مقفولة بزاوية مشطوفة.',
- rep:'الكنار تكراره 40 سم بالطول (2400 ÷ 400 = 6). النص حبوب كل 2 سم. وده تصميم مكان ثابت (placement) على عرض الكوفرتة كله',
- finish:'حاشية سادة 3 سم، وقبلها خطين منسوجين بلون الفرع بيقفلوا الكنار',
- setType:'ملاية أوف وايت + خداديات أوف وايت، الاتنين مطرزين بنفس الفرع',
- sheet:'ملاية أوف وايت، وعلى القلبة نفس فرع الياسمين متصل بالعرض كله، بلونين (الورد بلون غامق والورق بلون أفتح)',
- cush:'أوف وايت، وفرع ياسمين طويل ماشي على الحرف التحتاني ويطلع على الجنب لحد نص الخدادية',
- pack:'علبة بغطا عليها رسمة فرع الياسمين ملفوف حوالين العلبة، وجواها كارت معطر بريحة الياسمين',
- prod:'الكنار في الأربع جهات محتاج جاكار على العرض كله من غير تكرار في العرض. لازم نعرف من المقاول عدد الخطافات وعرض النول. ولو صعب، يبقى الكنار على الرأس والرجلين بس والجنبين خطين.',
- cap:'ركن الكوفرتة (حوالي 80 × 80 سم)، لون كافيه',
- tile:(c)=>{let s=`<rect width="400" height="400" fill="${c.M}"/>`;for(let y=170;y<400;y+=14)for(let x=170;x<400;x+=14)s+=`<circle cx="${x}" cy="${y}" r="1.8" fill="${c.L}" opacity=".9"/>`;
-  s+=`<path d="M14 14H400M14 14V400M22 22H400M22 22V400M150 150H400M150 150V400M142 142H400M142 142V400" stroke="${c.L}" stroke-width="2.5" fill="none"/><path d="M22 22L142 142" stroke="${c.L}" stroke-width="2" stroke-dasharray="5 5"/>`;
-  s+=`<g transform="translate(112 82) scale(1.45)">${vine(210,c.L,c.M,c.L)}</g><g transform="translate(82 112) rotate(90) scale(1.45)">${vine(210,c.L,c.M,c.L)}</g>`+jas(60,60,22,c.L,c.M)+lf(76,44,26,-30,c.L)+lf(44,76,26,120,c.L);return s},
- sheetSVG:(c)=>`<rect width="400" height="130" fill="${OFF}"/><g transform="translate(0 66)">${vine(400,c.D,OFF,c.M)}</g>`,
- cushSVG:(c)=>`<g transform="translate(20 130)">${vine(160,c.D,OFF,c.M)}</g><g transform="translate(192 120) rotate(-90)">${vine(80,c.D,OFF,c.M)}</g>`}
+{id:'zahr',name:'زهر بري',colours:3,world:'زهور برية طويلة طالعة من تحت لفوق، زي المرجع اللي بعته أحمد (فروع طالعة من الكنار)',
+ spirit:'غيط زهور برية طالع من رجل الكوفرتة لفوق: سيقان طويلة رفيعة، وكل ساق في آخرها زهرة مختلفة (كورة، أو برعم توليب، أو وردة صغيرة). وفوق الكوفرتة هادي.',
+ constr:'جاكار بتلات ألوان: الأرضية M، والسيقان والورق بخيط L، ورؤوس الزهور بخيط D. ممكن دبل كلوث بلونين، واللون التالت يتعمل بلحمة زيادة في الرؤوس بس.',
+ rep:'بالعرض تكرار 40 سم (2400 ÷ 400 = 6)، يعني نفس المجموعة بتتكرر 6 مرات. بالطول الزهور في أول 90 سم من رجل الكوفرتة وطالعة لفوق، والباقي أرضية فيها حبوب صغيرة',
+ finish:'حاشية سادة 4 سم، وقبلها خط منسوج رفيع بلون السيقان كأنه الأرض اللي الزهور طالعة منها',
+ setType:'ملاية أوف وايت + خداديات أوف وايت، الاتنين مطرزين بنفس الزهور',
+ sheet:'ملاية أوف وايت، وعلى القلبة صف زهور صغيرة طالعة من حرف الملاية، طولها حوالي 10 سم، بتلات ألوان خيط',
+ cush:'أوف وايت، و3 سيقان طويلة طالعة من الحرف التحتاني لحد تلتين الخدادية، زي المرجع',
+ pack:'علبة بغطا، وعليها الزهور طالعة من تحت العلبة، وشريطة قطن',
+ prod:'الزهور تصميم مكان ثابت في رجل الكوفرتة بس بيتكرر بالعرض، وده مقبول على الجاكار من غير ما نحتاج العرض كله. التطريز سيقان خطوط ورؤوس صغيرة، والتلات ألوان في حدود 8 إبر. اللون التالت في النسيج محتاج تأكيد من المقاول.',
+ cap:'رجل الكوفرتة (حوالي 80 × 80 سم من تحت)، لون كافيه',
+ tile:(c)=>meadow(c,400,400,1,c.L,c.D,c.M,true),
+ sheetSVG:(c)=>`<rect width="400" height="130" fill="${OFF}"/>`+meadow(c,400,130,.42,c.M,c.D,OFF,false),
+ cushSVG:(c)=>meadowFew(c)}
 ];
 
 // ---------- رسم ----------
