@@ -22,14 +22,17 @@ if(!arg('all')&&!arg('model')&&!arg('list')){console.error('حدد --model أو 
 if(arg('list')){for(const j of sel)console.log(j.model,j.colour,j.shot,j.title,j.refs.join(' + '));console.log(sel.length,'صورة');process.exit(0)}
 
 async function one(j){
- const out=`${DIR}renders-${TIER}/${j.model}/${j.colour}/shot-${j.shot}.png`;
+ const out=`${DIR}renders-${TIER}${arg('twotone')?'-twotone':''}/${j.model}/${j.colour}/shot-${j.shot}.png`;
  if(fs.existsSync(out)&&!arg('force')){console.log('موجودة',out);return}
  fs.mkdirSync(path.dirname(out),{recursive:true});
  // لو فيه صورة ماكرو واقعية للنسيج (لقطة 3) بتترفع أول صورة كمرجع للقماش نفسه، عشان الكوفرتة ما تطلعش شبه بطانية.
  const macro=['renders-final','renders-draft'].map(f=>`${DIR}${f}/${j.model}/${j.colour}/shot-3.png`).find(f=>fs.existsSync(f));
- const useMacro=j.shot!==3&&j.shot!==5&&macro&&!arg('no-macro');
+ const useMacro=j.shot!==3&&j.shot!==5&&macro&&!arg('no-macro')&&!arg('twotone');
  const prompt=useMacro?j.prompt+'\n\nFABRIC REFERENCE: the FIRST attached image is a real close-up photograph of the actual bedspread cloth. The bedspread in this image must be exactly that woven fabric: the same thin, crisp, flat woven structure, sheen and relief, seen from further away. The other attached images are only for layout, pattern scale and colours.':j.prompt;
- const fd=new FormData();fd.append('model',MODEL);fd.append('prompt',prompt);fd.append('size',process.env.IMAGE_SIZE||(TIER==='final'?j.size.split('x').map(n=>n*2).join('x'):j.size));fd.append('quality',QUALITY);fd.append('n','1');
+ // --twotone: النقشة بخيط أوف وايت على أرضية بلون الطقم (زي صورة Kizza) عشان ملامح النسيج تبان من بعيد.
+ const CW=require('./build.js').CW;const c=CW[j.colour];
+ const tt=arg('twotone')?`\n\nTWO-TONE WOVEN LOOK (overrides tone-on-tone): the bedspread ground is ${c.M} and the woven motif is in off-white #F8F5EF yarn, so the pattern reads strongly from across the room, like a real premium Turkish woven cotton bedspread in a catalogue photo. Coarse, clearly visible cotton yarns, a slightly rustic textured weave, real relief where the motif yarn floats over the ground, the cloth structure readable in every part of the image. Product-catalogue lighting, sharp focus on the bedspread.`:'';
+ const fd=new FormData();fd.append('model',MODEL);fd.append('prompt',prompt+tt);fd.append('size',process.env.IMAGE_SIZE||(TIER==='final'?j.size.split('x').map(n=>n*2).join('x'):j.size));fd.append('quality',QUALITY);fd.append('n','1');
  if(useMacro)fd.append('image[]',new Blob([fs.readFileSync(macro)],{type:'image/png'}),'fabric-closeup.png');
  for(const r of j.refs)fd.append('image[]',new Blob([fs.readFileSync(ROOT+r)],{type:'image/png'}),path.basename(r));
  for(let t=1;t<=3;t++){
