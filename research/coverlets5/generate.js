@@ -29,7 +29,7 @@ async function one(j){
  const macro=['renders-final','renders-draft'].map(f=>`${DIR}${f}/${j.model}/${j.colour}/shot-3.png`).find(f=>fs.existsSync(f));
  const useMacro=j.shot!==3&&j.shot!==5&&macro&&!arg('no-macro');
  const prompt=useMacro?j.prompt+'\n\nFABRIC REFERENCE: the FIRST attached image is a real close-up photograph of the actual bedspread cloth. The bedspread in this image must be exactly that woven fabric: the same thin, crisp, flat woven structure, sheen and relief, seen from further away. The other attached images are only for layout, pattern scale and colours.':j.prompt;
- const fd=new FormData();fd.append('model',MODEL);fd.append('prompt',prompt);fd.append('size',j.size);fd.append('quality',QUALITY);fd.append('n','1');
+ const fd=new FormData();fd.append('model',MODEL);fd.append('prompt',prompt);fd.append('size',process.env.IMAGE_SIZE||(TIER==='final'?j.size.split('x').map(n=>n*2).join('x'):j.size));fd.append('quality',QUALITY);fd.append('n','1');
  if(useMacro)fd.append('image[]',new Blob([fs.readFileSync(macro)],{type:'image/png'}),'fabric-closeup.png');
  for(const r of j.refs)fd.append('image[]',new Blob([fs.readFileSync(ROOT+r)],{type:'image/png'}),path.basename(r));
  for(let t=1;t<=3;t++){

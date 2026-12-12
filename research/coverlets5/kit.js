@@ -11,11 +11,11 @@ const strip=s=>s.replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'');
 const EN={
  ward:{name:'Ward Gouri (Damask Rose)',
   cov:'a cotton DAMASK bedspread, single layer: trailing roses with leaves and curving stems, all-over in a half-drop 60x60 cm repeat; the roses and leaves are woven in lustrous warp-satin, the ground is matte plain weave, SAME colour (tone-on-tone), the pattern shows only by the sheen difference. It looks exactly like a crisp hotel DAMASK TABLECLOTH stretched over the bed: smooth, tight, fine mercerised cotton with a gentle silky lustre on the roses, flat and thin, sharp folds; NOT soft, NOT brushed, NOT heathered, NOT fuzzy',
-  edge:'an 8 cm gathered ruffle of the same fabric all around the bedspread',
+  edge:'a clean flat 6 cm self-fabric border all around with a neat double-stitched hem, NO ruffle, NO frill, NO gathering',
   sheet:'an off-white percale flat sheet; along the turn-down edge a continuous embroidered rose vine (small roses, leaves, a fine wavy stem) in two thread colours',
   cush:'two off-white 75x55 cm cushions with a plain flat knife edge finished with a fine 0.5 cm self-fabric piping (NO ruffle, NO frill), a small embroidered rose sprig in the top right corner',
   macro:'one woven rose: the satin petals catching the light against the matte plain-weave ground, same colour',
-  pack:'the folded set inside a rigid off-white gift box with a clear window on the lid showing the rose damask and the ruffle, a satin ribbon in the set colour, a small printed story card',
+  pack:'the folded set inside a rigid off-white gift box with a clear window on the lid showing the rose damask, a satin ribbon in the set colour, a small printed story card',
   thread:c=>`rose embroidery ${c.D}, leaves and stem ${c.mid}`},
  khaleya:{name:'Khaleya (Honeycomb)',
   cov:'a cotton HONEYCOMB / waffle-weave bedspread with deep 2 cm cells all over, no motif at all, pure texture, single colour; the cells create a soft grid of light and shadow',
@@ -66,7 +66,7 @@ const SHOTS=e=>[
  {t:'متطبقة على بنش، 1:1',up:['01'],size:'1024x1024',p:`The bedspread folded in neat layers on a pale oak bench at the foot of the bed, the edge finish at the front, the texture visible on the folds; the two cushions beside it. Square 1:1.`},
  {t:'التغليف، 1:1',up:['01','03'],size:'1024x1024',p:`Packaging product shot on a pale oak table against a warm off-white wall: ${e.pack}. The bedspread and a cushion corner visible inside. Soft daylight. Square 1:1.`}
 ];
-const NEG='thick blanket, brushed or napped cotton, heathered melange look, soft cosy throw look, rounded puffy folds, fleece, plush, fluffy or fuzzy surface, knitted throw, quilted, padded or puffy comforter, duvet, chunky texture, faint or blurred woven pattern, ruffles or frills on the cushions, medallions, printed pattern on the bedspread, embroidery on the bedspread, bed runner, duvet cover, pillowcases, extra pillows, throw blanket, wide satin fills, high-contrast colours, colours outside the Colours line, shiny polyester, text, logo, watermark.';
+const NEG='thick blanket, brushed or napped cotton, heathered melange look, soft cosy throw look, rounded puffy folds, fleece, plush, fluffy or fuzzy surface, knitted throw, quilted, padded or puffy comforter, duvet, chunky texture, faint or blurred woven pattern, ruffles, frills or gathered edges anywhere (bedspread or cushions), medallions, printed pattern on the bedspread, embroidery on the bedspread, bed runner, duvet cover, pillowcases, extra pillows, throw blanket, wide satin fills, high-contrast colours, colours outside the Colours line, shiny polyester, text, logo, watermark.';
 const FIX='Fix and regenerate, same room, light and colours: follow the bedspread construction and the edge finish exactly; the same pattern continues on the side drops; embroidery only on the sheet and the cushions; no extra pieces on the bed.';
 
 // ---------- السرير من فوق (سم) ----------
