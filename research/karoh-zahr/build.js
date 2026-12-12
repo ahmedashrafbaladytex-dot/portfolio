@@ -107,7 +107,7 @@ const MODELS=[
   ['التكرار','بالعرض 600 مم (2400 ÷ 600 = 4). بالطول الزهور في آخر 90 سم من رجل الكوفرتة بس، وطالعة لفوق. باقي الكوفرتة فوق الكنار: زهيرات صغيرة 2 سم من نفس العيلة (8 نقط حوالين مركز) بخيط L بس، نص نقلة 120 × 120 مم (2400 ÷ 120 = 20)، وبينها نقطتين صغيرين. لون واحد، فبتبقى هادية ورقيقة'],
   ['الألوان','الأرضية M، والسيقان والورق والحبوب L، ورؤوس الزهور D'],
   ['التركيب','جاكار بتلات لحمات. أو دبل كلوث بلونين (M و L)، واللون التالت D بلحمة زيادة في صف الرؤوس بس (لازم تأكيد من المقاول)'],
-  ['التشطيب','حاشية سادة 4 سم، وفوقها خط منسوج 5 مم بلون L كأنه الأرض اللي الزهور طالعة منها. من غير كرانيش'],
+  ['التشطيب','حاشية سادة 4 سم بنفس لون الأرضية M، من غير أي خط أو برواز على الأطراف التلاتة. من غير كرانيش'],
   ['الغسيل','عينة 50 × 50 واختبار غسيل وثبات لون']],
  sheet:[['الملاية','بيركال قطن أوف وايت '+OFF+'، عرض 240 سم'],['التطريز','4 سيقان صغيرة كل 40 سم على القلبة (لحد 100 مم، طويلة وقصيرة بالتبادل، وردة واحدة لكل ساق): السيقان والورق Run Stitch مزدوج بلون وسطاني، والرؤوس ساتان بلون D'],
   ['المكان','قاعدة الزهور على بعد 40 مم من حرف القلبة، بالعرض كله'],['التنفيذ','تكرار 400 مم على 6 رؤوس في الفييا 40'],
@@ -117,7 +117,7 @@ const MODELS=[
  pack:'علبة بغطا، والزهور مطبوعة طالعة من تحت العلبة، وشريطة قطن',
  open:['تأكيد المقاس 240 × 260','اللون التالت في النسيج: تلات لحمات ولا لحمة زيادة؟','عدد الخطافات (الوحدة 600 مم عرض)','الأوف وايت: الأرضية M بيج فاتح عشان الزهور تبان'],
  en_cov:'a woven cotton JACQUARD bedspread whose foot end is a soft, evenly flowing border of slender wildflowers rising from the bottom edge: single stems, each carrying ONE flower and its own two or three slender leaves (never several flowers on one stem); tall and short stems alternate (about 20 to 65 cm) so the lower part of the border is gently filled and the tops form a soft wave; the heads are one harmonious family: sun flowers of different sizes with small round petals around a centre of concentric rings, and a few closed buds; stems and leaves in the light yarn, heads in the dark yarn, on a mid-tone ground; calm, refined spacing, above the border the rest of the bedspread has a calm, delicate all-over pattern: tiny 2 cm florets (eight dots around a small ring, same flower family) woven only in the light yarn, in a sparse half-drop 12 cm grid with two tiny dots between them, very quiet and refined',
- en_edge:'a plain 4 cm hem with a thin woven line just above it like the ground the flowers grow from, NO ruffle, NO fringe, NO extra frame line or border stripe around the bedspread edges',
+ en_edge:'a plain 4 cm hem in exactly the same ground colour, the stems simply start just above the hem; absolutely NO white or light line, NO frame, NO border stripe along the bottom or the two side edges, NO ruffle, NO fringe',
  en_sheet:'an off-white percale flat sheet; along the turn-down, small single wildflower stems (up to 10 cm, tall and short alternating, one flower per stem) across the full width, fine stems and leaves in a mid tone, small satin flower heads in the dark colour',
  en_cush:'two off-white 75x55 cm cushions with a 4 cm flat flange; three separate slender stems rising from the bottom edge near the centre of each cushion, each with one flower and its leaves, different heights, same flower family and colours, lots of empty space',
  en_macro:'one flower head woven in the dark yarn and the light stem and leaves floating over the mid-tone ground, the jacquard yarns clearly visible',
@@ -130,9 +130,9 @@ const DEFS=`<defs>${weaveTex('tx','#000')}</defs>`;
 // 01: عينة النسيج
 const swatch01=(m,c)=>m.id==='karoh'?svgDoc(400,400,DEFS+karCheck(c,400,400)) // 40 × 40 سم
  :svgDoc(800,1200,DEFS+`<rect width="800" height="1200" fill="${c.M}"/>`+zField(800,1200,c.L)+zFoot(c,800,1200)+`<rect width="800" height="1200" fill="url(#tx)"/>`); // رجل الكوفرتة 80 × 120 سم (الكنار + الشغل اللي فوقه)
-function zFoot(c,W,H){ // آخر H مم من رجل الكوفرتة: حاشية 40 + خط 5 + زهور 900 (بيتقص من فوق)
+function zFoot(c,W,H){ // آخر H مم من رجل الكوفرتة: حاشية سادة 45 بلون الأرضية (من غير خط) + زهور 900 (بيتقص من فوق)
  const hem=40,line=5,base=H-hem-line-6;let s=`<rect x="0" y="${base-900}" width="${W}" height="${900+6}" fill="${c.M}"/>`+zField(W,base-760,c.L);
- for(let x=0;x<W;x+=ZW)s+=zUnit(c,x,base-900,900,c.L,c.D);s+=`<rect x="0" y="${H-hem-line}" width="${W}" height="${line}" fill="${c.L}"/><rect x="0" y="${H-hem}" width="${W}" height="${hem}" fill="${mix(c.M,c.D,.12)}"/>`;return s}
+ for(let x=0;x<W;x+=ZW)s+=zUnit(c,x,base-900,900,c.L,c.D);s+=`<rect x="0" y="${H-hem-line}" width="${W}" height="${hem+line}" fill="${c.M}"/>`;return s}
 // 02: السرير من فوق (240 × 260، بمقياس 1 بكسل = 5 مم)
 function bed02(m,c){const W=480,Hc=520;let cov;
  if(m.id==='karoh')cov=`<g transform="scale(.2)">${karCheck(c,2400,2600,{tex:false})}</g><rect width="${W}" height="${Hc}" fill="none" stroke="${c.D}" stroke-width="3"/>`;
