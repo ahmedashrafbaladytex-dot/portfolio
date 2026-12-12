@@ -45,17 +45,33 @@ const karBand=(c,len,y0,prod)=>kBand(c,'h',0,y0,len,prod); // تعديل الخ�
 // تعديل 2026-12-12 (تقييم خبير اللاكشري): رسم نباتي رفيع بدل الرؤوس المدورة، والرؤوس ساتان لون في لون (خيط M)،
 // والكنار بانل واحد بالعرض كله من غير تكرار، وبين السيقان حشايش، والحقل فوقه منثور من غير شبكة وبيخف لفوق. الكوفرتة بلونين بس.
 const zr=seed=>{let a=seed>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
-const hCham=(x,y,r,col,rot=0,n=13)=>{let g='';for(let i=0;i<n;i++){const a=rot+i*360/n;g+=`<ellipse transform="rotate(${a} ${x} ${y})" cx="${x}" cy="${y-r*.58}" rx="${r*.085}" ry="${r*.38}" fill="${col}"/>`}return g+`<circle cx="${x}" cy="${y}" r="${r*.2}" fill="${col}"/>`}; // بابونج
-const hUmbel=(x,y,r,col,sw)=>{let g='';const n=9;for(let i=0;i<n;i++){const a=(-60+i*120/(n-1))*Math.PI/180,ex=x+Math.sin(a)*r,ey=y-Math.cos(a)*r*1.05;g+=`<path d="M${x} ${y}L${ex} ${ey}" stroke="${col}" stroke-width="${Math.max(.6,sw*.6)}" stroke-linecap="round"/>`;for(const [dx,dy] of [[0,-1],[-.9,.15],[.9,.15],[0,0]])g+=`<circle cx="${ex+dx*r*.075}" cy="${ey+dy*r*.075}" r="${r*.055}" fill="${col}"/>`}return g}; // شمر بري
-const hCorn=(x,y,r,col)=>{let g='';for(let i=0;i<8;i++){const a=i*45+22.5;g+=`<path transform="rotate(${a} ${x} ${y})" d="M${x-r*.07} ${y-r*.22}L${x-r*.2} ${y-r}L${x-r*.06} ${y-r*.84}L${x} ${y-r*1.02}L${x+r*.06} ${y-r*.84}L${x+r*.2} ${y-r}L${x+r*.07} ${y-r*.22}Z" fill="${col}"/>`}return g+`<circle cx="${x}" cy="${y}" r="${r*.17}" fill="${col}"/>`}; // ترنجان
-const hBud=(x,y,r,col)=>`<path d="M${x} ${y+r*.3}C${x-r*.55} ${y-r*.2} ${x-r*.35} ${y-r*1.1} ${x} ${y-r*1.5}C${x+r*.35} ${y-r*1.1} ${x+r*.55} ${y-r*.2} ${x} ${y+r*.3}Z" fill="${col}"/>`;
-const zHead=(t,x,y,r,col,sw)=>t==='c'?hCham(x,y,r,col):t==='u'?hUmbel(x,y,r,col,sw):t==='f'?hCorn(x,y,r,col):hBud(x,y,r,col);
-const leaf=(x,y,l,rot,f)=>`<path transform="translate(${x} ${y}) rotate(${rot})" d="M0 0C${l*.3} ${-l*.15} ${l*.7} ${-l*.12} ${l} 0C${l*.7} ${l*.12} ${l*.3} ${l*.15} 0 0Z" fill="${f}"/>`;
-const zStem=(x,base,h,bend,t,r,sc,hc,sw,side=1)=>{const tx=x+bend,ty=base-h;let s=`<path d="M${x} ${base}C${x+bend*.05} ${base-h*.45} ${tx-bend*.35} ${ty+h*.25} ${tx} ${ty}" fill="none" stroke="${sc}" stroke-width="${sw}" stroke-linecap="round"/>`;
- const px=f=>x+bend*(f*f*.9),L=Math.min(70,h*.16);s+=leaf(px(.28),base-h*.28,L,side>0?-58:-122,sc)+leaf(px(.5),base-h*.5,L*.8,side>0?-128:-52,sc);return s+zHead(t,tx,ty,r,hc,sw)};
+// تعديل 2026-12-12 «الوردة بقت قرعة أوي»: رؤوس مليانة أكتر: بتلات طبقتين، ومركز بتفاصيل، وحجم لحد 7 سم.
+// الرأس نفسه بخيط L (باين)، والتفاصيل جواه (المركز والخطوط) ساتان لون في لون بخيط M.
+const pet=(x,y,a,cy,rx,ry,col)=>`<path transform="rotate(${a} ${x} ${y})" d="M${x} ${y-cy+ry}C${x-rx*1.25} ${y-cy+ry*.35} ${x-rx*1.1} ${y-cy-ry*.75} ${x} ${y-cy-ry}C${x+rx*1.1} ${y-cy-ry*.75} ${x+rx*1.25} ${y-cy+ry*.35} ${x} ${y-cy+ry}Z" fill="${col}"/>`;
+const hCham=(x,y,r,col,det,rot=0,n=16)=>{let g='';for(let i=0;i<n;i++)g+=pet(x,y,rot+i*360/n,r*.6,r*.11,r*.4,col);
+ if(det)for(let i=0;i<n;i++)g+=`<path transform="rotate(${rot+i*360/n} ${x} ${y})" d="M${x} ${y-r*.3}L${x} ${y-r*.82}" stroke="${det}" stroke-width="${r*.025}"/>`;
+ for(let i=0;i<n;i++)g+=pet(x,y,rot+(i+.5)*360/n,r*.42,r*.09,r*.24,col);
+ g+=`<circle cx="${x}" cy="${y}" r="${r*.27}" fill="${det||col}"/>`;if(det)for(let i=0;i<10;i++){const a=i*36*Math.PI/180;g+=`<circle cx="${x+Math.sin(a)*r*.17}" cy="${y-Math.cos(a)*r*.17}" r="${r*.035}" fill="${col}"/>`}
+ return g+`<circle cx="${x}" cy="${y}" r="${r*.07}" fill="${col}"/>`}; // بابونج مليان
+const hUmbel=(x,y,r,col,det,sw)=>{let g='';const n=7;for(let i=0;i<n;i++){const a=(-58+i*116/(n-1))*Math.PI/180,ex=x+Math.sin(a)*r*.75,ey=y-Math.cos(a)*r*.8;
+  g+=`<path d="M${x} ${y}L${ex} ${ey}" stroke="${col}" stroke-width="${Math.max(.6,sw*.55)}" stroke-linecap="round"/>`;
+  for(let k=0;k<6;k++){const b=(-70+k*28)*Math.PI/180+a*.4,fx=ex+Math.sin(b)*r*.3,fy=ey-Math.cos(b)*r*.3;g+=`<path d="M${ex} ${ey}L${fx} ${fy}" stroke="${col}" stroke-width="${Math.max(.4,sw*.32)}"/><circle cx="${fx}" cy="${fy}" r="${r*.06}" fill="${col}"/>`}
+  g+=`<circle cx="${ex}" cy="${ey}" r="${r*.05}" fill="${det||col}"/>`}return g}; // شمر بري مركب (دانتيل)
+const hCorn=(x,y,r,col,det)=>{let g='';const fl=(a,len,w)=>`<path transform="rotate(${a} ${x} ${y})" d="M${x-w*.35} ${y-len*.2}L${x-w} ${y-len}L${x-w*.4} ${y-len*.86}L${x-w*.15} ${y-len*1.02}L${x+w*.15} ${y-len*.86}L${x+w*.4} ${y-len*1.02}L${x+w} ${y-len}L${x+w*.35} ${y-len*.2}Z" fill="${col}"/>`;
+ for(let i=0;i<10;i++)g+=fl(i*36,r,r*.22);for(let i=0;i<7;i++)g+=fl(i*51+18,r*.62,r*.15);
+ if(det)for(let i=0;i<10;i++)g+=`<path transform="rotate(${i*36} ${x} ${y})" d="M${x} ${y-r*.3}L${x} ${y-r*.8}" stroke="${det}" stroke-width="${r*.03}"/>`;
+ return g+`<circle cx="${x}" cy="${y}" r="${r*.2}" fill="${det||col}"/><circle cx="${x}" cy="${y}" r="${r*.09}" fill="${col}"/>`}; // ترنجان طبقتين
+const hBud=(x,y,r,col,det)=>{const R=r*1.25;let g=`<path d="M${x} ${y+R*.3}C${x-R*.62} ${y-R*.15} ${x-R*.4} ${y-R*1.15} ${x} ${y-R*1.6}C${x+R*.4} ${y-R*1.15} ${x+R*.62} ${y-R*.15} ${x} ${y+R*.3}Z" fill="${col}"/>`;
+ if(det)g+=`<path d="M${x} ${y+R*.1}C${x-R*.15} ${y-R*.5} ${x-R*.1} ${y-R*1.1} ${x} ${y-R*1.4}M${x} ${y+R*.1}C${x+R*.25} ${y-R*.4} ${x+R*.2} ${y-R*.9} ${x+R*.05} ${y-R*1.3}" fill="none" stroke="${det}" stroke-width="${R*.05}"/>`;
+ return g+`<path d="M${x} ${y+R*.35}C${x-R*.55} ${y+R*.1} ${x-R*.65} ${y-R*.5} ${x-R*.5} ${y-R*.8}C${x-R*.35} ${y-R*.3} ${x-R*.2} ${y} ${x} ${y+R*.35}ZM${x} ${y+R*.35}C${x+R*.55} ${y+R*.1} ${x+R*.65} ${y-R*.5} ${x+R*.5} ${y-R*.8}C${x+R*.35} ${y-R*.3} ${x+R*.2} ${y} ${x} ${y+R*.35}Z" fill="${col}"/>`}; // برعم بكاسته
+const zHead=(t,x,y,r,col,sw,det)=>t==='c'?hCham(x,y,r,col,det):t==='u'?hUmbel(x,y,r,col,det,sw):t==='f'?hCorn(x,y,r,col,det):hBud(x,y,r,col,det);
+const leaf=(x,y,l,rot,f)=>`<path transform="translate(${x} ${y}) rotate(${rot})" d="M0 0C${l*.25} ${-l*.24} ${l*.68} ${-l*.2} ${l} ${-l*.04}C${l*.7} ${l*.13} ${l*.3} ${l*.17} 0 0Z" fill="${f}"/>`;
+const zStem=(x,base,h,bend,t,r,sc,hc,sw,side=1,det)=>{const tx=x+bend,ty=base-h;let s=`<path d="M${x} ${base}C${x+bend*.05} ${base-h*.45} ${tx-bend*.35} ${ty+h*.25} ${tx} ${ty}" fill="none" stroke="${sc}" stroke-width="${sw}" stroke-linecap="round"/>`;
+ const px=f=>x+bend*(f*f*.9),L=Math.min(80,h*.18);s+=leaf(px(.18),base-h*.18,L,side>0?-50:-130,sc)+leaf(px(.36),base-h*.36,L*.9,side>0?-132:-48,sc)+leaf(px(.56),base-h*.56,L*.7,side>0?-55:-125,sc);
+ return s+zHead(t,tx,ty,r,hc,sw,det)};
 // الكوفرتة كلها (2400 × 2600 مم) بتترسم مرة واحدة: كنار من غير تكرار + حشايش + حقل زهيرات بيخف لفوق
 const ZD=(()=>{const R=zr(11),W=2400,base=2555,st=[],gr=[];let x=26,i=0;const types=['c','u','f','c','b','u','c','f'];
- while(x<W-15){let h=Math.max(170,Math.min(690,[.92,.42,.7,.33,.82,.5,.62,.3][i%8]*690*(.82+R()*.3)));const t=types[Math.floor(R()*types.length)],r=t==='b'?10+R()*3:t==='u'?21+R()*7:t==='f'?16+R()*6:17+R()*9,bend=(R()-.5)*110;
+ while(x<W-15){let h=Math.max(170,Math.min(690,[.92,.42,.7,.33,.82,.5,.62,.3][i%8]*690*(.82+R()*.3)));const t=types[Math.floor(R()*types.length)],r=t==='b'?15+R()*4:t==='u'?32+R()*7:t==='f'?26+R()*7:30+R()*9,bend=(R()-.5)*110;
   for(let k=0;k<6;k++){const hx=x+bend,hy=base-h;if(st.slice(-4).every(q=>Math.hypot(q.hx-hx,q.hy-hy)>q.r+r+40))break;h=h>380?h-110:h+120}
   st.push({x,h,bend,t,r,hx:x+bend,hy:base-h,side:i%2?-1:1});
   const gx=x+30+R()*25,n=1+Math.floor(R()*2);for(let g=0;g<n;g++)gr.push({x:gx+(R()-.5)*30,h:50+R()*120,b:(R()-.5)*60});
@@ -64,16 +80,16 @@ const ZD=(()=>{const R=zr(11),W=2400,base=2555,st=[],gr=[];let x=26,i=0;const ty
  const fl=[],cand=[];for(let y=40;y<base;y+=26)for(let cx=15;cx<W;cx+=26)cand.push([cx+(R()-.5)*22,y+(R()-.5)*22,R()]);cand.sort((a,b)=>a[2]-b[2]);
  for(const [px,py] of cand){const p=Math.pow(Math.max(0,Math.min(1,(py-380)/1450)),1.5)*.95;if(R()>p||py>top(px)||fl.some(f=>Math.hypot(f.x-px,f.y-py)<95))continue;fl.push({x:px,y:py,r:6+R()*3,rot:R()*40})}
  return {st,gr,fl,base}})();
-const zDraw=(c,prod)=>{const G=prod?'#bbb':c.M,L=prod?'#fff':c.L,Hh=prod?'#888':mix(c.M,c.L,.34);let s=`<rect width="2400" height="2600" fill="${G}"/>`;
- for(const f of ZD.fl)s+=hCham(f.x,f.y,f.r,L,f.rot,8);
+const zDraw=(c,prod)=>{const G=prod?'#bbb':c.M,L=prod?'#fff':c.L,Hh=prod?'#999':mix(c.M,c.L,.22);let s=`<rect width="2400" height="2600" fill="${G}"/>`;
+ for(const f of ZD.fl)s+=hCham(f.x,f.y,f.r,L,null,f.rot,10);
  for(const g of ZD.gr)s+=`<path d="M${g.x} ${ZD.base}Q${g.x+g.b*.2} ${ZD.base-g.h*.6} ${g.x+g.b} ${ZD.base-g.h}" fill="none" stroke="${L}" stroke-width="2" stroke-linecap="round"/>`;
- for(const t of ZD.st)s+=zStem(t.x,ZD.base,t.h,t.bend,t.t,t.r,L,Hh,2.6,t.side);return s};
+ for(const t of ZD.st)s+=zStem(t.x,ZD.base,t.h,t.bend,t.t,t.r,L,L,2.6,t.side,Hh);return s};
 // التطريز: مجموعة واحدة (3 سيقان + حشايش) بلون واحد
-const zCluster=(cx,base,H,col,sw)=>{let s='';
+const zCluster=(cx,base,H,col,sw,neg)=>{let s='';
  for(const [dx,f,b] of [[-.16,.3,-.05],[-.05,.2,.05],[.06,.26,-.04],[.15,.18,.06]])s+=`<path d="M${cx+dx*H} ${base}Q${cx+dx*H+b*H*.2} ${base-f*H*.6} ${cx+dx*H+b*H} ${base-f*H}" fill="none" stroke="${col}" stroke-width="${sw*.8}" stroke-linecap="round"/>`;
- for(const [dx,f,b,t,r,sd] of [[-.1,.6,-.08,'u',.075,-1],[0,1,.03,'c',.08,1],[.1,.74,.09,'f',.065,-1]])s+=zStem(cx+dx*H,base,f*H,b*H,t,r*H,col,col,sw,sd);return s};
-const zSheet=(c,cx,oy,prod)=>zCluster(cx,oy+100,95,prod?'#000':c.mid,1); // مجموعة واحدة في نص القلبة
-const zCush=(c,prod)=>zCluster(500,520,300,prod?'#000':c.mid,1.6); // مجموعة واحدة ناحية اليمين
+ for(const [dx,f,b,t,r,sd] of [[-.11,.6,-.09,'u',.085,-1],[0,1,.03,'c',.095,1],[.11,.74,.1,'f',.075,-1]])s+=zStem(cx+dx*H,base,f*H,b*H,t,r*H,col,col,sw,sd,neg);return s};
+const zSheet=(c,cx,oy,prod)=>zCluster(cx,oy+100,95,prod?'#000':c.mid,1,prod?'#fff':OFF); // مجموعة واحدة في نص القلبة
+const zCush=(c,prod)=>zCluster(500,520,300,prod?'#000':c.mid,1.6,prod?'#fff':OFF); // مجموعة واحدة ناحية اليمين
 
 // =================== تعريف الموديلين ===================
 const MODELS=[
@@ -101,12 +117,12 @@ const MODELS=[
  en_pack:'a lidded cardboard box in the set colour, wrapped with a band made of the same check fabric',
  colourLine:c=>`Colours (${c.en}): bedspread check in three yarn colours: ground ${c.M}, band ${c.B} (only one shade darker than the ground), pinstripes ${c.L}; plain frame ${c.M}; flat sheet and cushions off-white ${OFF}; embroidery: wide stripe ${c.M}, pinstripes ${c.D}; piping ${c.D}.`},
 {id:'zahr',n:2,name:'زهر بري',en:'Zahr Barri (Wildflowers)',colours:2,
- story:'مرج زهور برية طالع من رجل الكوفرتة، مرسوم برسم نباتي رفيع: بابونج وشمر بري وترنجان وبراعم، وبينهم حشايش. الكنار قطعة واحدة بالعرض كله من غير تكرار، والورد لون في لون بيلمع على النسيج، وفوقه زهيرات منثورة بتخف لحد ما تختفي. والطقم أوف وايت عليه مجموعة صغيرة واحدة مطرزة بلون واحد.',
+ story:'مرج زهور برية طالع من رجل الكوفرتة، مرسوم برسم نباتي رفيع: بابونج وشمر بري وترنجان وبراعم، وبينهم حشايش. الكنار قطعة واحدة بالعرض كله من غير تكرار، والورد مليان ورقيق بخيط فاتح وتفاصيله لون في لون، وفوقه زهيرات منثورة بتخف لحد ما تختفي. والطقم أوف وايت عليه مجموعة صغيرة واحدة مطرزة بلون واحد.',
  spec:[['المقاس','240 × 260 سم (يتأكد)'],['الخامة','100% قطن، خيوط متصبغة بلونين'],
-  ['الرسمة','كنار واحد بالعرض كله 2400 مم من غير تكرار، ارتفاعه لحد 70 سم: سيقان رفيعة بارتفاعات وميلات مختلفة، كل ساق بوردة واحدة وورقتين رفيعين، وتحت بينها حشايش رفيعة. الورد رسم نباتي رفيع لحد 6 سم: بابونج، وشمر بري (أشعة رفيعة في آخرها نقط)، وترنجان، وبرعم مقفول'],
+  ['الرسمة','كنار واحد بالعرض كله 2400 مم من غير تكرار، ارتفاعه لحد 70 سم: سيقان رفيعة بارتفاعات وميلات مختلفة، كل ساق بوردة واحدة و3 ورقات رفيعة، وتحت بينها حشايش رفيعة. الورد مليان ورقيق، من 6 لـ 8 سم: بابونج بطبقتين بتلات ومركز بتفاصيل، وشمر بري مركب زي الدانتيل، وترنجان بطبقتين، وبرعم بكاسته'],
   ['الحقل فوق الكنار','زهيرات بابونج صغيرة 1.2 لـ 1.8 سم بخيط L، منثورة من غير شبكة (أقل مسافة 9.5 سم)، أكتر شوية قريب من الكنار وبتخف لحد ما تختفي قبل راس السرير'],
-  ['الألوان','لونين بس: الأرضية M، والسيقان والورق والحشايش والزهيرات L. ورؤوس الورد ساتان بنفس خيط M (لون في لون)، فبتبان باللمعة والملمس مش باللون'],
-  ['التركيب','جاكار (أو دبل كلوث) بلونين M وL، والرؤوس نسجة ساتان من خيط M. الكوفرتة كلها تصميم مكان'],
+  ['الألوان','لونين بس: الأرضية M، والسيقان والورق والحشايش والزهيرات ورؤوس الورد L. والتفاصيل جوه الرؤوس (المركز وعروق البتلات) ساتان لون في لون بخيط M'],
+  ['التركيب','جاكار (أو دبل كلوث) بلونين M وL، وتفاصيل الرؤوس نسجة ساتان من خيط M. الكوفرتة كلها تصميم مكان'],
   ['التشطيب','حاشية سادة 4 سم بنفس لون الأرضية M، من غير أي خط أو برواز على الأطراف التلاتة. من غير كرانيش'],
   ['الغسيل','عينة 50 × 50 واختبار غسيل وثبات لون']],
  sheet:[['الملاية','بيركال قطن أوف وايت '+OFF+'، عرض 240 سم'],['التطريز','مجموعة واحدة في نص القلبة بس: 3 سيقان (لحد 95 مم) بورودها وورقها، وحشايش رفيعة، كلها بلون واحد (الوسطاني). السيقان والحشايش Stem Stitch رفيع، والرؤوس ساتان 2 مم. وباقي القلبة سادة'],
@@ -115,14 +131,14 @@ const MODELS=[
   ['الخداديات','2 خدادية 75 × 55 أوف وايت، فلانش 4 سم. مجموعة واحدة مش في النص (ناحية اليمين): 3 سيقان (حوالي 18 و30 و22 سم) بورودها، وحشايش طالعة من الحرف التحتاني، بلون واحد. حوالي 6,000 غرزة للخدادية (تقريبي)'],
   ['الخيوط','لون واحد: الوسطاني']],
  pack:'علبة بغطا، والزهور مطبوعة طالعة من تحت العلبة، وشريطة قطن',
- open:['تأكيد المقاس 240 × 260','الكنار والحقل من غير تكرار بالعرض: محتاج جاكار يغطي الـ2400 مم كلها (عدد الخطافات)، ولو مش متاح نعمل الرسمة مرآة على 1200 مم','الرؤوس ساتان بنفس خيط M: نتأكد في العينة إنها بتبان كفاية','الأوف وايت: الأرضية M بيج فاتح عشان السيقان تبان'],
- en_cov:'a woven cotton JACQUARD bedspread in only two yarn colours. Its foot end is ONE continuous, non-repeating meadow border across the full width, up to 70 cm high: slender single stems of varied heights and gentle curves, each carrying ONE small, finely drawn botanical flower (chamomile with fine slender petals, a wild-carrot umbel made of fine rays tipped with tiny dot clusters, a cornflower with slim fringed rays, and closed buds), none wider than 6 cm, two slender leaves per stem and fine grasses low between the stems. Stems, leaves and grasses are woven in the light yarn; the flower heads are TONE-ON-TONE satin in the ground yarn, so they read by sheen and texture, not by colour. Above the border a sparse, irregular scatter of tiny 1.5 cm chamomile florets in the light yarn, a little denser near the border and fading out completely toward the head of the bed. Botanical, airy and refined, never cartoonish',
+ open:['تأكيد المقاس 240 × 260','الكنار والحقل من غير تكرار بالعرض: محتاج جاكار يغطي الـ2400 مم كلها (عدد الخطافات)، ولو مش متاح نعمل الرسمة مرآة على 1200 مم','تفاصيل الرؤوس الرفيعة (عروق 1 مم تقريبًا): نتأكد في العينة إنها بتطلع في الجاكار','الأوف وايت: الأرضية M بيج فاتح عشان السيقان تبان'],
+ en_cov:'a woven cotton JACQUARD bedspread in only two yarn colours. Its foot end is ONE continuous, non-repeating meadow border across the full width, up to 70 cm high: slender single stems of varied heights and gentle curves, each carrying ONE full, finely drawn botanical flower about 6 to 8 cm across (a chamomile with two layers of slender petals and a detailed centre, a lacy compound wild-carrot umbel, a cornflower with two layers of fringed florets, and plump closed buds with their sepals), three slender leaves per stem and fine grasses low between the stems. Stems, leaves, grasses and flower heads are woven in the light yarn; the fine details inside the heads (the centres and the petal veins) are tone-on-tone satin in the ground yarn. Above the border a sparse, irregular scatter of tiny 1.5 cm chamomile florets in the light yarn, a little denser near the border and fading out completely toward the head of the bed. Botanical, airy and refined, never cartoonish',
  en_edge:'a plain 4 cm hem in exactly the same ground colour, the stems simply start just above the hem; absolutely NO white or light line, NO frame, NO border stripe along the bottom or the two side edges, NO ruffle, NO fringe',
  en_sheet:'an off-white percale flat sheet; at the exact centre of the turn-down ONE small embroidered cluster of three slender wildflower stems (up to 10 cm) with fine grasses, all in ONE mid-tone thread, fine stem stitch and tiny satin heads; the rest of the turn-down is plain',
  en_cush:'two off-white 75x55 cm cushions with a 4 cm flat flange; ONE small cluster of three slender wildflower stems with fine grasses rising from the bottom edge, placed off-centre toward the right, embroidered in one mid tone only, fine stem stitch and small satin heads, lots of empty space',
- en_macro:'a small chamomile head woven as tone-on-tone satin in the ground yarn beside a fine light stem and slender leaves floating over the mid-tone ground, the jacquard yarns and the satin sheen clearly visible',
+ en_macro:'a full chamomile head with two layers of slender petals woven in the light yarn, its centre and petal veins in tone-on-tone satin of the ground yarn, beside a fine light stem and slender leaves over the mid-tone ground, the jacquard yarns and the satin sheen clearly visible',
  en_pack:'a lidded box with wildflowers printed growing up from its bottom edge, tied with a cotton ribbon',
- colourLine:c=>`Colours (${c.en}): bedspread in two yarns: ground ${c.M} (the flower heads are the same ${c.M} yarn in satin), stems, leaves, grasses and tiny florets ${c.L}; flat sheet and cushions off-white ${OFF}; all embroidery in one thread ${c.mid}.`}
+ colourLine:c=>`Colours (${c.en}): bedspread in two yarns: ground ${c.M} (head details in the same ${c.M} yarn as satin), stems, leaves, grasses, flower heads and tiny florets ${c.L}; flat sheet and cushions off-white ${OFF}; all embroidery in one thread ${c.mid}.`}
 ];
 
 // =================== الرسومات ===================
