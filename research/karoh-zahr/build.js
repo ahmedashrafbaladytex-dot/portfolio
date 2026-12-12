@@ -61,12 +61,16 @@ const head4=(x,y,k,hc,sc)=>`<path d="M${x} ${y+4*k}C${x-7*k} ${y} ${x-6*k} ${y-1
 const zStem=(x,base,h,bend,t,k,sc,hc,side=1)=>{const tx=x+bend,ty=base-h;let s=`<path d="M${x} ${base}C${x+bend*.05} ${base-h*.45} ${tx-bend*.35} ${ty+h*.25} ${tx} ${ty}" fill="none" stroke="${sc}" stroke-width="${1.6*k}" stroke-linecap="round"/>`;
  const px=f=>x+bend*(f*f*.9);s+=lf(px(.32),base-h*.32,18*k,side>0?-62:-118,sc)+lf(px(.55),base-h*.55,14*k,side>0?-128:-52,sc);
  return s+(t===4?head4(tx,ty,k,hc,sc):head(0,tx,ty,k,hc,sc))};
-const bouquet=(cx,base,H,k,sc,hc)=>zStem(cx-14,base,H*.70,-H*.10,0,k*.72,sc,hc,-1)+zStem(cx+12,base,H*.56,H*.11,4,k,sc,hc,1)+zStem(cx,base,H*.94,H*.015,0,k,sc,hc,1);
-const zUnit=(c,ox,oy,H,sc,hc,k=2.4)=>bouquet(ox+ZW/2,oy+H,H*.78,k,sc,hc);
+// تعديل 2026-12-12: «الكنار فاضي من تحت… وبلاش الفرع يطلع منه 3 و4 وردات، كل فرع فيه وردته وورقه».
+// كل ساق لوحدها بوردة واحدة وورقها. طويلة وقصيرة بالتبادل عشان الرجل تتملي من تحت بنعومة.
+// [x, الطول من ارتفاع المنطقة, الميل, نوع الرأس (0 شمسية / 4 برعم), حجم الرأس]
+const ZS=[[45,.90,14,0,1],[120,.36,-6,4,.85],[195,.66,-12,0,.8],[270,.30,7,0,.62],[350,.82,10,0,1],[425,.44,-8,4,.9],[500,.60,12,0,.78],[565,.27,-5,0,.6]];
+const zUnit=(c,ox,oy,H,sc,hc,k=2.4)=>{let s='';ZS.forEach(([x,f,b,t,hk],i)=>{s+=zStem(ox+x,oy+H,f*H*.8,b*1.6,t,k*hk,sc,hc,i%2?-1:1)});return s};
 const zSeeds=(W,H,col,step=48)=>{let s='';for(let y=step/2;y<H;y+=step)for(let x=(Math.round(y/step)%2)*step/2+step/4;x<W;x+=step)s+=`<circle cx="${x}" cy="${y}" r="2.2" fill="${col}"/>`;return s};
-// قلبة الملاية: باقة صغيرة (لحد 100 مم) كل 400 مم
-const zSheetUnit=(c,ox,oy,prod)=>{const sc=prod?'#666':c.mid,hc=prod?'#000':c.D;return bouquet(ox+200,oy+100,100,.7,sc,hc)};
-const zCush=(c,prod)=>{const sc=prod?'#666':c.mid,hc=prod?'#000':c.D;return bouquet(375,520,400,1.9,sc,hc)};
+// قلبة الملاية: 4 سيقان لوحدها كل 400 مم، طويلة وقصيرة بالتبادل
+const zSheetUnit=(c,ox,oy,prod)=>{const sc=prod?'#666':c.mid,hc=prod?'#000':c.D;let s='';[[50,.95,4,0,1],[150,.5,-3,4,.9],[250,.8,-4,0,.85],[340,.42,3,0,.65]].forEach(([x,f,b,t,hk],i)=>{s+=zStem(ox+x,oy+100,f*96,b,t,.7*hk,sc,hc,i%2?-1:1)});return s};
+// الخدادية: 3 سيقان منفصلة طالعة من الحرف التحتاني، كل واحدة بوردتها وورقها
+const zCush=(c,prod)=>{const sc=prod?'#666':c.mid,hc=prod?'#000':c.D;return zStem(285,520,250,-14,4,1.8,sc,hc,-1)+zStem(370,520,390,8,0,1.9,sc,hc,1)+zStem(460,520,300,16,0,1.5,sc,hc,-1)};
 
 // =================== تعريف الموديلين ===================
 const MODELS=[
@@ -95,23 +99,23 @@ const MODELS=[
 {id:'zahr',n:2,name:'زهر بري',en:'Zahr Barri (Wildflowers)',colours:3,
  story:'غيط زهور برية طالع من رجل الكوفرتة لفوق. سيقان طويلة رفيعة، وكل ساق في آخرها زهرة مختلفة، وفوق الكوفرتة هادي. والطقم أوف وايت عليه نفس الزهور مطرزة بنفس الألوان.',
  spec:[['المقاس','240 × 260 سم (يتأكد)'],['الخامة','100% قطن، خيوط متصبغة بتلات ألوان'],
-  ['الرسمة','وحدة 600 × 900 مم فيها باقة واحدة: 3 سيقان رفيعة طالعين من نقطة واحدة وبيتفردوا لفوق (الطويلة حوالي 66 سم، والتانية 49، والتالتة 39). الرؤوس من عيلة واحدة: شمسية كبيرة، وشمسية صغيرة، وبرعم مقفول. وبين كل باقة والتانية أرضية هادية'],
+  ['الرسمة','وحدة 600 × 900 مم فيها 8 سيقان، كل ساق لوحدها بوردة واحدة وورقها. السيقان طويلة وقصيرة بالتبادل (من 19 لـ 65 سم)، عشان الكنار يتملي من تحت بنعومة من غير زحمة. الرؤوس من عيلة واحدة: الشمسية بأحجام مختلفة، وبرعم مقفول'],
   ['التكرار','بالعرض 600 مم (2400 ÷ 600 = 4). بالطول الزهور في آخر 90 سم من رجل الكوفرتة بس، وطالعة لفوق. باقي الطول حبوب صغيرة منسوجة كل 48 مم'],
   ['الألوان','الأرضية M، والسيقان والورق والحبوب L، ورؤوس الزهور D'],
   ['التركيب','جاكار بتلات لحمات. أو دبل كلوث بلونين (M و L)، واللون التالت D بلحمة زيادة في صف الرؤوس بس (لازم تأكيد من المقاول)'],
   ['التشطيب','حاشية سادة 4 سم، وفوقها خط منسوج 5 مم بلون L كأنه الأرض اللي الزهور طالعة منها. من غير كرانيش'],
   ['الغسيل','عينة 50 × 50 واختبار غسيل وثبات لون']],
- sheet:[['الملاية','بيركال قطن أوف وايت '+OFF+'، عرض 240 سم'],['التطريز','باقة صغيرة كل 40 سم على القلبة (3 سيقان لحد 100 مم بنفس الرؤوس): السيقان والورق Run Stitch مزدوج بلون وسطاني، والرؤوس ساتان بلون D'],
+ sheet:[['الملاية','بيركال قطن أوف وايت '+OFF+'، عرض 240 سم'],['التطريز','4 سيقان صغيرة كل 40 سم على القلبة (لحد 100 مم، طويلة وقصيرة بالتبادل، وردة واحدة لكل ساق): السيقان والورق Run Stitch مزدوج بلون وسطاني، والرؤوس ساتان بلون D'],
   ['المكان','قاعدة الزهور على بعد 40 مم من حرف القلبة، بالعرض كله'],['التنفيذ','تكرار 400 مم على 6 رؤوس في الفييا 40'],
-  ['الغرز','حوالي 2,500 غرزة في التكرار، وحوالي 15,000 للملاية (تقريبي)'],
-  ['الخداديات','2 خدادية 75 × 55 أوف وايت، فلانش 4 سم. باقة واحدة: 3 سيقان طالعين من نقطة واحدة في نص الحرف التحتاني وبيتفردوا لفوق (لحد 38 سم)، بنفس الرؤوس والألوان. حوالي 7,000 غرزة للخدادية'],
+  ['الغرز','حوالي 3,500 غرزة في التكرار، وحوالي 21,000 للملاية (تقريبي)'],
+  ['الخداديات','2 خدادية 75 × 55 أوف وايت، فلانش 4 سم. 3 سيقان منفصلة طالعة من الحرف التحتاني قريب من النص (25 و39 و30 سم)، كل ساق بوردتها وورقها، بنفس الرؤوس والألوان. حوالي 7,500 غرزة للخدادية'],
   ['الخيوط','لونين: الوسطاني وD. في حدود 8 إبر']],
  pack:'علبة بغطا، والزهور مطبوعة طالعة من تحت العلبة، وشريطة قطن',
  open:['تأكيد المقاس 240 × 260','اللون التالت في النسيج: تلات لحمات ولا لحمة زيادة؟','عدد الخطافات (الوحدة 600 مم عرض)','الأوف وايت: الأرضية M بيج فاتح عشان الزهور تبان'],
- en_cov:'a woven cotton JACQUARD bedspread whose foot end is a few refined bouquets of tall slender wildflowers rising from the bottom edge: every 60 cm one airy bouquet of three very thin stems growing from one point and fanning gently upward (the tallest about 66 cm), each with two slender leaves; the heads are one harmonious family: a sun flower with 12 small round petals around a centre of concentric rings, a smaller sun flower, and a closed bud; stems and leaves in the light yarn, heads in the dark yarn, on a mid-tone ground; wide calm ground between the bouquets and above them tiny sparse woven seed dots; elegant, minimal, lots of breathing space',
+ en_cov:'a woven cotton JACQUARD bedspread whose foot end is a soft, evenly flowing border of slender wildflowers rising from the bottom edge: single stems, each carrying ONE flower and its own two or three slender leaves (never several flowers on one stem); tall and short stems alternate (about 20 to 65 cm) so the lower part of the border is gently filled and the tops form a soft wave; the heads are one harmonious family: sun flowers of different sizes with small round petals around a centre of concentric rings, and a few closed buds; stems and leaves in the light yarn, heads in the dark yarn, on a mid-tone ground; calm, refined spacing, above the border tiny sparse woven seed dots',
  en_edge:'a plain 4 cm hem with a thin woven line just above it like the ground the flowers grow from, NO ruffle, NO fringe',
- en_sheet:'an off-white percale flat sheet; along the turn-down, a small three-stem bouquet (up to 10 cm tall) every 40 cm, fine stems and leaves in a mid tone, small satin flower heads in the dark colour',
- en_cush:'two off-white 75x55 cm cushions with a 4 cm flat flange; one embroidered bouquet in the centre of each cushion: three slender stems rising from one point at the bottom edge and fanning upward, same flower family and colours, lots of empty space',
+ en_sheet:'an off-white percale flat sheet; along the turn-down, small single wildflower stems (up to 10 cm, tall and short alternating, one flower per stem) across the full width, fine stems and leaves in a mid tone, small satin flower heads in the dark colour',
+ en_cush:'two off-white 75x55 cm cushions with a 4 cm flat flange; three separate slender stems rising from the bottom edge near the centre of each cushion, each with one flower and its leaves, different heights, same flower family and colours, lots of empty space',
  en_macro:'one flower head woven in the dark yarn and the light stem and leaves floating over the mid-tone ground, the jacquard yarns clearly visible',
  en_pack:'a lidded box with wildflowers printed growing up from its bottom edge, tied with a cotton ribbon',
  colourLine:c=>`Colours (${c.en}): bedspread ground ${c.M}, stems, leaves and seed dots ${c.L}, flower heads ${c.D}; flat sheet and cushions off-white ${OFF}; embroidery: stems and leaves ${c.mid}, flower heads ${c.D}.`}
