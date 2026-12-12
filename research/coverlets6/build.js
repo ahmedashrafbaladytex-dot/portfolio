@@ -18,6 +18,11 @@ const pebble=(x,y,r,rot,f,o)=>`<path transform="translate(${x} ${y}) rotate(${ro
 const felucca=(x,y,s,f)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="${f}"><path d="M-40 20H40L30 32H-30Z"/><path d="M-2 18L-2 -50L-4 -50L-4 18Z"/><path d="M0 -56L36 14H0Z"/><path d="M-6 -40L-30 12H-6Z" opacity=".75"/><path d="M-60 40C-40 34 -20 46 0 40S40 34 60 40" fill="none" stroke="${f}" stroke-width="3"/></g>`;
 const palm=(x,y,s,f)=>{let g=`<g transform="translate(${x} ${y}) scale(${s})" fill="${f}"><path d="M-3 60C-2 30 2 0 0 -30L4 -30C6 0 3 30 4 60Z"/>`;for(const a of [-150,-115,-75,-40,-10,20])g+=`<path transform="rotate(${a} 2 -32)" d="M2 -32C14 -40 34 -40 46 -30C32 -34 16 -32 2 -30Z"/>`;return g+'</g>'};
 const bird=(x,y,s,f)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="${f}"><path d="M-20 4C-10 -10 10 -12 22 -4L32 -8L26 2C20 12 0 16 -14 10L-28 14L-20 4Z"/><path d="M-4 -2C2 -16 12 -22 18 -20C10 -12 6 -6 2 0Z" opacity=".7"/></g>`;
+
+// فرع ياسمين طويل ماشي على خط أفقي (بيتلف بـ transform للجناب)
+const jas=(x,y,r,f,cc)=>{let s='';for(let i=0;i<5;i++){const a=i*72;s+=`<ellipse transform="rotate(${a} ${x} ${y})" cx="${x}" cy="${y-r*.6}" rx="${r*.26}" ry="${r*.6}" fill="${f}"/>`}return s+`<circle cx="${x}" cy="${y}" r="${r*.18}" fill="${cc}"/>`};
+const vine=(len,f,cc,lc)=>{let s=`<path d="M0 0${Array.from({length:Math.ceil(len/80)},(_,i)=>`C${i*80+20} -16 ${i*80+60} 16 ${i*80+80} 0`).join('').replace(/C/g,' C')}" fill="none" stroke="${f}" stroke-width="3"/>`;
+ for(let x=0;x<len;x+=80){const up=(x/80)%2?1:-1;s+=lf(x+30,0,22,up*-55,lc)+lf(x+52,0,18,up*-125,lc)+`<path d="M${x+40} 0q6 ${up*-10} 2 ${up*-20}" stroke="${f}" stroke-width="2" fill="none"/>`+jas(x+42,up*-24,10,f,cc)+lf(x+8,0,16,up*60,lc)+`<path d="M${x+14} 0q-4 ${up*10} 0 ${up*18}" stroke="${f}" stroke-width="2" fill="none"/>`+jas(x+14,up*22,7,f,cc)+`<circle cx="${x+64}" cy="${up*10}" r="3" fill="${f}"/><circle cx="${x+70}" cy="${up*14}" r="2.4" fill="${f}"/>`}return s};
 const pat=(id,w,h,body,bg)=>`<pattern id="${id}" width="${w}" height="${h}" patternUnits="userSpaceOnUse">${bg?`<rect width="${w}" height="${h}" fill="${bg}"/>`:''}${body}</pattern>`;
 const weave=(id,col)=>pat(id,4,4,`<rect width="2" height="2" fill="${col}" opacity=".18"/><rect x="2" y="2" width="2" height="2" fill="${col}" opacity=".18"/>`);
 
@@ -100,7 +105,23 @@ const D=[
  prod:'غرزة الجري أسهل حاجة على الفييا. الخدادية كلها مطرزة بس الغرز قليلة لأنها خطوط متقطعة.',
  tile:(c)=>{let s=`<rect width="400" height="400" fill="${c.D}"/>`;for(let y=0;y<400;y+=100)for(let x=0;x<400;x+=100){s+=`<path d="M${x+50} ${y+30}V${y+70}M${x+30} ${y+50}H${x+70}" stroke="${c.L}" stroke-width="5" stroke-linecap="round"/>`;for(let k=0;k<4;k++)s+=`<path d="M${x+5+k*24} ${y+2}h12M${x+5+k*24} ${y+98}h12" stroke="${c.L}" stroke-width="3" stroke-linecap="round" opacity=".85"/>`}return s},
  sheetSVG:(c)=>`<rect width="400" height="130" fill="${c.M}"/>`,
- cushSVG:(c)=>{let s='';for(let y=20;y<160;y+=34)for(let x=20;x<220;x+=34)s+=`<path d="M${x} ${y-8}V${y+8}M${x-8} ${y}H${x+8}" stroke="${c.D}" stroke-width="2" stroke-dasharray="4 3"/>`;return s}}
+ cushSVG:(c)=>{let s='';for(let y=20;y<160;y+=34)for(let x=20;x<220;x+=34)s+=`<path d="M${x} ${y-8}V${y+8}M${x-8} ${y}H${x+8}" stroke="${c.D}" stroke-width="2" stroke-dasharray="4 3"/>`;return s}},
+{id:'kenar',name:'كنار الياسمين',colours:2,world:'كوفرتات المفارش الكلاسيك بكنار، بروح الياسمين البلدي على الأسوار',
+ spirit:'الكنار هو البطل: فرع ياسمين طويل ماشي داير ما يدور حوالين الكوفرتة، والنص هادي. ورد من غير ما يبقى نقشة مالية الكوفرتة كلها.',
+ constr:'دبل كلوث جاكار بلونين: الفرع والورد بخيط L على أرضية M. النص حبوب صغيرة منسوجة بلون L عشان يبان نسيج مش سادة. الكنار عرضه 30 سم في الأربع جهات، وأركانه مقفولة بزاوية مشطوفة.',
+ rep:'الكنار تكراره 40 سم بالطول (2400 ÷ 400 = 6). النص حبوب كل 2 سم. وده تصميم مكان ثابت (placement) على عرض الكوفرتة كله',
+ finish:'حاشية سادة 3 سم، وقبلها خطين منسوجين بلون الفرع بيقفلوا الكنار',
+ setType:'ملاية أوف وايت + خداديات أوف وايت، الاتنين مطرزين بنفس الفرع',
+ sheet:'ملاية أوف وايت، وعلى القلبة نفس فرع الياسمين متصل بالعرض كله، بلونين (الورد بلون غامق والورق بلون أفتح)',
+ cush:'أوف وايت، وفرع ياسمين طويل ماشي على الحرف التحتاني ويطلع على الجنب لحد نص الخدادية',
+ pack:'علبة بغطا عليها رسمة فرع الياسمين ملفوف حوالين العلبة، وجواها كارت معطر بريحة الياسمين',
+ prod:'الكنار في الأربع جهات محتاج جاكار على العرض كله من غير تكرار في العرض. لازم نعرف من المقاول عدد الخطافات وعرض النول. ولو صعب، يبقى الكنار على الرأس والرجلين بس والجنبين خطين.',
+ cap:'ركن الكوفرتة (حوالي 80 × 80 سم)، لون كافيه',
+ tile:(c)=>{let s=`<rect width="400" height="400" fill="${c.M}"/>`;for(let y=170;y<400;y+=14)for(let x=170;x<400;x+=14)s+=`<circle cx="${x}" cy="${y}" r="1.8" fill="${c.L}" opacity=".9"/>`;
+  s+=`<path d="M14 14H400M14 14V400M22 22H400M22 22V400M150 150H400M150 150V400M142 142H400M142 142V400" stroke="${c.L}" stroke-width="2.5" fill="none"/><path d="M22 22L142 142" stroke="${c.L}" stroke-width="2" stroke-dasharray="5 5"/>`;
+  s+=`<g transform="translate(112 82) scale(1.45)">${vine(210,c.L,c.M,c.L)}</g><g transform="translate(82 112) rotate(90) scale(1.45)">${vine(210,c.L,c.M,c.L)}</g>`+jas(60,60,22,c.L,c.M)+lf(76,44,26,-30,c.L)+lf(44,76,26,120,c.L);return s},
+ sheetSVG:(c)=>`<rect width="400" height="130" fill="${OFF}"/><g transform="translate(0 66)">${vine(400,c.D,OFF,c.M)}</g>`,
+ cushSVG:(c)=>`<g transform="translate(20 130)">${vine(160,c.D,OFF,c.M)}</g><g transform="translate(192 120) rotate(-90)">${vine(80,c.D,OFF,c.M)}</g>`}
 ];
 
 // ---------- رسم ----------
@@ -110,7 +131,7 @@ const setSVG=(d,k)=>{const c=CW[k];const cb=d.cushBg?c[d.cushBg]:OFF;return `<sv
 <g transform="translate(430 10)"><rect width="220" height="160" rx="8" fill="${cb}" stroke="#0002"/><svg width="220" height="160" viewBox="0 0 220 160">${d.cushSVG(c)}</svg><text x="110" y="182" text-anchor="middle" font-size="15" fill="#6b6257">الخدادية 75 × 55</text></g></svg>`};
 const card=(d,i)=>`<section class="card" id="${d.id}"><div class="hd"><span class="num">${i+1}</span><h2>${esc(d.name)}</h2><span class="tag t${d.colours}">${d.colours} لون</span><span class="tag set">${esc(d.setType)}</span></div>
 <p class="spirit">${esc(d.spirit)}</p><div class="world">المرجعية: ${esc(d.world)}</div>
-<div class="grid"><div class="sw">${swatch(d,'CF')}<div class="cap">عينة 40 × 40 سم، لون كافيه</div><div class="chips">${K.map(k=>`<div>${swatch(d,k,64)}<span>${CW[k].n}</span></div>`).join('')}</div></div>
+<div class="grid"><div class="sw">${swatch(d,'CF')}<div class="cap">${esc(d.cap||'عينة 40 × 40 سم، لون كافيه')}</div><div class="chips">${K.map(k=>`<div>${swatch(d,k,64)}<span>${CW[k].n}</span></div>`).join('')}</div></div>
 <div><div class="set">${setSVG(d,'CF')}</div><table>
 <tr><th>النسيج</th><td>${esc(d.constr)}</td></tr><tr><th>التكرار</th><td>${esc(d.rep)}</td></tr><tr><th>التشطيب</th><td>${esc(d.finish)}</td></tr>
 <tr><th>الملاية</th><td>${esc(d.sheet)}</td></tr><tr><th>الخداديات</th><td>${esc(d.cush)}</td></tr><tr><th>التغليف</th><td>${esc(d.pack)}</td></tr><tr><th>الإنتاج</th><td>${esc(d.prod)}</td></tr></table></div></div></section>`;
@@ -126,7 +147,7 @@ main{max-width:1080px;margin:0 auto;padding:28px 18px 60px}h1{font-size:28px;mar
 @media(max-width:760px){.grid{grid-template-columns:1fr}.sum{font-size:12.5px}}`;
 const html=`<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>6 أفكار كوفرتات جديدة</title>
 <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet"><style>${css}</style></head><body><main>
-<h1>6 أفكار جديدة بعيدة عن بعض</h1><p class="lead">قبل أي صور: 6 أفكار، كل واحدة بمرجعية مختلفة، وعدد ألوان مختلف (3 أو 2)، وطريقة طقم مختلفة. ما فيش كرانيش، وما فيش رجوع للعيلات المرفوضة. براويز زي ما هو ومش جوه الأفكار دي.</p>
+<h1>أفكار الكوفرتات الجديدة</h1><p class="lead">قبل أي صور: الأفكار دي، كل واحدة بمرجعية مختلفة، وعدد ألوان مختلف (3 أو 2)، وطريقة طقم مختلفة. ما فيش كرانيش، وما فيش رجوع للعيلات المرفوضة. براويز زي ما هو ومش جوه الأفكار دي.</p>
 <table class="sum"><tr><th>#</th><th>الفكرة</th><th>ألوان النسيج</th><th>المرجعية</th><th>الطقم</th></tr>${D.map((d,i)=>`<tr><td>${i+1}</td><td><a href="#${d.id}">${esc(d.name)}</a></td><td>${d.colours}</td><td>${esc(d.world.split(':')[0])}</td><td>${esc(d.setType)}</td></tr>`).join('')}</table>
 ${D.map(card).join('')}
 <div class="note"><b>لازم يتأكد قبل ما نكمل:</b> الأفكار اللي بلونين ماشية على الدبل كلوث اللي المقاول بيشتغله. أما اللي بتلات ألوان: الكاروه دوبي وخيوط متصبغة، ودي سهلة. الحصى محتاج جاكار بتلات لحمات أو لحمة زيادة. والفركة محتاجة لحمة زيادة للحبوب. كل الألوان HEX تقريبية وبتتطابق على كروت الصباغة.</div>
