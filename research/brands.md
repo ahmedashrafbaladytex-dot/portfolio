@@ -5,10 +5,10 @@
 ## تركي
 | البراند | الأقسام اللي بنراقبها | رابط الأكتر مبيعًا / الجديد | الحالة |
 |---|---|---|---|
-| English Home | ملايات، كوفرتات، مناشف، أطفال | https://www.englishhome.com — كوفرتات: https://www.englishhome.com/c-yatak-odasi/yatak-ortusu (القايمة بتفتح، وصفحات المنتجات مابتتحملش) | اتأكدنا 2026-12-12 |
+| English Home | ملايات، كوفرتات، مناشف، أطفال | https://www.englishhome.com — نيفريسم: https://www.englishhome.com/c-yatak-odasi/nevresim-takimi (اتأكدنا 2026-12-13، صفحات المنتجات مابتتحملش) — كوفرتات: https://www.englishhome.com/c-yatak-odasi/yatak-ortusu (القايمة بتفتح، وصفحات المنتجات مابتتحملش) | اتأكدنا 2026-12-12 |
 | Madame Coco | ملايات، مناشف، جوبير، كوفرتات | https://www.madamecoco.com/nevresim-takimi/ — كوفرتات: https://www.madamecoco.com/yatak-ortusu/ (اتأكدنا 2026-12-12) — مناشف: https://www.madamecoco.com/ceyizlik-havlu/ و https://www.madamecoco.com/havlu/ | اتأكدنا 2026-12-09 |
 | Taç | ملايات مطبوعة، أطفال، كوفرتات | https://www.tac.com.tr (403) | مابيفتحش 2026-12-08 |
-| Karaca Home | ملايات، كوفرتات، مناشف، جوبير | https://www.karaca.com/nevresim-takimi (صفحات المنتجات بتفتح، صفحة «dantelli-nevresim-takimi» طلعت 404، والصور على cdn.karaca.com محجوبة). موديلات الدانتيل بنتابعها على Akakçe: https://www.akakce.com/nevresim-takimi/dantelli-nevresim-takimi,11.html — كوفرتات: https://www.karaca.com/yatak-ortuleri (اتأكدنا 2026-12-12) | اتأكدنا 2026-12-12 |
+| Karaca Home | ملايات، كوفرتات، مناشف، جوبير | https://www.karaca.com/nevresim-takimi (اتأكدنا 2026-12-13، والمطرز على Akakçe: https://www.akakce.com/nevresim-takimi/nakisli-nevresim-takimi.html) (صفحات المنتجات بتفتح، صفحة «dantelli-nevresim-takimi» طلعت 404، والصور على cdn.karaca.com محجوبة). موديلات الدانتيل بنتابعها على Akakçe: https://www.akakce.com/nevresim-takimi/dantelli-nevresim-takimi,11.html — كوفرتات: https://www.karaca.com/yatak-ortuleri (اتأكدنا 2026-12-12) | اتأكدنا 2026-12-12 |
 | Özdilek | مناشف جاكار، ملايات | https://www.ozdilekteyim.com/havlu (بتفتح على خط Cottons & Clouds) | اتأكدنا 2026-12-09 |
 | Linens | ملايات فاخرة، مناشف، جوبير | https://www.linens.com.tr (403) | مابيفتحش 2026-12-08 |
 | Chakra | ملايات قطن، مناشف | https://www.chakra.com.tr/bebek-cocuk/bebek-nevresimi/ (كانت فاضية 2026-12-08) — مناشف: https://www.chakra.com.tr/havlu | اتأكدنا 2026-12-09 |
@@ -24,7 +24,7 @@
 | Dantela / Dantela Vita | نيفريسم قطن ساتان مطرز ومشغول بالدانتيل | مالقيناش موقع رسمي (البايع على Hepsiburada اسمه «dantelastore»). بنتابعه على Akakçe: https://www.akakce.com/nevresim-takimi/dantela,4.html | الموقع الرسمي لسه (Akakçe اتأكد 2026-12-10) |
 | Tivolyo Home | بيكيه، نيفريسم | https://tivolyohome.com (ظهر في البحث، مافتحناهوش) | لسه |
 | Clasy | نيفريسم، جوبير | (ظهر في قسم «Güpürlü» على Trendyol حسب نتيجة البحث، و Trendyol بيرجّع 403) | لسه |
-| Cotton Box | نيفريسم | (ظهر اسمه في البحث بس) | لسه |
+| Cotton Box | نيفريسم مطرز (3D Nakışlı، Puff) | على Akakçe: https://www.akakce.com/nevresim-takimi/en-ucuz-cotton-box-perla-3d-nakisli-saten-fiyati,538822329.html | الموقع الرسمي لسه (Akakçe اتأكد 2026-12-13) |
 | Nazik Home | نيفريسم دانتيل + بيكيه (طقم 7 قطع) | على Akakçe بس: https://www.akakce.com/nevresim-takimi/en-ucuz-nazik-home-juliette-dantelli-ve-pike-7-parca-seti-krem-cift-kisilik-fiyati,792727556.html | الموقع الرسمي لسه |
 
 ## أوروبي
@@ -53,11 +53,11 @@
 | البراند | البلد | الحالة |
 |---|---|---|
 | Frette | إيطاليا | اتأكدنا 2026-12-08: https://www.frette.com/en_US/bed-linens (بيعمل مفروشات ومناشف). اتدرس 2026-12-08 |
-| Pratesi | إيطاليا | مابيفتحش 2026-12-09 (pratesi.com) |
-| Rivolta Carmignani | إيطاليا | مابيفتحش 2026-12-09 |
+| Pratesi | إيطاليا | مابيفتحش مرتين (2026-12-09، و2026-12-13: /en/bed-linens طلعت 404). يتشال من الدور |
+| Rivolta Carmignani | إيطاليا | اتأكدنا 2026-12-13: https://www.rivoltacarmignani.com (الرئيسية فتحت، ومكتوب فيها «ricamo manuale» و«dal 1867»). لسه مااتدرسش، وهو الجاي في الدور |
 | Society Limonta | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
 | Bellora | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
-| D. Porthault | فرنسا | مابيفتحش 2026-12-09 (dporthaultparis.com) |
+| D. Porthault | فرنسا | اتأكدنا 2026-12-13: https://dporthaultparis.com/collections/bed-linens-all/Embroidered-Bed-Linens (مفروشات مطرزة ومطبوعة ومناشف). اتدرس 2026-12-13. صور المنتجات ماتحملتش |
 | Alexandre Turpault | فرنسا | اتأكدنا 2026-12-09: https://www.alexandre-turpault.com/fr/linge-de-bain/serviettes-de-bain.html (مفروشات ومناشف). اتدرس 2026-12-09 |
 | Yves Delorme | فرنسا | مابيفتحش مرتين (2026-12-08 و 2026-12-10). يتشال من الدور لحد ما الشبكة تسمح |
 | Linens (الخط الفاخر) | تركيا | لسه |

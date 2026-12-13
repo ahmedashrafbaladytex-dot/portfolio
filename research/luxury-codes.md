@@ -34,3 +34,11 @@
 - Frette: ماشفناهوش (صفحة Gift Guide ماوضحتش شكل التغليف) – غير مؤكد (Frette، 2026-12-08، https://www.frette.com/en_US/frette-art-of-gifting).
 - «Des emballages éco-conçus» مكتوبة في صفحة المنتج، والشكل ماشفناهوش: غير مؤكد (Alexandre Turpault، 2026-12-09، https://www.alexandre-turpault.com/fr/at-essentiel-svb-serviette-de-bain-en-coton-biologique-gots-essentiel.html).
 - Descamps: ماشفناهوش – غير مؤكد (2026-12-12).
+
+## D. Porthault (فرنسا، اتدرس 2026-12-13)
+المصادر: https://dporthaultparis.com/products/fleurs-et-papillons-pink-yellow-green-emb-bed-linens ، https://dporthaultparis.com/collections/bed-linens-all/Embroidered-Bed-Linens ، https://dporthaultparis.com/pages/sets-and-standard-sizes
+- **الخامات:** «100% Egyptian cotton or Belgian linen on extra wide looms and cut generously». القطن المصري نفسه كود فخامة.
+- **التطريز:** «hand-embroidery on white cotton percale»، والتطريز على أرضية بيضا. وفي الكوي: «place face down on a terry towel so that the decoration will "pop out"»، يعني البروز جزء من الجمال. شكل الغرزة نفسه ماشفناهوش (الصور ماتحملتش).
+- **الأسماء من الطبيعة:** Fleurs d'Avril، Fleurs de Pêcher، Canopée، Orchidée، Tempête Tropicale، Guirlande Blanche، Eventail، Art Déco، Mariage.
+- **الطقم والتشطيب:** الطقم = ملاية فوقانية + ملاية تحتانية + 2 مخدة، والكفر بيتباع لوحده، و«piped edging and button closure». السعر: Fleurs et Papillons بـ $2,850.
+- **التغليف والتخزين:** «wrapping them gently in white cotton, muslin or acid-free paper. Please avoid plastic bag»، و«lavender sachets». شكل العلبة نفسه: غير مؤكد.
