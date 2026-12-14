@@ -42,3 +42,15 @@
 - **الأسماء من الطبيعة:** Fleurs d'Avril، Fleurs de Pêcher، Canopée، Orchidée، Tempête Tropicale، Guirlande Blanche، Eventail، Art Déco، Mariage.
 - **الطقم والتشطيب:** الطقم = ملاية فوقانية + ملاية تحتانية + 2 مخدة، والكفر بيتباع لوحده، و«piped edging and button closure». السعر: Fleurs et Papillons بـ $2,850.
 - **التغليف والتخزين:** «wrapping them gently in white cotton, muslin or acid-free paper. Please avoid plastic bag»، و«lavender sachets». شكل العلبة نفسه: غير مؤكد.
+
+## Rivolta Carmignani (إيطاليا، من 1867، اتدرس 2026-12-14)
+المصادر: https://www.rivoltacarmignani.com ، https://www.rivoltacarmignani.com/collezioni/collezioni-casa/lounge/ ، https://www.rivoltacarmignani.com/collezioni/collezioni-casa/decoro-sateen/ ، https://www.rivoltacarmignani.com/manifattura/ ، https://www.rivoltacarmignani.com/guida-alla-cura/
+- **لغة الفندق:** «ambasciatrice del made in Italy presso i più prestigiosi hotel»، ولوجوهات فنادق على الرئيسية (Four Seasons Milano، وBulgari Roma، وAman Rosa Alpina، وغيرهم).
+- **تفصيلة واحدة على السادة:** Lounge «tinta unita, in un'ampia palette cromatica»، وحرفها «bordo ricamato a punto Bourdon "capovolto"». خط كامل مبني على تشطيب حرف واحد.
+- **الخامة بالرقم:** «raso di puro cotone a fibra lunga (300 fili al pollice)»، وDecoro Sateen «raso di puro cotone (300TC)».
+- **القديم بلغة جديدة:** «antichi ricami acquisiscono un aspetto di grande contemporaneità»، و«centenario archivio di decori e di ricami».
+- **الصنعة:** «taglio, orlatura e ricamo manuale» مع «telai di ultima generazione»، ومن أول الخيط لحد الجاكار جوه المصنع.
+- **الشهادات:** OEKO-TEX Standard 100، وSTeP (أول شركة في إيطاليا، 2014)، وGOTS.
+- **الأسعار:** Lounge parure copripiumino من €355، وDecoro Sateen parure lenzuola €390، وClassic €660، وLazy Silk €2,730.
+- **العناية:** «Nel caso in cui siano presenti stampe e ricami si consiglia di stirare il capo al rovescio»، و«sacchetti di lavanda e saponette profumate» في الدولاب.
+- **التصوير والتغليف:** ماشفناهمش (صور المنتجات مااتقرتش). غير مؤكد.

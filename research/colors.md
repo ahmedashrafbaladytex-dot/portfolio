@@ -9,7 +9,7 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-13 (83 مشاهدة من 5 تشغيلات، 21 براند). النهارده زاد: Beyaz 9 منتجات (Karaca 3، وMadame Coco، وCotton Box، وDantela Sombre، وEnglish Home Chain، وD. Porthault، وPupilla Freya Ekru)، وBej 3، وGri 1، وMint/Haki/Petrol Yeşili 3. وGold أول مرة (من اسم English Home Chain). ولسه مفيش صفحة «أكتر مبيعًا» اتفتحت، بس أول صفحة Nakışlı على Akakçe اتسجلت.
+**آخر تحديث:** 2026-12-14 (93 مشاهدة من 6 تشغيلات، 22 براند). النهارده زاد: Bej 2 (Madame Coco Arsene وDelisle)، وPudra/Pembe 2 (Ancelina، وÖzdilek Nemesia)، وBeyaz 1 (Karaca Herbal)، وSarı 1 (Karaca Loretta) فالأصفر اترقّى لـ 4 براندات، وسيج 1 (بيكيه Herbal، صورة). وRivolta Carmignani (فاخر) من غير أسماء ألوان.
 
 ## ألوان الإنتاج الخمسة للكوفرتات (قرار صاحب الشغل، 2026-12-11)
 **كل موديل كوفرتة بيتعمل بـ 5 ألوان:** أوف وايت، وكافيه، ورصاصي، وموف غامق، وكشمير. وفي الكوفرتة الواحدة بنستخدم 2–3 درجات من نفس اللون، فاتحة وأساسية وغامقة، عشان قاعدة الـ 2–3 ألوان تفضل ماشية.
@@ -49,16 +49,16 @@
 ## شغال فعلًا
 | اللون | HEX تقريبي | عدد البراندات | البراندات | عدد المنتجات | أول ظهور |
 |---|---|---|---|---|---|
-| أبيض لبني (White / Milk / Cream / Beyaz / Ekru / Krem / Blanc) | `#F5F0E6` | 11 | IKEA، Frette، Maribor، Madame Coco، Özdilek، Alexandre Turpault، Karaca، Chakra، Cotton Box، English Home، D. Porthault (+ Krem عند Nazik Home، و Beyaz عند Dantela، و Ekru عند Pupilla) | 37 | 2026-12-08 |
-| بيج رملي (Beige / Tan / Bej / Açıkbej) | `#CDB79E` | 8 | Frette، Dantela، Maribor، Madame Coco، Özdilek، Chakra، Pupilla، Karaca | 18 | 2026-12-08 |
-| وردي بودرة (Pink / Pudra) | `#F2C4CE` | 5 | Dunelm، IKEA، Pupilla، Madame Coco، Karaca (+ Dantela Lavinya Pudra من القايمة، و Kaşmir Home) | 14 | 2026-12-08 |
-| أخضر نعناعي / Sage (Green / Mint / Eucalyptus / Seladon) | `#A9BFA0` | 7 | IKEA، Dunelm، Maribor (صورة)، Dantela (Mint، و Veria Mint 2026-12-13)، Chakra (Seladon)، Pupilla (Mint، و Freya Haki)، English Home (Petrol Yeşili من الاسم) (+ Eucalyptus عند Alexandre Turpault) | 9 | 2026-12-08 |
+| أبيض لبني (White / Milk / Cream / Beyaz / Ekru / Krem / Blanc) | `#F5F0E6` | 11 | IKEA، Frette، Maribor، Madame Coco، Özdilek، Alexandre Turpault، Karaca، Chakra، Cotton Box، English Home، D. Porthault (+ Krem عند Nazik Home، و Beyaz عند Dantela، و Ekru عند Pupilla) | 38 | 2026-12-08 |
+| بيج رملي (Beige / Tan / Bej / Açıkbej) | `#CDB79E` | 8 | Frette، Dantela، Maribor، Madame Coco، Özdilek، Chakra، Pupilla، Karaca | 20 | 2026-12-08 |
+| وردي بودرة (Pink / Pudra) | `#F2C4CE` | 6 | Dunelm، IKEA، Pupilla، Madame Coco، Karaca، Özdilek (Nemesia Pembe، 2026-12-14) (+ Dantela Lavinya Pudra من القايمة، و Kaşmir Home) | 16 | 2026-12-08 |
+| أخضر نعناعي / Sage (Green / Mint / Eucalyptus / Seladon) | `#A9BFA0` | 7 | IKEA، Dunelm، Maribor (صورة)، Dantela (Mint، و Veria Mint 2026-12-13)، Chakra (Seladon)، Pupilla (Mint، و Freya Haki)، English Home (Petrol Yeşili من الاسم) (+ Eucalyptus عند Alexandre Turpault) | 10 | 2026-12-08 |
 | أزرق / كحلي (Blue / Lacivert / Koyu Mavi / Minuit) | `#2E3B5C` | 5 | IKEA، Dunelm، Dantela، Özdilek، Madame Coco | 6 | 2026-12-08 |
 | رمادي حجري فاتح (Slate / Açık Gri / Soft Gri / Sıcak Gri / Soğuk Gri / Gris galet / Taş) | `#B9B6AE` | 6 | Frette، Madame Coco، Özdilek، Chakra، Alexandre Turpault، Karaca (Carmine Gri، و Kaşmir Home Freya Taş و Infinity Gri)، و Madame Coco Modena Gri | 13 | 2026-12-08 |
 | طوبي قرفة (Kiremit / Tarçın / Argile) | `#B5653F` | 3 | Madame Coco، Chakra، Alexandre Turpault | 5 | 2026-12-09 |
 | فيزون / موكا (Vizon / Kapiçino / Kahve) | `#9C8473` | 3 | Dantela، Chakra، Pupilla | 4 | 2026-12-08 |
 | أنتراسيت (Antrasit / Graphite) | `#3E4042` | 3 | Madame Coco (من القايمة)، Alexandre Turpault (اسم لون)، Dantela (Veria و Efra من القايمة) | 4 | 2026-12-09 (اترقّى 2026-12-10) |
-| أصفر (Yellow / Sarı / Jaune pollen) | `#F3DC8C` | 3 | IKEA، Alexandre Turpault (اسم لون)، Dantela (Lavinya Sarı من القايمة) | 3 | 2026-12-08 (اترقّى 2026-12-10، على الحد) |
+| أصفر (Yellow / Sarı / Jaune pollen) | `#F3DC8C` (للباليتة الهادية `#E9CF7A`) | 4 | IKEA، Alexandre Turpault (اسم لون)، Dantela (Lavinya Sarı من القايمة)، Karaca (Loretta Sarı، 2026-12-14) (+ Pupilla «Mimoza» من الاسم بس) | 4 | 2026-12-08 (اترقّى 2026-12-10، واتثبت 2026-12-14) |
 
 ## موضة
 | اللون | HEX تقريبي | البراندات | ملاحظة |
@@ -90,3 +90,7 @@
 ## باليتة 2026-12-13 (ملايات مطرزة)
 أوف وايت فاتح `#F8F5EF` (شغال، 37، أرضية كل الملايات المطرزة الأكتر طلبًا)، وكشمير `#D6C2B2` (شغال، 18)، وبودرة `#E6CFC9` (شغال، 14)، ورصاصي حجري `#A2A3A0` (شغال، 13)، وسيج `#A9BFA0` (شغال، 9، كخيط للورق والعيدان)، وكابتشينو `#A78C74` (شغال، 4، لتفاصيل التطريز). المصدر: أسماء الألوان في الصفحات، مش كتالوج صبغة.
 - **D. Porthault (فاخر):** التطريز على «white cotton percale». الأرضية البيضا هي الكود.
+
+## باليتة 2026-12-14 (ملايات مطبوعة)
+أوف وايت فاتح `#F8F5EF` (شغال، 38، أرضية Loretta وHerbal)، وسيج `#A9BFA0` (شغال، 10، ورق وعيدان)، وأصفر ميموزا هادي `#E9CF7A` (شغال، 4 براندات، نقط صغيرة بس مش أرضية)، وبودرة `#E6CFC9` (شغال، 16)، وكشمير `#D6C2B2` (شغال، 20)، ورصاصي حجري `#A2A3A0` (شغال، 13، للخط الرفيع). المصدر: أسماء الألوان في الصفحات، وبالعين من صورتين (Loretta وHerbal)، مش كتالوج صبغة.
+- **ملاحظة:** المطبوع الأرخص عند Madame Coco (Ancelina وDelisle) فيه 65% بوليستر. وده بيأثر على شكل اللون: البيجمنت على المخلوط بيطلع أفتح. الكود يتطابق على قماشنا القطن 100%.
