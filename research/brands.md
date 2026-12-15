@@ -10,7 +10,7 @@
 | Taç | ملايات مطبوعة، أطفال، كوفرتات | https://www.tac.com.tr (403) | مابيفتحش 2026-12-08 |
 | Karaca Home | ملايات، كوفرتات، مناشف، جوبير | https://www.karaca.com/nevresim-takimi (اتأكدنا 2026-12-13، والمطرز على Akakçe: https://www.akakce.com/nevresim-takimi/nakisli-nevresim-takimi.html) (صفحات المنتجات بتفتح، صفحة «dantelli-nevresim-takimi» طلعت 404، والصور على cdn.karaca.com اتحملت 2026-12-14). المطبوع على Akakçe: https://www.akakce.com/nevresim-takimi/baskili-nevresim-takimi.html (اتأكدنا 2026-12-14). موديلات الدانتيل بنتابعها على Akakçe: https://www.akakce.com/nevresim-takimi/dantelli-nevresim-takimi,11.html — كوفرتات: https://www.karaca.com/yatak-ortuleri (اتأكدنا 2026-12-12) | اتأكدنا 2026-12-12 |
 | Özdilek | مناشف جاكار، ملايات | https://www.ozdilekteyim.com/havlu (بتفتح على خط Cottons & Clouds) | اتأكدنا 2026-12-09 |
-| Linens | ملايات فاخرة، مناشف، جوبير | https://www.linens.com.tr (403) | مابيفتحش 2026-12-08 |
+| Linens | ملايات فاخرة، مناشف، جوبير | https://www.linens.com.tr (فتح 2026-12-15) — أطفال: https://www.linens.com.tr/bebek-cocuk (أغلبه مرخص) — Tencel: https://www.linens.com.tr/tencel-koleksiyon-urunleri — Mix&Match: https://www.linens.com.tr/linens-mixmatch-koleksiyonu | اتأكدنا 2026-12-15 |
 | Chakra | ملايات قطن، مناشف | https://www.chakra.com.tr/bebek-cocuk/bebek-nevresimi/ (كانت فاضية 2026-12-08) — مناشف: https://www.chakra.com.tr/havlu | اتأكدنا 2026-12-09 |
 | Bella Maison | ملايات، كوفرتات | (مافتحتش) | مابيفتحش 2026-12-08 |
 
@@ -24,7 +24,7 @@
 | Dantela / Dantela Vita | نيفريسم قطن ساتان مطرز ومشغول بالدانتيل | مالقيناش موقع رسمي (البايع على Hepsiburada اسمه «dantelastore»). بنتابعه على Akakçe: https://www.akakce.com/nevresim-takimi/dantela,4.html | الموقع الرسمي لسه (Akakçe اتأكد 2026-12-10) |
 | Tivolyo Home | بيكيه، نيفريسم | https://tivolyohome.com (ظهر في البحث، مافتحناهوش) | لسه |
 | Clasy | نيفريسم، جوبير | (ظهر في قسم «Güpürlü» على Trendyol حسب نتيجة البحث، و Trendyol بيرجّع 403) | لسه |
-| Cotton Box | نيفريسم مطرز (3D Nakışlı، Puff) | على Akakçe: https://www.akakce.com/nevresim-takimi/en-ucuz-cotton-box-perla-3d-nakisli-saten-fiyati,538822329.html | الموقع الرسمي لسه (Akakçe اتأكد 2026-12-13) |
+| Cotton Box | نيفريسم مطرز (3D Nakışlı، Puff)، وبيبي مطرز (Cuddly، وPunch): أول 4 في «الأكتر شراءً» في https://www.akakce.com/bebek-nevresim-takimi/nakisli-bebek-nevresim-takimi.html (اتأكدنا 2026-12-15) | على Akakçe: https://www.akakce.com/nevresim-takimi/en-ucuz-cotton-box-perla-3d-nakisli-saten-fiyati,538822329.html | الموقع الرسمي لسه (Akakçe اتأكد 2026-12-13) |
 | Nazik Home | نيفريسم دانتيل + بيكيه (طقم 7 قطع) | على Akakçe بس: https://www.akakce.com/nevresim-takimi/en-ucuz-nazik-home-juliette-dantelli-ve-pike-7-parca-seti-krem-cift-kisilik-fiyati,792727556.html | الموقع الرسمي لسه |
 
 ## أوروبي
@@ -32,7 +32,7 @@
 |---|---|---|---|
 | Zara Home | كل الأقسام | (403) | مابيفتحش 2026-12-08 |
 | H&M Home | ملايات، أطفال | (البروكسي رافض) | مابيفتحش 2026-12-08 |
-| IKEA | ملايات، مناشف، أطفال | https://www.ikea.com/gb/en/cat/childrens-bed-linen-18776/ | اتأكدنا 2026-12-08 |
+| IKEA | ملايات، مناشف، أطفال | https://www.ikea.com/gb/en/cat/childrens-bedding-18776/ (الرابط القديم بيحوّل عليه، 2026-12-15) | اتأكدنا 2026-12-08 |
 | JYSK | كوفرتات، ملايات | (مافتحتش) | مابيفتحش 2026-12-08 |
 | Dunelm (UK) | ملايات، كوفرتات، مناشف | https://www.dunelm.com/category/kids/kids-bedding — كوفرتات: https://www.dunelm.com/category/home-and-furniture/bedding/bedspreads | اتأكدنا 2026-12-12 |
 | Next Home (UK) | ملايات، أطفال | (Access Denied) | مابيفتحش 2026-12-08 |
@@ -60,10 +60,17 @@
 | D. Porthault | فرنسا | اتأكدنا 2026-12-13: https://dporthaultparis.com/collections/bed-linens-all/Embroidered-Bed-Linens (مفروشات مطرزة ومطبوعة ومناشف). اتدرس 2026-12-13. صور المنتجات ماتحملتش |
 | Alexandre Turpault | فرنسا | اتأكدنا 2026-12-09: https://www.alexandre-turpault.com/fr/linge-de-bain/serviettes-de-bain.html (مفروشات ومناشف). اتدرس 2026-12-09 |
 | Yves Delorme | فرنسا | مابيفتحش مرتين (2026-12-08 و 2026-12-10). يتشال من الدور لحد ما الشبكة تسمح |
-| Linens (الخط الفاخر) | تركيا | لسه |
+| Linens (الخط الفاخر) | تركيا | اتأكدنا 2026-12-15: https://www.linens.com.tr (بريميوم من مجموعة Zorlu/Taç أكتر منه فاخر). اتدرس 2026-12-15. الجاي في الدور: Frette تاني (صفحة أطفال مفيش: /en_US/kids طلعت 410)، أو Alexandre Turpault |
 | Chakra | تركيا | اتأكدنا 2026-12-10: https://www.chakra.com.tr/yatak-odasi. اتدرس 2026-12-10 (بريميوم أكتر منه فاخر) |
 | Descamps | فرنسا | اتأكدنا 2026-12-12: https://www.descamps.com/fr/univers-descamps/descamps/notre-savoir-faire. اتدرس 2026-12-12 |
 | — براندات مصرية فاخرة — | مصر | **الفريق يدوّر عليها ويضيفها** بعد ما يتأكد من موقعها الرسمي ومنتجاتها. ماحطّتش أسماء لأني مش متأكد منها |
 
 ## توزيع البراندات على أيام الأسبوع
 عشان ندخل في العمق ونوفّر وقت، كل يوم نختار من **3 لـ 5 براندات** على حسب القسم (2–3 تركي و1–2 أوروبي)، ونلف عليهم بحيث كل براند ياخد دوره خلال أسبوعين. والبراند اللي موقعه مابيفتحش مرتين ورا بعض، نكتب جنبه «مابيفتحش» ونستبدله بغيره.
+
+## روابط الأطفال (اتأكدنا 2026-12-15)
+- Akakçe بيبي (كل البراندات): https://www.akakce.com/bebek-nevresim-takimi.html — المطرز: https://www.akakce.com/bebek-nevresim-takimi/nakisli-bebek-nevresim-takimi.html (فيه قايمة «الأكتر شراءً») — Karaca بيبي: https://www.akakce.com/bebek-nevresim-takimi/karaca-home.html — أطفال سنجل: https://www.akakce.com/nevresim-takimi/cocuk-nevresim-takimi.html
+- Karaca أطفال: https://www.karaca.com/cocuk-nevresim-takimi (نص بس، من غير منتجات)
+- Chakra بيبي: لسه «0 Ürün» (2026-12-15)
+- Dunelm: صفحات المنتجات بتفتح، والصور (images.dunelm.com) محجوبة على شبكتنا
+- صور Akakçe بتتحمل من cdn.akakce.com/z/<براند>/<اسم المنتج>.jpg

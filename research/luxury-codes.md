@@ -54,3 +54,14 @@
 - **الأسعار:** Lounge parure copripiumino من €355، وDecoro Sateen parure lenzuola €390، وClassic €660، وLazy Silk €2,730.
 - **العناية:** «Nel caso in cui siano presenti stampe e ricami si consiglia di stirare il capo al rovescio»، و«sacchetti di lavanda e saponette profumate» في الدولاب.
 - **التصوير والتغليف:** ماشفناهمش (صور المنتجات مااتقرتش). غير مؤكد.
+
+## Linens (تركيا، Zorlu Tekstil، اتدرس 2026-12-15) — بريميوم أكتر منه فاخر
+المصادر: https://www.linens.com.tr/ ، https://www.linens.com.tr/linens-mixmatch-koleksiyonu ، https://www.linens.com.tr/tencel-koleksiyon-urunleri ، https://www.linens.com.tr/linens-x-tencel-lyocell-cift-kisilik-nevresim-kilifi-yesil-p-176 ، https://www.linens.com.tr/linens-bambu-luxury-bebek-yorgan-p-2480 ، https://www.linens.com.tr/bebek-cocuk
+- **Mix&Match:** 78 منتج بيتباعوا قطعة قطعة (ملاية، وكفر، ومخدات) بألوان سادة زي «Taş». الزبون بيكوّن الطقم، والبراند بيبيع اللون والخامة.
+- **الخامة هي اسم الخط:** «Linens x TENCEL™ Lyocell»، و«%100 Lyocell». الكفر الدبل بـ 8,290 TL (4,145 في السلة). الألوان: Rose، وYeşil، وAntrasit، وBej، وBeyaz، وGri.
+- **الشهادة في وصف قسم البيبي:** «GOTS (Global Organic Textile Standart)».
+- **العبوة مكتوبة في صفحة المنتج:** «Ambalaj Notu: Tela Çanta» (لحاف البيبي Bambu Luxury بـ 5,590 TL).
+- **العناية نقطة نقطة:** «40 °C de yıkama yapınız»، و«Ağartıcı kullanmayınız»، و«Orta sıcaklıkta ütüleme».
+- **الأطفال عندهم مرخص في الأغلب** (Disney، وStar Wars، وBeşiktaş). يعني الأطفال الهادي الغير مرخص فرصة.
+- **التصوير وشكل العبوة:** ماشفناهمش. غير مؤكد.
+
