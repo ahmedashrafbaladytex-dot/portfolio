@@ -9,7 +9,7 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-15 (104 مشاهدة من 7 تشغيلات، 26 براند). النهارده زاد: Bej/Krem 3 (Cotton Box Lamp، وClever، وKiddo)، وBeyaz 1 (Bonic)، وPudra 1 (Clasy)، وYeşil 1 (Özdilek Petit Jardinier)، وTuruncu/قرفة 2 (Cotton Box Clever وبايبينج Kiddo، صور) فالقرفة بقت عند 4 براندات، وأصفر مسطردة 1 (Karaca Sunshine، صورة). وLinens (Tencel): Rose، وYeşil، وAntrasit، وBej، وBeyaz، وGri.
+**آخر تحديث:** 2026-12-16 (124 مشاهدة من 8 تشغيلات، 27 براند). النهارده (مناشف) زاد: Bej 5 (Karaca Hereke، وÖzdilek Waffle، وEcocotton Masal، وPupilla Luiza، وFrette Savage Beige)، وBeyaz/Krem/Milk 6، وGri/Slate 4 (Karaca، وMadame Coco Ryella، وChristy، وFrette)، و**Haki/Khaki 3** (Madame Coco Selmor، وChristy Brixton، وأخضر Özdilek Woven بالصورة) فالزيتي اترقّى لـ «شغال»، و**Mürdüm** ظهر عند 3 براندات (Pupilla، وÖzdilek، وKaraca) فدخل «شغال» على طول، وPudra 1 (Karaca Aya)، وLacivert 2 (Özdilek Wave، وBoğa Burç)، وTarçın 1 (Chakra Lora). وFrette: Camel وVerdigris.
 
 ## ألوان الإنتاج الخمسة للكوفرتات (قرار صاحب الشغل، 2026-12-11)
 **كل موديل كوفرتة بيتعمل بـ 5 ألوان:** أوف وايت، وكافيه، ورصاصي، وموف غامق، وكشمير. وفي الكوفرتة الواحدة بنستخدم 2–3 درجات من نفس اللون، فاتحة وأساسية وغامقة، عشان قاعدة الـ 2–3 ألوان تفضل ماشية.
@@ -59,11 +59,14 @@
 | فيزون / موكا (Vizon / Kapiçino / Kahve) | `#9C8473` | 3 | Dantela، Chakra، Pupilla | 4 | 2026-12-08 |
 | أنتراسيت (Antrasit / Graphite) | `#3E4042` | 3 | Madame Coco (من القايمة)، Alexandre Turpault (اسم لون)، Dantela (Veria و Efra من القايمة) | 4 | 2026-12-09 (اترقّى 2026-12-10) |
 | أصفر (Yellow / Sarı / Jaune pollen) | `#F3DC8C` (للباليتة الهادية `#E9CF7A`) | 4 | IKEA، Alexandre Turpault (اسم لون)، Dantela (Lavinya Sarı من القايمة)، Karaca (Loretta Sarı، 2026-12-14) (+ Pupilla «Mimoza» من الاسم بس) | 4 | 2026-12-08 (اترقّى 2026-12-10، واتثبت 2026-12-14) |
+| زيتي / كاكي (Olive / Yağ Yeşili / Haki / Khaki) | `#7A7A4E` | 5 | Maribor (صورة)، Chakra (مناشف، وبيكيه Lillia)، Pupilla (Freya Haki)، Madame Coco (Selmor Haki، 2026-12-16)، Christy (Brixton Khaki، 2026-12-16) (+ Özdilek Woven أخضر غامق بالصورة) | 7 | 2026-12-08 (اترقّى 2026-12-16) |
+| مُردُم (Mürdüm، برقوقي مطفي) | `#74586A` (من معنى الاسم، غير مؤكد) | 3 | Pupilla (Luiza Mürdüm)، Özdilek (Ditsy وBlossom، من أسماء Akakçe)، Karaca (Lina Peştamal Mürdüm) | 4 | 2026-12-16 |
 
 ## موضة
 | اللون | HEX تقريبي | البراندات | ملاحظة |
 |---|---|---|---|
-| زيتي / كاكي (Olive / Yağ Yeşili / Haki) | `#7A7A4E` | Maribor (صورة)، Chakra (مناشف، وبيكيه Lillia)، Pupilla (Freya Haki، 2026-12-13) | بقى عند 3 براندات، بس 3 منتجات بس، فلسه على الحد. لو ظهر تاني يترقّى لـ «شغال» |
+| كاميل (Camel، كخيط تطريز) | `#C4A27A` | Frette (Triplo Bourdon Bianco/Camel، وLozenge بالصورة)، و English Home (Gold، من الاسم) | جديد 2026-12-16. للتطريز بس |
+| فيرديجري (Verdigris، أخضر نحاسي مطفي) | `#6F8F86` | Frette (Unito، وLozenge Milk-Verdigris، و«Shop by color») | جديد 2026-12-16، فاخر. HEX من معنى الاسم |
 | ورد رمادي (Küllü Gül) | `#C9A9A6` | Chakra (بيكيه Lillia، ونيفريسم Bambu) | جديد 2026-12-10. HEX من معنى الاسم «وردة رمادي»، مش من صورة |
 | طين (Kil) | `#B89A85` | Chakra (بيكيه Lillia، وبيكيه Marfa، ونيفريسم Bambu) | جديد 2026-12-10. HEX من معنى الاسم، غير مؤكد |
 | تركواز مدخّن (Duman Turkuaz) | `#7FA3A3` | Chakra (Lillia، Marfa، Bambu) | جديد 2026-12-10. أهدى من التركواز اللي في «موجود» |
@@ -98,3 +101,7 @@
 ## باليتة 2026-12-15 (ملايات أطفال)
 أوف وايت فاتح `#F8F5EF` (شغال، 41، القلبة والأرضية)، وكشمير `#D6C2B2` (شغال، 23، جسم الملاية زي Cotton Box Lamp)، وبودرة `#E6CFC9` (شغال، 18)، وسيج `#A9BFA0` (شغال، 11، حروف «أبجد»)، وأصفر ميموزا هادي `#E9CF7A` (شغال، 5، نقط صغيرة وملاية سادة زي Karaca Sunshine)، وقرفة هادية `#B97A57` (شغال، 4 براندات، 7 منتجات، اترقّت النهارده بـ Cotton Box). المصدر: أسماء الألوان في الصفحات، وبالعين من 6 صور، مش كتالوج صبغة.
 - **ملاحظة:** في البيبي التركي الأكتر مبيعًا، الكفر لونين: أبيض + لون واحد (Bej، أو Pembe، أو Turuncu). ده نفس كود «أبيض مع لون واحد» اللي في «موضة».
+
+## باليتة 2026-12-16 (مناشف)
+أبيض لبني `#F5F0E6` (شغال، 44، أرضية «كركديه» و«لوز»)، وبيج رملي `#CDB79E` (شغال، 25)، ورمادي حجري `#A2A3A0` (شغال، 17)، وزيتي `#7A7A4E` (**شغال، اترقّى النهارده**، 7)، ومُردُم `#74586A` (**شغال، جديد**، 4، أقرب لون في السوق للموف الغامق بتاعنا)، وكاميل `#C4A27A` (موضة، 2، خيط تطريز بس). المصدر: أسماء الألوان في الصفحات، وبالعين من 9 صور (Karaca، وAkakçe، وFrette)، مش كتالوج صبغة.
+- **ملاحظة:** في المناشف التركي الشعبية لون واحد قوي (أخضر غامق، وطوبي، وكحلي) أكتر من الملايات. وFrette وKaraca: لون محايد + شريط أو خيط أفتح.

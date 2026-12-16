@@ -65,3 +65,14 @@
 - **الأطفال عندهم مرخص في الأغلب** (Disney، وStar Wars، وBeşiktaş). يعني الأطفال الهادي الغير مرخص فرصة.
 - **التصوير وشكل العبوة:** ماشفناهمش. غير مؤكد.
 
+
+## Frette – المناشف (إيطاليا، اتدرس 2026-12-16؛ الملايات اتدرست 2026-12-08)
+المصادر: https://www.frette.com/en_US/best-sellers-bath ، https://www.frette.com/en_US/lozenge-embroidery-bath-towel.html ، https://www.frette.com/en_US/layering-embroidery-bath-towel.html ، https://www.frette.com/en_US/triplo-bourdon-bath-towel.html ، https://www.frette.com/en_US/unito-bath-towel-verdigris.html
+- **التيري نفسه هو الخط:** «the signature piece-dyed terry of the Unito Collection»، و«Medium-length loops… distinctive matte finish». الصباغة بعد النسيج، والوبرة متوسطة، والملمس مطفي.
+- **الحرف دايمًا متشطب:** «smooth cotton sateen edges with rounded corners» (Lozenge)، و«Bias binding along the edges» (Layering)، و«cotton piping» (Unito وPlush). مفيش حرف تيري عادي.
+- **التطريز خط بس، لون واحد، ومن غير Fill:** Lozenge = عمود معينات خط بلون كاميل جنب حرف واحد (صورة). وLayering = «tonal embroidery»، خط مزدوج رفيع بالطول بيلف عند الركن (صورة). وTriplo Bourdon = «three-line embroidery».
+- **اللون:** الفوطة لون واحد، والخيط لون واحد محايد (Milk-Savage Beige، وMilk-Verdigris، وBianco/Camel). وألوان Unito: Verdigris، وCliff Grey، وSlate Grey، وDusty Azure، وIndigo Blue، وAmber Glow، وGolden Beige، وMisty Blush، وTan.
+- **الأسعار:** Unito Bath Towel $165، وLozenge Bath Towel $240 والإيد $160، وLayering Bath Towel $250، وTriplo Bourdon Bath Towel $195 وBath Sheet $245. المقاس 70×140 سم، «Made in Italy».
+- **التصوير (4 صور):** حمام حجر رمادي فاتح، وحوض أبيض، وفوطة واحدة على حامل أسود رفيع، ومفيش إكسسوارات، والفوطة أقل من خُمس الصورة.
+- **العناية:** «Machine wash in cold water with mild liquid biodegradable detergent without added bleach or whiteners».
+- **التغليف:** ماشفناهوش. غير مؤكد.

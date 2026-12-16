@@ -39,7 +39,7 @@
 | La Redoute Intérieurs (FR) | ملايات، كوفرتات | (403) | مابيفتحش 2026-12-08 |
 | Descamps (FR) | ملايات فاخرة، مناشف | https://www.descamps.com/fr/linge-de-lit-descamps/tous | اتأكدنا 2026-12-12، اتدرس كبراند فاخر 2026-12-12 |
 | Yves Delorme (FR) | ملايات فاخرة، جوبير، مناشف | uk.yvesdelorme.com (البروكسي رافض) | مابيفتحش (مرتين: 2026-12-08 و 2026-12-10) |
-| Christy (UK) | مناشف | https://www.christy.co.uk (الرئيسية فتحت، /towels طلعت 404) | لسه |
+| Christy (UK) | مناشف | الأكتر مبيعًا: https://www.christy.co.uk/collections/towel-bestsellers — ومنقوش: https://www.christy.co.uk/collections/design-patterned-towels — وبيانات المنتج: /products/<slug>.js (السعر بالبنس). الصور على cdn.shopify.com (/towels طلعت 404) | اتأكدنا 2026-12-16 |
 
 ## السوق المصري (مرجع صاحب الشغل لأرقى الاتجاهات)
 | البراند | اللي شفناه | المصدر | الحالة |
@@ -52,7 +52,7 @@
 
 | البراند | البلد | الحالة |
 |---|---|---|
-| Frette | إيطاليا | اتأكدنا 2026-12-08: https://www.frette.com/en_US/bed-linens (بيعمل مفروشات ومناشف). اتدرس 2026-12-08 |
+| Frette | إيطاليا | اتأكدنا 2026-12-08: https://www.frette.com/en_US/bed-linens (بيعمل مفروشات ومناشف). اتدرس 2026-12-08 | المناشف اتدرست 2026-12-16: https://www.frette.com/en_US/best-sellers-bath (صفحة /en_US/bath بترجع 410). الجاي في الدور: Alexandre Turpault (ملايات) أو Descamps
 | Pratesi | إيطاليا | مابيفتحش مرتين (2026-12-09، و2026-12-13: /en/bed-linens طلعت 404). يتشال من الدور |
 | Rivolta Carmignani | إيطاليا | اتأكدنا 2026-12-13: https://www.rivoltacarmignani.com ، والكولكشنز: https://www.rivoltacarmignani.com/collezioni/collezioni-casa/lounge/ (اتأكدنا 2026-12-14). اتدرس 2026-12-14. الجاي في الدور: Linens (الخط الفاخر) لو فتح، أو Frette تاني |
 | Society Limonta | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
@@ -74,3 +74,10 @@
 - Chakra بيبي: لسه «0 Ürün» (2026-12-15)
 - Dunelm: صفحات المنتجات بتفتح، والصور (images.dunelm.com) محجوبة على شبكتنا
 - صور Akakçe بتتحمل من cdn.akakce.com/z/<براند>/<اسم المنتج>.jpg
+
+## روابط المناشف (اتأكدنا 2026-12-16)
+- Akakçe فوط «الأكتر شعبية»: https://www.akakce.com/havlu.html — جاكار: https://www.akakce.com/havlu/jakarli.html — مطرز: https://www.akakce.com/havlu/nakisli-havlu.html — جهاز: https://www.akakce.com/havlu/ceyizlik.html — بشراشيب: https://www.akakce.com/havlu/puskullu-havlu.html. القايمة في JSON (ItemList «En Popüler»)، والصور على cdn.akakce.com/x/<براند>/<اسم>.jpg بتتحمل.
+- Karaca مناشف: https://www.karaca.com/havlu (خط Green Black أوله، والصور على cdn.karaca.com بتتحمل).
+- Pupilla مطرز وعلب: https://www.pupillacollection.com/nakisli-aksesuarli-havlu (الصور على cdn.myikas.com محجوبة).
+- Özdilek: صفحات المنتجات بتفتح، والصور على img-ozdilekteyim.mncdn.com محجوبة. وChakra وMadame Coco صورهم على akinoncloudcdn.com محجوبة.
+- Ecocotton (مناشف عضوي مطرزة، 3 منتجات في أول 5 «الأكتر شعبية» Nakışlı على Akakçe): الموقع الرسمي لسه.
