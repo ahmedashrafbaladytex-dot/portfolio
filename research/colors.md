@@ -9,7 +9,9 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-16 (124 مشاهدة من 8 تشغيلات، 27 براند). النهارده (مناشف) زاد: Bej 5 (Karaca Hereke، وÖzdilek Waffle، وEcocotton Masal، وPupilla Luiza، وFrette Savage Beige)، وBeyaz/Krem/Milk 6، وGri/Slate 4 (Karaca، وMadame Coco Ryella، وChristy، وFrette)، و**Haki/Khaki 3** (Madame Coco Selmor، وChristy Brixton، وأخضر Özdilek Woven بالصورة) فالزيتي اترقّى لـ «شغال»، و**Mürdüm** ظهر عند 3 براندات (Pupilla، وÖzdilek، وKaraca) فدخل «شغال» على طول، وPudra 1 (Karaca Aya)، وLacivert 2 (Özdilek Wave، وBoğa Burç)، وTarçın 1 (Chakra Lora). وFrette: Camel وVerdigris.
+**آخر تحديث:** 2026-12-17 (139 مشاهدة من 9 تشغيلات، 30 براند). النهارده (جوبير) زاد: Beyaz/Ekru/Neige/Hermine 9 (Karaca Elvion وLunelle وDelvyn، وTaç Sambre وGlienn، وImperial، وPupilla Freya، وAlexandre Turpault)، وPudra 2 (Karaca Delvyn، وNazik Blenda)، و**Adaçayı/Yeşil 2** (Karaca Velisse وLuisa)، وMavi 1 (Luisa)، و**Clasy Britta** بأربع ألوان: Bej، وEkru، وGri، و**Gül Kurusu** (ورد ناشف). وAlexandre Turpault: Gazelle، وKaki (بايبينج)، وGingembre، وPensée، وHellébore. **الملاحظة الأهم:** الدانتيل التركي الأكتر مبيعًا لون في لون (الدانتيل بلون القماش) في Velisse وElvion وLunelle، والتباين بس في Delvyn (أبيض على بودرة).
+
+**التحديث اللي قبله:** 2026-12-16 (124 مشاهدة من 8 تشغيلات، 27 براند). النهارده (مناشف) زاد: Bej 5 (Karaca Hereke، وÖzdilek Waffle، وEcocotton Masal، وPupilla Luiza، وFrette Savage Beige)، وBeyaz/Krem/Milk 6، وGri/Slate 4 (Karaca، وMadame Coco Ryella، وChristy، وFrette)، و**Haki/Khaki 3** (Madame Coco Selmor، وChristy Brixton، وأخضر Özdilek Woven بالصورة) فالزيتي اترقّى لـ «شغال»، و**Mürdüm** ظهر عند 3 براندات (Pupilla، وÖzdilek، وKaraca) فدخل «شغال» على طول، وPudra 1 (Karaca Aya)، وLacivert 2 (Özdilek Wave، وBoğa Burç)، وTarçın 1 (Chakra Lora). وFrette: Camel وVerdigris.
 
 ## ألوان الإنتاج الخمسة للكوفرتات (قرار صاحب الشغل، 2026-12-11)
 **كل موديل كوفرتة بيتعمل بـ 5 ألوان:** أوف وايت، وكافيه، ورصاصي، وموف غامق، وكشمير. وفي الكوفرتة الواحدة بنستخدم 2–3 درجات من نفس اللون، فاتحة وأساسية وغامقة، عشان قاعدة الـ 2–3 ألوان تفضل ماشية.
@@ -49,8 +51,8 @@
 ## شغال فعلًا
 | اللون | HEX تقريبي | عدد البراندات | البراندات | عدد المنتجات | أول ظهور |
 |---|---|---|---|---|---|
-| أبيض لبني (White / Milk / Cream / Beyaz / Ekru / Krem / Blanc) | `#F5F0E6` | 11 | IKEA، Frette، Maribor، Madame Coco، Özdilek، Alexandre Turpault، Karaca، Chakra، Cotton Box، English Home، D. Porthault (+ Krem عند Nazik Home، و Beyaz عند Dantela، و Ekru عند Pupilla) | 38 | 2026-12-08 |
-| بيج رملي (Beige / Tan / Bej / Açıkbej) | `#CDB79E` | 9 | Frette، Dantela، Maribor، Madame Coco، Özdilek، Chakra، Pupilla، Karaca، Cotton Box (Lamp وClever Bej، وKiddo Krem، 2026-12-15) | 20 | 2026-12-08 |
+| أبيض لبني (White / Milk / Cream / Beyaz / Ekru / Krem / Blanc / Neige / Hermine) | `#F5F0E6` | 13 | IKEA، Frette، Maribor، Madame Coco، Özdilek، Alexandre Turpault، Karaca، Chakra، Cotton Box، English Home، D. Porthault (+ Krem عند Nazik Home، و Beyaz عند Dantela، و Ekru عند Pupilla)، و**Taç (Sambre وGlienn)، وClasy (Britta Ekru)، 2026-12-17** | 47 | 2026-12-08 |
+| بيج رملي (Beige / Tan / Bej / Açıkbej / Gazelle) | `#CDB79E` | 10 | Frette، Dantela، Maribor، Madame Coco، Özdilek، Chakra، Pupilla، Karaca، Cotton Box (Lamp وClever Bej، وKiddo Krem، 2026-12-15)، وClasy (Britta Bej، 2026-12-17) | 21 | 2026-12-08 |
 | وردي بودرة (Pink / Pudra) | `#F2C4CE` | 7 | Dunelm، IKEA، Pupilla، Madame Coco، Karaca، Özdilek (Nemesia Pembe، 2026-12-14)، Clasy (Pink Dreams Pudra، 2026-12-15) (+ Dantela Lavinya Pudra من القايمة، و Kaşmir Home) | 16 | 2026-12-08 |
 | أخضر نعناعي / Sage (Green / Mint / Eucalyptus / Seladon) | `#A9BFA0` | 7 | IKEA، Dunelm، Maribor (صورة)، Dantela (Mint، و Veria Mint 2026-12-13)، Chakra (Seladon)، Pupilla (Mint، و Freya Haki)، English Home (Petrol Yeşili من الاسم) (+ Eucalyptus عند Alexandre Turpault) | 10 | 2026-12-08 |
 | أزرق / كحلي (Blue / Lacivert / Koyu Mavi / Minuit) | `#2E3B5C` | 5 | IKEA، Dunelm، Dantela، Özdilek، Madame Coco | 6 | 2026-12-08 |
@@ -67,7 +69,7 @@
 |---|---|---|---|
 | كاميل (Camel، كخيط تطريز) | `#C4A27A` | Frette (Triplo Bourdon Bianco/Camel، وLozenge بالصورة)، و English Home (Gold، من الاسم) | جديد 2026-12-16. للتطريز بس |
 | فيرديجري (Verdigris، أخضر نحاسي مطفي) | `#6F8F86` | Frette (Unito، وLozenge Milk-Verdigris، و«Shop by color») | جديد 2026-12-16، فاخر. HEX من معنى الاسم |
-| ورد رمادي (Küllü Gül) | `#C9A9A6` | Chakra (بيكيه Lillia، ونيفريسم Bambu) | جديد 2026-12-10. HEX من معنى الاسم «وردة رمادي»، مش من صورة |
+| ورد رمادي (Küllü Gül / Gül Kurusu) | `#C9A9A6` | Chakra (بيكيه Lillia، ونيفريسم Bambu)، و**Clasy Britta Gül Kurusu (2026-12-17)** | براندين دلوقتي، ناقص براند واحد عشان يبقى «شغال». جديد 2026-12-10. HEX من معنى الاسم «وردة رمادي»، مش من صورة |
 | طين (Kil) | `#B89A85` | Chakra (بيكيه Lillia، وبيكيه Marfa، ونيفريسم Bambu) | جديد 2026-12-10. HEX من معنى الاسم، غير مؤكد |
 | تركواز مدخّن (Duman Turkuaz) | `#7FA3A3` | Chakra (Lillia، Marfa، Bambu) | جديد 2026-12-10. أهدى من التركواز اللي في «موجود» |
 | أبيض مع لون غامق واحد (Bej/Lacivert، Beyaz/Lacivert، Beyaz/Soğuk Gri) | — | Özdilek، Frette، Chakra (Bettie) | تركيبة مش لون: أرضية فاتحة ولون تاني واحد |
@@ -105,6 +107,10 @@
 ## باليتة 2026-12-16 (مناشف)
 أبيض لبني `#F5F0E6` (شغال، 44، أرضية «كركديه» و«لوز»)، وبيج رملي `#CDB79E` (شغال، 25)، ورمادي حجري `#A2A3A0` (شغال، 17)، وزيتي `#7A7A4E` (**شغال، اترقّى النهارده**، 7)، ومُردُم `#74586A` (**شغال، جديد**، 4، أقرب لون في السوق للموف الغامق بتاعنا)، وكاميل `#C4A27A` (موضة، 2، خيط تطريز بس). المصدر: أسماء الألوان في الصفحات، وبالعين من 9 صور (Karaca، وAkakçe، وFrette)، مش كتالوج صبغة.
 - **ملاحظة:** في المناشف التركي الشعبية لون واحد قوي (أخضر غامق، وطوبي، وكحلي) أكتر من الملايات. وFrette وKaraca: لون محايد + شريط أو خيط أفتح.
+
+## باليتة 2026-12-17 (جوبير)
+أوف وايت (استيكر Off White) `#F5F0E6` (شغال، 12 براند، 9 منتجات النهارده: أرضية ودانتيل «نرجس» و«لبلاب»)، وبيج (استيكر Beige/Soft Brown فاتح) `#CDB79E` (شغال، 10 براندات بـ Clasy Britta)، ومريمية (استيكر Olive Green فاتح) `#A9BFA0` (شغال، 7 براندات، Karaca Velisse Adaçayı النهارده: دانتيل لون في لون)، وبودرة (استيكر Body Rose) `#E6CFC9` (شغال، Karaca Delvyn وNazik Blenda)، ورمادي حجري (استيكر Gray) `#A2A3A0` (شغال، Clasy Britta Gri)، وورد ناشف `#C9A9A6` (موضة، براندين: Chakra وClasy). المصدر: أسماء الألوان في الصفحات، وبالعين من 12 صورة (Karaca وAkakçe وAlexandre Turpault)، مش كتالوج صبغة.
+- **ملاحظة:** الدانتيل بيتعمل **بنفس لون القماش** في أغلب الأكتر مبيعًا (Velisse مريمية على مريمية، وElvion أبيض على أبيض). ده نفس ذوق أحمد «لون في لون».
 
 ## ألوان المصنع الرسمية (استيكرات بلدي تكس، بعتها صاحب الشغل 2026-12-16)
 الأكواد متاخدة من صور الاستيكرات (شاشة مش كارتة صباغة)، فهي تقريبية وتتطابق على القماش. **12 لون:**

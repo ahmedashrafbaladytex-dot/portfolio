@@ -7,7 +7,7 @@
 |---|---|---|---|
 | English Home | ملايات، كوفرتات، مناشف، أطفال | https://www.englishhome.com — نيفريسم: https://www.englishhome.com/c-yatak-odasi/nevresim-takimi (اتأكدنا 2026-12-13، صفحات المنتجات مابتتحملش) — كوفرتات: https://www.englishhome.com/c-yatak-odasi/yatak-ortusu (القايمة بتفتح، وصفحات المنتجات مابتتحملش) | اتأكدنا 2026-12-12 |
 | Madame Coco | ملايات، مناشف، جوبير، كوفرتات | https://www.madamecoco.com/nevresim-takimi/ (صفحات المنتجات المطبوعة بتفتح، والصور على akinoncloudcdn محجوبة 2026-12-14) — كوفرتات: https://www.madamecoco.com/yatak-ortusu/ (اتأكدنا 2026-12-12) — مناشف: https://www.madamecoco.com/ceyizlik-havlu/ و https://www.madamecoco.com/havlu/ | اتأكدنا 2026-12-09 |
-| Taç | ملايات مطبوعة، أطفال، كوفرتات | https://www.tac.com.tr (403) | مابيفتحش 2026-12-08 |
+| Taç | ملايات مطبوعة، أطفال، كوفرتات، جاكار بدانتيل | https://www.tac.com.tr (403). بنتابعه على Akakçe: Sambre وGlienn في قايمة «Dantelli» (الصور على cdn.akakce.com/z/tac/… بتتحمل، 2026-12-17) | الموقع مابيفتحش 2026-12-08، وAkakçe اتأكد 2026-12-17 |
 | Karaca Home | ملايات، كوفرتات، مناشف، جوبير | https://www.karaca.com/nevresim-takimi (اتأكدنا 2026-12-13، والمطرز على Akakçe: https://www.akakce.com/nevresim-takimi/nakisli-nevresim-takimi.html) (صفحات المنتجات بتفتح، صفحة «dantelli-nevresim-takimi» طلعت 404، والصور على cdn.karaca.com اتحملت 2026-12-14). المطبوع على Akakçe: https://www.akakce.com/nevresim-takimi/baskili-nevresim-takimi.html (اتأكدنا 2026-12-14). موديلات الدانتيل بنتابعها على Akakçe: https://www.akakce.com/nevresim-takimi/dantelli-nevresim-takimi,11.html — كوفرتات: https://www.karaca.com/yatak-ortuleri (اتأكدنا 2026-12-12) | اتأكدنا 2026-12-12 |
 | Özdilek | مناشف جاكار، ملايات | https://www.ozdilekteyim.com/havlu (بتفتح على خط Cottons & Clouds) | اتأكدنا 2026-12-09 |
 | Linens | ملايات فاخرة، مناشف، جوبير | https://www.linens.com.tr (فتح 2026-12-15) — أطفال: https://www.linens.com.tr/bebek-cocuk (أغلبه مرخص) — Tencel: https://www.linens.com.tr/tencel-koleksiyon-urunleri — Mix&Match: https://www.linens.com.tr/linens-mixmatch-koleksiyonu | اتأكدنا 2026-12-15 |
@@ -23,7 +23,7 @@
 | Maribor Home (Yastıkcı Tekstil Nakış، Denizli) | نيفريسم مطرز، مفارش، مناشف بامبو، أطفال (طقم حمام بس) | https://maribor.com.tr/eng/product/ceyiz/nevresim.html (صفحة havlu.html طلعت 404 في 2026-12-09) | اتأكدنا 2026-12-08 (الكتالوج قديم، الصور مرفوعة 2020) |
 | Dantela / Dantela Vita | نيفريسم قطن ساتان مطرز ومشغول بالدانتيل | مالقيناش موقع رسمي (البايع على Hepsiburada اسمه «dantelastore»). بنتابعه على Akakçe: https://www.akakce.com/nevresim-takimi/dantela,4.html | الموقع الرسمي لسه (Akakçe اتأكد 2026-12-10) |
 | Tivolyo Home | بيكيه، نيفريسم | https://tivolyohome.com (ظهر في البحث، مافتحناهوش) | لسه |
-| Clasy | نيفريسم، جوبير | (ظهر في قسم «Güpürlü» على Trendyol حسب نتيجة البحث، و Trendyol بيرجّع 403) | لسه |
+| Clasy | نيفريسم، جوبير | على Akakçe: https://www.akakce.com/nevresim-takimi/en-ucuz-clasy-britta-cift-kisilik-fiyati,672836028.html (Britta، #24 في «Dantelli»، الصورة اتحملت 2026-12-17). Trendyol بيرجّع 403 | Akakçe اتأكد 2026-12-17، والموقع الرسمي لسه |
 | Cotton Box | نيفريسم مطرز (3D Nakışlı، Puff)، وبيبي مطرز (Cuddly، وPunch): أول 4 في «الأكتر شراءً» في https://www.akakce.com/bebek-nevresim-takimi/nakisli-bebek-nevresim-takimi.html (اتأكدنا 2026-12-15) | على Akakçe: https://www.akakce.com/nevresim-takimi/en-ucuz-cotton-box-perla-3d-nakisli-saten-fiyati,538822329.html | الموقع الرسمي لسه (Akakçe اتأكد 2026-12-13) |
 | Nazik Home | نيفريسم دانتيل + بيكيه (طقم 7 قطع) | على Akakçe بس: https://www.akakce.com/nevresim-takimi/en-ucuz-nazik-home-juliette-dantelli-ve-pike-7-parca-seti-krem-cift-kisilik-fiyati,792727556.html | الموقع الرسمي لسه |
 
@@ -58,7 +58,7 @@
 | Society Limonta | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
 | Bellora | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
 | D. Porthault | فرنسا | اتأكدنا 2026-12-13: https://dporthaultparis.com/collections/bed-linens-all/Embroidered-Bed-Linens (مفروشات مطرزة ومطبوعة ومناشف). اتدرس 2026-12-13. صور المنتجات ماتحملتش |
-| Alexandre Turpault | فرنسا | اتأكدنا 2026-12-09: https://www.alexandre-turpault.com/fr/linge-de-bain/serviettes-de-bain.html (مفروشات ومناشف). اتدرس 2026-12-09 |
+| Alexandre Turpault | فرنسا | اتأكدنا 2026-12-09: https://www.alexandre-turpault.com/fr/linge-de-bain/serviettes-de-bain.html (مفروشات ومناشف). اتدرس 2026-12-09 (مناشف)، و2026-12-17 (ملايات: https://www.alexandre-turpault.com/fr/linge-de-lit.html ، صفحات المنتجات بترجع 406 للقراية العادية وبتفتح في متصفح). الجاي في الدور: Descamps (ملايات بدانتيل «dentelles appliquées») أو Frette |
 | Yves Delorme | فرنسا | مابيفتحش مرتين (2026-12-08 و 2026-12-10). يتشال من الدور لحد ما الشبكة تسمح |
 | Linens (الخط الفاخر) | تركيا | اتأكدنا 2026-12-15: https://www.linens.com.tr (بريميوم من مجموعة Zorlu/Taç أكتر منه فاخر). اتدرس 2026-12-15. الجاي في الدور: Frette تاني (صفحة أطفال مفيش: /en_US/kids طلعت 410)، أو Alexandre Turpault |
 | Chakra | تركيا | اتأكدنا 2026-12-10: https://www.chakra.com.tr/yatak-odasi. اتدرس 2026-12-10 (بريميوم أكتر منه فاخر) |
@@ -81,3 +81,9 @@
 - Pupilla مطرز وعلب: https://www.pupillacollection.com/nakisli-aksesuarli-havlu (الصور على cdn.myikas.com محجوبة).
 - Özdilek: صفحات المنتجات بتفتح، والصور على img-ozdilekteyim.mncdn.com محجوبة. وChakra وMadame Coco صورهم على akinoncloudcdn.com محجوبة.
 - Ecocotton (مناشف عضوي مطرزة، 3 منتجات في أول 5 «الأكتر شعبية» Nakışlı على Akakçe): الموقع الرسمي لسه.
+
+## روابط الجوبير (اتأكدنا 2026-12-17)
+- Akakçe «Dantelli» الأكتر شعبية: https://www.akakce.com/nevresim-takimi/dantelli-nevresim-takimi,11.html (القايمة في JSON: ItemList «En Popüler»، 178 منتج). أول 10: Karaca Luisa، وDantela Valeria، وNazik Blenda وJuliette، وKaraca Teora، وKaraca Delvyn، وTaç Sambre.
+- Karaca: https://www.karaca.com/urun/karaca-home-velisse-dantelli-cift-kisilik-nevresim-takimi-adacayi ، https://www.karaca.com/urun/karaca-home-elvion-dantelli-cift-kisilik-nevresim-takimi-beyaz ، https://www.karaca.com/urun/lunelle-dantelli-cift-kisilik-nevresim-takimi-beyaz (صور 1000×1000 على cdn.karaca.com/rcman/cw1000h1000q90gm/… بتتحمل). صفحة Delvyn على karaca.com طلعت 404، فبنتابعها على Akakçe.
+- Pupilla بيكيه مطرز: https://www.pupillacollection.com/freya-6-parca-nakisli-oda-kokulu-pike-takimi-ekru (السعر في JSON «sellPrice»، والصور على cdn.myikas.com محجوبة).
+- محجوب على شبكتنا: iis-akakce.akamaized.net (صور PttAVM جوه Akakçe)، وproductimages.hepsiburada.net، وcdn.myikas.com.

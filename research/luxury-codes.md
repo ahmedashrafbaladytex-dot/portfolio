@@ -76,3 +76,17 @@
 - **التصوير (4 صور):** حمام حجر رمادي فاتح، وحوض أبيض، وفوطة واحدة على حامل أسود رفيع، ومفيش إكسسوارات، والفوطة أقل من خُمس الصورة.
 - **العناية:** «Machine wash in cold water with mild liquid biodegradable detergent without added bleach or whiteners».
 - **التغليف:** ماشفناهوش. غير مؤكد.
+
+## Alexandre Turpault (فرنسا، الملايات، اتدرس 2026-12-17) — المناشف اتدرست 2026-12-09
+المصادر: https://www.alexandre-turpault.com/fr/linge-de-lit.html ، https://www.alexandre-turpault.com/fr/at-fine-fleur-to-taie-d-oreiller-fine-fleur.html ، https://www.alexandre-turpault.com/fr/at-galerie-to-taie-d-oreiller-galerie.html ، https://www.alexandre-turpault.com/fr/at-honore-paris-to-taie-d-oreiller-honore-paris.html ، https://www.alexandre-turpault.com/fr/at-vivienne-hc-housse-de-couette-vivienne.html
+- **مفيش دانتيل في صفحة الملايات.** الحرف الفاخر عندهم **فلانش مسطح** بالمقاس: «Volant plat 3 cm» (Fine Fleur)، و«Volant piqué 2 cm» (Honoré Paris)، و«Volant piqué 3 cm» (Galerie). وكلمة «volant» هنا فلانش مسطح مدروز، مش كشكشة.
+- **الشريط المدسوس هو التفصيلة:** «Insertion d'un passepoil coloris kaki en satin de coton bio» (Fine Fleur)، و«Insertion ruban de satin de coton bio tissé en France coloris Hermine» (Galerie). يعني خط رفيع واحد بلون مختلف بين الفلانش والجسم.
+- **الوش والضهر:** «Taie d'oreiller réversible»، والضهر سادة بلون له اسم: «Dos en satin de coton bio uni coloris Neige»، و«Revers uni : coloris gazelle (pour Gingembre) ou hellébore (pour Pensée)».
+- **أسماء الألوان:** Neige، وHermine، وGazelle، وKaki، وGingembre («un ocre orangé chaleureux»)، وPensée («un violet magenta lumineux»)، وHellébore، وSaphir، وBiche.
+- **الخامة بالرقم:** «Satin de coton biologique peigné longues fibres 120 fils/cm²»، وGOTS بشهادة Ecocert.
+- **الرسمة بتتحكي:** «dessiné à la main en plus de 80h par notre styliste en France»، و«motif placé et exclusif». والطباعة ديجيتال و«son empreinte carbone est 4 fois inférieure à celle d'une impression rotative».
+- **سلسلة التصنيع مكتوبة صريح:** «Tissage : Pakistan, Ennoblissement : Italie, Confection : Tunisie» (Vivienne)، و«Confectionné avec soin en France ou en Bulgarie».
+- **العناية:** «Laver en machine à 60°C maximum… Repasser à 200°C maximum… Blanchiment interdit».
+- **الأسعار:** كيس المخدة من 85 € لـ 100 €، و«À partir de 450,00 €» لطقم Saphir/Hermine.
+- **التغليف (من صورتين على الموقع، 2026-12-17):** علب مسطحة لونها فحمي غامق، واللوجو مطبوع فضي في النص، وشريطة ساتان رفيعة بنفس اللون الغامق. وعلبة هدية لونها مريمية فاتح بشريطة زيتي. وكارتة «merci» بيضا عليها فروع وطيور رسم خط رمادي وذهبي، واللوجو «ALEXANDRE TURPAULT FRANCE 1847» فوق. و«Emballages éco-conçus» مكتوبة في كل صفحة.
+- **الدرس للجوبير:** الفاخر مابيعتمدش على الدانتيل العريض. بيعتمد على **فلانش مسطح بمقاس مكتوب + خط مدسوس رفيع**. فالجوبير بتاعنا لازم يفضل **رفيع ولون في لون**، ويتحط جنب فلانش أو بايبينج، مش بداله.
