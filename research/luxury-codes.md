@@ -90,3 +90,13 @@
 - **الأسعار:** كيس المخدة من 85 € لـ 100 €، و«À partir de 450,00 €» لطقم Saphir/Hermine.
 - **التغليف (من صورتين على الموقع، 2026-12-17):** علب مسطحة لونها فحمي غامق، واللوجو مطبوع فضي في النص، وشريطة ساتان رفيعة بنفس اللون الغامق. وعلبة هدية لونها مريمية فاتح بشريطة زيتي. وكارتة «merci» بيضا عليها فروع وطيور رسم خط رمادي وذهبي، واللوجو «ALEXANDRE TURPAULT FRANCE 1847» فوق. و«Emballages éco-conçus» مكتوبة في كل صفحة.
 - **الدرس للجوبير:** الفاخر مابيعتمدش على الدانتيل العريض. بيعتمد على **فلانش مسطح بمقاس مكتوب + خط مدسوس رفيع**. فالجوبير بتاعنا لازم يفضل **رفيع ولون في لون**، ويتحط جنب فلانش أو بايبينج، مش بداله.
+
+## Alexandre Turpault – الكوفرتات (Couvre-lits، اتدرس 2026-12-19)
+المصادر: https://www.alexandre-turpault.com/fr/decoration-textile/couvre-lits.html وصفحات Poésie وMerveille وCourtepointe Lin & Soie (اتفتحت في متصفح).
+- **الكوفرتة الفاخرة مبطنة خفيفة:** «satin de coton bio 120 fils/cm²» + «Ouate polyester recyclé à 80%»، ومقاس 260×240، وبـ 450 €. والجاكار الوحيد (Lin & Soie) كتان 69% وحرير 31% وضهره ساتان قطن، 140×240 بـ 790 €.
+- **وحدة واحدة مقاسها مكتوب:** «Grand carreau 10x10cm brodé» في الاتنين.
+- **الخط المزدوج = كوتور:** «effet double piqûre… une géométrie douce et très couture qui rappelle les matelassages sur cuir des maroquineries».
+- **وشين بلونين:** «Couvre-lit bicolore matelassé» (Saphir/Hermine، «Nouveaux coloris»).
+- **المنشأ والعناية صريح:** «Tissage : Pakistan, Ennoblissement : Italie, Confection : Bulgarie»، و«Laver en machine à 60°C maximum».
+- **التصوير:** سرير قدام ورق حايط خطي أبيض وأسود، والكوفرتة لون واحد غامق. ولقطة تانية: الكوفرتة متطبقة مربع على أرضية رمادي فاتحة.
+- **الدرس:** اكتب مقاس الوحدة على الكارتة، واستعمل الخط المزدوج، وجرّب الضهر بلون تاني (اتطبق في «سرج»).

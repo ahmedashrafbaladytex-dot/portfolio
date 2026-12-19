@@ -9,9 +9,10 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-17 (139 مشاهدة من 9 تشغيلات، 30 براند). النهارده (جوبير) زاد: Beyaz/Ekru/Neige/Hermine 9 (Karaca Elvion وLunelle وDelvyn، وTaç Sambre وGlienn، وImperial، وPupilla Freya، وAlexandre Turpault)، وPudra 2 (Karaca Delvyn، وNazik Blenda)، و**Adaçayı/Yeşil 2** (Karaca Velisse وLuisa)، وMavi 1 (Luisa)، و**Clasy Britta** بأربع ألوان: Bej، وEkru، وGri، و**Gül Kurusu** (ورد ناشف). وAlexandre Turpault: Gazelle، وKaki (بايبينج)، وGingembre، وPensée، وHellébore. **الملاحظة الأهم:** الدانتيل التركي الأكتر مبيعًا لون في لون (الدانتيل بلون القماش) في Velisse وElvion وLunelle، والتباين بس في Delvyn (أبيض على بودرة).
+**آخر تحديث:** 2026-12-19 (157 مشاهدة من 10 تشغيلات، 31 براند). النهارده (كوفرتات) زاد: **Adaçayı 2** (Karaca Viona، وKaşmir Tia)، و**Gri 4** (Viona، وTia، وOphelia، وTeos Bej-Gri)، و**Bej 4** (Kaşmir Elza، وTia، وBella Maison Daisy، وPupilla Royal)، و**Krem/Ekru 2** (Kaşmir Arven، وPupilla Valentina)، و**Rose 2** (Kaşmir Aurora، وEternal) + Pudra 1 (Pupilla Royal)، وAntrasit وMavi (Arven)، وHaki (Madame Coco Vue)، وTuruncu (Lunevere)، وSomon (Fabrice). والفاخر: **Saphir/Hermine** (Alexandre Turpault Merveille، «Nouveaux coloris» = موضة)، وبرجندي غامق (Poésie، صورة). **الملاحظة الأهم:** الكوفرتة التركي لون واحد والرسمة من الملمس، والمريمية والروز بقوا رقم 3 و4 بعد الرمادي والبيج في الكوفرتات (بس مش من ألواننا الخمسة).
 
-**التحديث اللي قبله:** 2026-12-16 (124 مشاهدة من 8 تشغيلات، 27 براند). النهارده (مناشف) زاد: Bej 5 (Karaca Hereke، وÖzdilek Waffle، وEcocotton Masal، وPupilla Luiza، وFrette Savage Beige)، وBeyaz/Krem/Milk 6، وGri/Slate 4 (Karaca، وMadame Coco Ryella، وChristy، وFrette)، و**Haki/Khaki 3** (Madame Coco Selmor، وChristy Brixton، وأخضر Özdilek Woven بالصورة) فالزيتي اترقّى لـ «شغال»، و**Mürdüm** ظهر عند 3 براندات (Pupilla، وÖzdilek، وKaraca) فدخل «شغال» على طول، وPudra 1 (Karaca Aya)، وLacivert 2 (Özdilek Wave، وBoğa Burç)، وTarçın 1 (Chakra Lora). وFrette: Camel وVerdigris.
+**التحديث اللي قبله:** 2026-12-17 (139 مشاهدة من 9 تشغيلات، 30 براند). النهارده (جوبير) زاد: Beyaz/Ekru/Neige/Hermine 9 (Karaca Elvion وLunelle وDelvyn، وTaç Sambre وGlienn، وImperial، وPupilla Freya، وAlexandre Turpault)، وPudra 2 (Karaca Delvyn، وNazik Blenda)، و**Adaçayı/Yeşil 2** (Karaca Velisse وLuisa)، وMavi 1 (Luisa)، و**Clasy Britta** بأربع ألوان: Bej، وEkru، وGri، و**Gül Kurusu** (ورد ناشف). وAlexandre Turpault: Gazelle، وKaki (بايبينج)، وGingembre، وPensée، وHellébore. **الملاحظة الأهم:** الدانتيل التركي الأكتر مبيعًا لون في لون (الدانتيل بلون القماش) في Velisse وElvion وLunelle، والتباين بس في Delvyn (أبيض على بودرة).
+
 
 ## ألوان الإنتاج الخمسة للكوفرتات (قرار صاحب الشغل، 2026-12-11)
 **كل موديل كوفرتة بيتعمل بـ 5 ألوان:** أوف وايت، وكافيه، ورصاصي، وموف غامق، وكشمير. وفي الكوفرتة الواحدة بنستخدم 2–3 درجات من نفس اللون، فاتحة وأساسية وغامقة، عشان قاعدة الـ 2–3 ألوان تفضل ماشية.
@@ -131,3 +132,12 @@
 | Olive Green | #768964 | — (أقرب للزيتي #7A7A4E بتاع تقرير 16) |
 
 **القاعدة للفريق:** أي موديل جديد يتعرض بأسماء الاستيكرات دي (مش أسماء من عندنا)، والكود يتظبط على اللون الرسمي.
+
+## إضافة 2026-12-19 (كوفرتات)
+| اللون | HEX تقريبي | القايمة | النهارده | المصدر |
+|---|---|---|---|---|
+| Saphir (أزرق رمادي غامق) مع Hermine | `#3E4E63` (صورة) | موضة | Alexandre Turpault Merveille، «Nouveaux coloris» | اسم اللون من الصفحة، الكود بالعين |
+| برجندي غامق | `#5A2430` (صورة) | موجود | Alexandre Turpault Poésie | بالعين، الاسم مش ظاهر |
+| Haki | `#8C8A6E` | موجود | Madame Coco Vue | اسم اللون من الصفحة، الكود تقريبي |
+| Somon | `#E3A28C` | موجود | Madame Coco Fabrice | اسم اللون من الصفحة |
+| Rose (كوفرتات) | `#E6CFC9` (صورة) | شغال (مع Pudra) | Kaşmir Aurora وEternal | بالعين من الصور |

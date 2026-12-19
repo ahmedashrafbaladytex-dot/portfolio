@@ -12,7 +12,7 @@
 | Özdilek | مناشف جاكار، ملايات | https://www.ozdilekteyim.com/havlu (بتفتح على خط Cottons & Clouds) | اتأكدنا 2026-12-09 |
 | Linens | ملايات فاخرة، مناشف، جوبير | https://www.linens.com.tr (فتح 2026-12-15) — أطفال: https://www.linens.com.tr/bebek-cocuk (أغلبه مرخص) — Tencel: https://www.linens.com.tr/tencel-koleksiyon-urunleri — Mix&Match: https://www.linens.com.tr/linens-mixmatch-koleksiyonu | اتأكدنا 2026-12-15 |
 | Chakra | ملايات قطن، مناشف | https://www.chakra.com.tr/bebek-cocuk/bebek-nevresimi/ (كانت فاضية 2026-12-08) — مناشف: https://www.chakra.com.tr/havlu | اتأكدنا 2026-12-09 |
-| Bella Maison | ملايات، كوفرتات | (مافتحتش) | مابيفتحش 2026-12-08 |
+| Bella Maison | ملايات، كوفرتات | موقعه مافتحش، بس منتجاته على Karaca: https://www.karaca.com/urun/bella-maison-100-pamuk-daisy-jakarli-cift-kisilik-yatak-ortusu-seti-bej-240x260-cm-bej (قطن جاكار 5,599.99 TL) | Karaca اتأكد 2026-12-19 |
 
 ## تركي – براندات الجهاز والمطرز (Denizli / Buldan) — أضافها صاحب الشغل 2026-12-08
 دي أقرب براندات لشغلنا: قطن ساتان أو بوبلين، وتطريز، وطقم جهاز. **لازم يدخل منهم براند على الأقل في كل تشغيلة** فيها ملايات أو كوفرتات أو مناشف.
@@ -58,7 +58,7 @@
 | Society Limonta | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
 | Bellora | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
 | D. Porthault | فرنسا | اتأكدنا 2026-12-13: https://dporthaultparis.com/collections/bed-linens-all/Embroidered-Bed-Linens (مفروشات مطرزة ومطبوعة ومناشف). اتدرس 2026-12-13. صور المنتجات ماتحملتش |
-| Alexandre Turpault | فرنسا | اتأكدنا 2026-12-09: https://www.alexandre-turpault.com/fr/linge-de-bain/serviettes-de-bain.html (مفروشات ومناشف). اتدرس 2026-12-09 (مناشف)، و2026-12-17 (ملايات: https://www.alexandre-turpault.com/fr/linge-de-lit.html ، صفحات المنتجات بترجع 406 للقراية العادية وبتفتح في متصفح). الجاي في الدور: Descamps (ملايات بدانتيل «dentelles appliquées») أو Frette |
+| Alexandre Turpault | فرنسا | اتأكدنا 2026-12-09: https://www.alexandre-turpault.com/fr/linge-de-bain/serviettes-de-bain.html (مفروشات ومناشف). اتدرس 2026-12-09 (مناشف)، و2026-12-17 (ملايات: https://www.alexandre-turpault.com/fr/linge-de-lit.html ، صفحات المنتجات بترجع 406 للقراية العادية وبتفتح في متصفح). الجاي في الدور: Descamps (ملايات بدانتيل «dentelles appliquées») أو Frette — الكوفرتات اتدرست 2026-12-19: https://www.alexandre-turpault.com/fr/decoration-textile/couvre-lits.html (curl بيرجع 406، بيفتح في Playwright). الجاي في الدور: Descamps لو اتفتح في متصفح، أو Frette |
 | Yves Delorme | فرنسا | مابيفتحش مرتين (2026-12-08 و 2026-12-10). يتشال من الدور لحد ما الشبكة تسمح |
 | Linens (الخط الفاخر) | تركيا | اتأكدنا 2026-12-15: https://www.linens.com.tr (بريميوم من مجموعة Zorlu/Taç أكتر منه فاخر). اتدرس 2026-12-15. الجاي في الدور: Frette تاني (صفحة أطفال مفيش: /en_US/kids طلعت 410)، أو Alexandre Turpault |
 | Chakra | تركيا | اتأكدنا 2026-12-10: https://www.chakra.com.tr/yatak-odasi. اتدرس 2026-12-10 (بريميوم أكتر منه فاخر) |
@@ -87,3 +87,11 @@
 - Karaca: https://www.karaca.com/urun/karaca-home-velisse-dantelli-cift-kisilik-nevresim-takimi-adacayi ، https://www.karaca.com/urun/karaca-home-elvion-dantelli-cift-kisilik-nevresim-takimi-beyaz ، https://www.karaca.com/urun/lunelle-dantelli-cift-kisilik-nevresim-takimi-beyaz (صور 1000×1000 على cdn.karaca.com/rcman/cw1000h1000q90gm/… بتتحمل). صفحة Delvyn على karaca.com طلعت 404، فبنتابعها على Akakçe.
 - Pupilla بيكيه مطرز: https://www.pupillacollection.com/freya-6-parca-nakisli-oda-kokulu-pike-takimi-ekru (السعر في JSON «sellPrice»، والصور على cdn.myikas.com محجوبة).
 - محجوب على شبكتنا: iis-akakce.akamaized.net (صور PttAVM جوه Akakçe)، وproductimages.hepsiburada.net، وcdn.myikas.com.
+
+## روابط الكوفرتات (اتأكدنا 2026-12-19)
+- Karaca كوفرتات: https://www.karaca.com/yatak-ortusu (القايمة في JSON: ItemList، 30 منتج، والصور 1000×1000 على cdn.karaca.com/rcman/cw1000h1000q90gm/… بتتحمل). والمواصفات (المقاس والخامة) في «Ürün Bilgileri» و«İçerik» في صفحة المنتج.
+- Madame Coco كوفرتات: https://www.madamecoco.com/yatak-ortusu/ (صفحات المنتجات بتفتح وفيها «Teknik Özellikler»، والصور على akinoncloudcdn محجوبة).
+- Pupilla بيكيه: https://pupillacollection.com/pike (الأسعار في JSON ItemList، والصور على cdn.myikas.com محجوبة).
+- English Home كوفرتات: https://www.englishhome.com/c-yatak-odasi/yatak-ortusu (أسماء بس، مفيش JSON).
+- Akakçe: https://www.akakce.com/pike.html بيفتح، و/pike/jakarli.html طلعت 404.
+- مابيفتحوش: Descamps (صفحة JS فاضية مع curl)، وFrette /en_US/bed-linens (403)، وrivoltacarmignani.com (البروكسي رافض).
