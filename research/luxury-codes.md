@@ -100,3 +100,15 @@
 - **المنشأ والعناية صريح:** «Tissage : Pakistan, Ennoblissement : Italie, Confection : Bulgarie»، و«Laver en machine à 60°C maximum».
 - **التصوير:** سرير قدام ورق حايط خطي أبيض وأسود، والكوفرتة لون واحد غامق. ولقطة تانية: الكوفرتة متطبقة مربع على أرضية رمادي فاتحة.
 - **الدرس:** اكتب مقاس الوحدة على الكارتة، واستعمل الخط المزدوج، وجرّب الضهر بلون تاني (اتطبق في «سرج»).
+
+## Descamps – الملايات (فرنسا، من 1802، اتدرس 2026-12-20؛ الصنعة اتدرست 2026-12-12)
+الموقع **بيفتح في متصفح (Playwright)**، ومع curl بيطلع صفحة فاضية. المصادر: https://www.descamps.com/fr/linge-de-lit-descamps/tous ، https://www.descamps.com/fr/linge-de-lit-descamps/tous/drap-plat-sublime-sycomore ، https://www.descamps.com/fr/linge-de-lit-descamps/tous/taie-d-oreiller-armand-nymphea ، https://www.descamps.com/fr/linge-de-lit-descamps/tous/housse-de-couette-porcelaine-mariee
+- **الحرف:** الملاية السادة الفاخرة مالهاش زخرفة غير «parement double de 7 cm» (قلبة مزدوجة 7 سم). والكفر «double passe biais à 80 cm du bord haut et coins capucins» (Sublime Sycomore).
+- **البايبينج بلون واحد مختلف هو التفصيلة:** «volants plats de 3 cm avec passepoil ocre»، والملاية «passepoil ocre en bord» (Armand Nymphéa).
+- **شريط مقلم مدخّل في الحرف:** «finition rayée blanche et bleu insérée» (Porcelaine Mariée، Jardin Secret).
+- **الخامة في أول سطر:** «Satin 110 fils/cm², 100% coton peigné longues fibres… Traitement anti-pilling»، و«Percale 80 fils/cm²… Extra Easy Care».
+- **الأسعار:** ملاية Sublime 240×300 بـ 150 € (120 € في «Le Blanc»)، ومخدة Armand 65×65 بـ 75 € (50 €)، وكفر Porcelaine من 140 €.
+- **«Le Blanc»:** موسم الأبيض بخصومات لحد 40% في أول الموقع.
+- **التصوير:** سرير بلون واحد غامق (Sycomore)، ولمبة وكتاب، وإضاءة جنبية (صورة صفحة Sublime).
+- **التغليف:** ماشفناهوش، غير مؤكد.
+- **اللي اتاخد عندنا:** موديل «زُرار» (قلبة مزدوجة 7 سم بلون واحد + تطريز على خط الخياطة بس).

@@ -9,7 +9,9 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-19 (157 مشاهدة من 10 تشغيلات، 31 براند). النهارده (كوفرتات) زاد: **Adaçayı 2** (Karaca Viona، وKaşmir Tia)، و**Gri 4** (Viona، وTia، وOphelia، وTeos Bej-Gri)، و**Bej 4** (Kaşmir Elza، وTia، وBella Maison Daisy، وPupilla Royal)، و**Krem/Ekru 2** (Kaşmir Arven، وPupilla Valentina)، و**Rose 2** (Kaşmir Aurora، وEternal) + Pudra 1 (Pupilla Royal)، وAntrasit وMavi (Arven)، وHaki (Madame Coco Vue)، وTuruncu (Lunevere)، وSomon (Fabrice). والفاخر: **Saphir/Hermine** (Alexandre Turpault Merveille، «Nouveaux coloris» = موضة)، وبرجندي غامق (Poésie، صورة). **الملاحظة الأهم:** الكوفرتة التركي لون واحد والرسمة من الملمس، والمريمية والروز بقوا رقم 3 و4 بعد الرمادي والبيج في الكوفرتات (بس مش من ألواننا الخمسة).
+**آخر تحديث:** 2026-12-20 (170 مشاهدة من 11 تشغيلة، 32 براند). النهارده (ملايات مطرزة) زاد: **أوف وايت/إكرو 5** (Cotton Box Luna وKaty وNella، وSoley Anemon، وKaraca Orvel، بالصورة)، و**Bej 3** (Karaca Vanes ودانتيلا Nival بالاسم، وÖzdilek Daniela بالصورة)، و**Pudra 2** (Luna بالاسم، وTuft بالصورة)، و**رمادي 2** (حرف Orvel، وTuft)، و**زيتي 2** (ورق Vanes وNella، صورة)، و**مشمشي 1** (ورد Vanes، صورة). ومن الفاخر: **Sycomore** (أخضر بترولي غامق، Descamps Sublime) في «موضة».
+
+**التحديث اللي قبله:** 2026-12-19 (157 مشاهدة من 10 تشغيلات، 31 براند). النهارده (كوفرتات) زاد: **Adaçayı 2** (Karaca Viona، وKaşmir Tia)، و**Gri 4** (Viona، وTia، وOphelia، وTeos Bej-Gri)، و**Bej 4** (Kaşmir Elza، وTia، وBella Maison Daisy، وPupilla Royal)، و**Krem/Ekru 2** (Kaşmir Arven، وPupilla Valentina)، و**Rose 2** (Kaşmir Aurora، وEternal) + Pudra 1 (Pupilla Royal)، وAntrasit وMavi (Arven)، وHaki (Madame Coco Vue)، وTuruncu (Lunevere)، وSomon (Fabrice). والفاخر: **Saphir/Hermine** (Alexandre Turpault Merveille، «Nouveaux coloris» = موضة)، وبرجندي غامق (Poésie، صورة). **الملاحظة الأهم:** الكوفرتة التركي لون واحد والرسمة من الملمس، والمريمية والروز بقوا رقم 3 و4 بعد الرمادي والبيج في الكوفرتات (بس مش من ألواننا الخمسة).
 
 **التحديث اللي قبله:** 2026-12-17 (139 مشاهدة من 9 تشغيلات، 30 براند). النهارده (جوبير) زاد: Beyaz/Ekru/Neige/Hermine 9 (Karaca Elvion وLunelle وDelvyn، وTaç Sambre وGlienn، وImperial، وPupilla Freya، وAlexandre Turpault)، وPudra 2 (Karaca Delvyn، وNazik Blenda)، و**Adaçayı/Yeşil 2** (Karaca Velisse وLuisa)، وMavi 1 (Luisa)، و**Clasy Britta** بأربع ألوان: Bej، وEkru، وGri، و**Gül Kurusu** (ورد ناشف). وAlexandre Turpault: Gazelle، وKaki (بايبينج)، وGingembre، وPensée، وHellébore. **الملاحظة الأهم:** الدانتيل التركي الأكتر مبيعًا لون في لون (الدانتيل بلون القماش) في Velisse وElvion وLunelle، والتباين بس في Delvyn (أبيض على بودرة).
 
@@ -141,3 +143,14 @@
 | Haki | `#8C8A6E` | موجود | Madame Coco Vue | اسم اللون من الصفحة، الكود تقريبي |
 | Somon | `#E3A28C` | موجود | Madame Coco Fabrice | اسم اللون من الصفحة |
 | Rose (كوفرتات) | `#E6CFC9` (صورة) | شغال (مع Pudra) | Kaşmir Aurora وEternal | بالعين من الصور |
+
+## باليتة 2026-12-20 (ملايات مطرزة)
+أوف وايت (استيكر Off White) `#F8F5EF` (شغال، 53، أرضية «حبّة البركة» و«زُرار»)، وبيج `#D6C2B2` (شغال، 24، Vanes Bej)، ومشمشي هادي (استيكر Soft Peach أغمق) `#E2B9A0` (موجود، 3، مرشح لشغال: ورد Vanes وSomon وSilvie)، وزيتي (استيكر Olive Green) `#768964` (شغال، 9، قلبة «زُرار» وورق «حبّة البركة»)، ورصاصي حجري `#A2A3A0` (شغال، 19، «مكّوك» وحرف Orvel)، وبودرة (استيكر Body Rose) `#E6CFC9` (شغال، 22، Luna Pudra). المصدر: أسماء الألوان في الصفحات، وبالعين من الصور، مش كتالوج صبغة.
+
+| اللون | HEX تقريبي | القايمة | النهارده | المصدر |
+|---|---|---|---|---|
+| Sycomore (أخضر بترولي غامق) | `#2F4B4A` (صورة) | موضة | Descamps Sublime Sycomore (ملاية سادة ساتان 110 fils) | اسم اللون من الصفحة، والكود بالعين |
+| مشمشي هادي (ورد مطرز) | `#E2B9A0` (صورة) | موجود | Karaca Vanes (ورد على بيج) | بالعين من الصورة |
+| ocre (بايبينج) | `#C49A4A` (تقريبي من الاسم) | موجود | Descamps Armand «passepoil ocre» | اسم اللون من الصفحة، الكود تقريبي |
+
+- **ملاحظة:** المطرز الأكتر شعبية النهارده نصه ملتي فاقع (Cotton Box Puff)، ونصه هادي بلون واحد أو لونين على أبيض أو بيج (Vanes، وDaniela، وOrvel). احنا ماشيين في الهادي.

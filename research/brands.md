@@ -37,7 +37,7 @@
 | Dunelm (UK) | ملايات، كوفرتات، مناشف | https://www.dunelm.com/category/kids/kids-bedding — كوفرتات: https://www.dunelm.com/category/home-and-furniture/bedding/bedspreads | اتأكدنا 2026-12-12 |
 | Next Home (UK) | ملايات، أطفال | (Access Denied) | مابيفتحش 2026-12-08 |
 | La Redoute Intérieurs (FR) | ملايات، كوفرتات | (403) | مابيفتحش 2026-12-08 |
-| Descamps (FR) | ملايات فاخرة، مناشف | https://www.descamps.com/fr/linge-de-lit-descamps/tous | اتأكدنا 2026-12-12، اتدرس كبراند فاخر 2026-12-12 |
+| Descamps (FR) | ملايات فاخرة، مناشف | https://www.descamps.com/fr/linge-de-lit-descamps/tous (بيفتح في Playwright بس، 2026-12-20؛ صفحات المنتجات: /fr/linge-de-lit-descamps/tous/<slug>) | اتأكدنا 2026-12-12، اتدرس كبراند فاخر 2026-12-12 و2026-12-20 (ملايات) |
 | Yves Delorme (FR) | ملايات فاخرة، جوبير، مناشف | uk.yvesdelorme.com (البروكسي رافض) | مابيفتحش (مرتين: 2026-12-08 و 2026-12-10) |
 | Christy (UK) | مناشف | الأكتر مبيعًا: https://www.christy.co.uk/collections/towel-bestsellers — ومنقوش: https://www.christy.co.uk/collections/design-patterned-towels — وبيانات المنتج: /products/<slug>.js (السعر بالبنس). الصور على cdn.shopify.com (/towels طلعت 404) | اتأكدنا 2026-12-16 |
 
@@ -62,7 +62,7 @@
 | Yves Delorme | فرنسا | مابيفتحش مرتين (2026-12-08 و 2026-12-10). يتشال من الدور لحد ما الشبكة تسمح |
 | Linens (الخط الفاخر) | تركيا | اتأكدنا 2026-12-15: https://www.linens.com.tr (بريميوم من مجموعة Zorlu/Taç أكتر منه فاخر). اتدرس 2026-12-15. الجاي في الدور: Frette تاني (صفحة أطفال مفيش: /en_US/kids طلعت 410)، أو Alexandre Turpault |
 | Chakra | تركيا | اتأكدنا 2026-12-10: https://www.chakra.com.tr/yatak-odasi. اتدرس 2026-12-10 (بريميوم أكتر منه فاخر) |
-| Descamps | فرنسا | اتأكدنا 2026-12-12: https://www.descamps.com/fr/univers-descamps/descamps/notre-savoir-faire. اتدرس 2026-12-12 |
+| Descamps | فرنسا | اتأكدنا 2026-12-12: https://www.descamps.com/fr/univers-descamps/descamps/notre-savoir-faire. اتدرس 2026-12-12، والملايات 2026-12-20 (بيفتح في Playwright). الجاي في الدور: Frette (مناشف أو كوفرتات لو فتح)، أو D. Porthault (مناشف) |
 | — براندات مصرية فاخرة — | مصر | **الفريق يدوّر عليها ويضيفها** بعد ما يتأكد من موقعها الرسمي ومنتجاتها. ماحطّتش أسماء لأني مش متأكد منها |
 
 ## توزيع البراندات على أيام الأسبوع
@@ -95,3 +95,9 @@
 - English Home كوفرتات: https://www.englishhome.com/c-yatak-odasi/yatak-ortusu (أسماء بس، مفيش JSON).
 - Akakçe: https://www.akakce.com/pike.html بيفتح، و/pike/jakarli.html طلعت 404.
 - مابيفتحوش: Descamps (صفحة JS فاضية مع curl)، وFrette /en_US/bed-linens (403)، وrivoltacarmignani.com (البروكسي رافض).
+
+## روابط الملايات المطرزة (اتأكدنا 2026-12-20)
+- Akakçe «En Popüler Nakışlı Nevresim Takımı»: https://www.akakce.com/nevresim-takimi/nakisli-nevresim-takimi.html (القايمة في JSON جوه ld+json @graph، 32 منتج في الصفحة الأولى). الصور الكبيرة 375×500 على cdn.akakce.com/z/<براند>/<اسم>.jpg (بدل /x/ الصغيرة).
+- Karaca: صفحة /nakisli-nevresim-takimi طلعت 404. المطرز بيظهر في https://www.karaca.com/nevresim-takimi (Blanca، وOrvin، وVanes)، وصور 1000×1000 بتتحمل.
+- **براند جديد:** Soley (Anemon Krep Nakışlı، #11 في قايمة المطرز على Akakçe). الموقع الرسمي لسه.
+- محجوب على شبكتنا: statics-mp.boyner.com.tr (صور Dantela على Boyner).
