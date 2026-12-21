@@ -9,7 +9,9 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-20 (170 مشاهدة من 11 تشغيلة، 32 براند). النهارده (ملايات مطرزة) زاد: **أوف وايت/إكرو 5** (Cotton Box Luna وKaty وNella، وSoley Anemon، وKaraca Orvel، بالصورة)، و**Bej 3** (Karaca Vanes ودانتيلا Nival بالاسم، وÖzdilek Daniela بالصورة)، و**Pudra 2** (Luna بالاسم، وTuft بالصورة)، و**رمادي 2** (حرف Orvel، وTuft)، و**زيتي 2** (ورق Vanes وNella، صورة)، و**مشمشي 1** (ورد Vanes، صورة). ومن الفاخر: **Sycomore** (أخضر بترولي غامق، Descamps Sublime) في «موضة».
+**آخر تحديث:** 2026-12-21 (188 مشاهدة من 12 تشغيلة، 34 براند). النهارده (ملايات مطبوعة) زاد: **أزرق/كحلي 7** (Kaşmir Home Belina وBenito İndigo، وKaraca Neos Mavi، وMadame Coco Alher Lacivert، وChapele Mavi بالاسم، وAlexandre Turpault Teophile Saphir وشريط Jardin d'Hiver) فبقى 8 براندات، و**أوف وايت/أبيض 6** (Papillon، وBelina، وAmy، وEmber، وSeraphine، وJardin d'Hiver Hermine)، و**Çağla/Adaçayı 3** (Papillon، وMario، وCarlo)، و**Pudra/Rose 3** (Mery، وEmber، وLevina)، و**Mürdüm 1** (Özdilek Barocco) + hellébore (Bucolique، صورة)، و**Bej 1** (Taç Aurix)، و**Kırmızı 1** (Karaca Carlo)، و**Turuncu 1** (Yataş Amy، من اسم البايع). براندات جديدة: Yataş وKaşmir Home.
+
+**التحديث اللي قبله:** 2026-12-20 (170 مشاهدة من 11 تشغيلة، 32 براند).
 
 **التحديث اللي قبله:** 2026-12-19 (157 مشاهدة من 10 تشغيلات، 31 براند). النهارده (كوفرتات) زاد: **Adaçayı 2** (Karaca Viona، وKaşmir Tia)، و**Gri 4** (Viona، وTia، وOphelia، وTeos Bej-Gri)، و**Bej 4** (Kaşmir Elza، وTia، وBella Maison Daisy، وPupilla Royal)، و**Krem/Ekru 2** (Kaşmir Arven، وPupilla Valentina)، و**Rose 2** (Kaşmir Aurora، وEternal) + Pudra 1 (Pupilla Royal)، وAntrasit وMavi (Arven)، وHaki (Madame Coco Vue)، وTuruncu (Lunevere)، وSomon (Fabrice). والفاخر: **Saphir/Hermine** (Alexandre Turpault Merveille، «Nouveaux coloris» = موضة)، وبرجندي غامق (Poésie، صورة). **الملاحظة الأهم:** الكوفرتة التركي لون واحد والرسمة من الملمس، والمريمية والروز بقوا رقم 3 و4 بعد الرمادي والبيج في الكوفرتات (بس مش من ألواننا الخمسة).
 
@@ -54,18 +56,19 @@
 ## شغال فعلًا
 | اللون | HEX تقريبي | عدد البراندات | البراندات | عدد المنتجات | أول ظهور |
 |---|---|---|---|---|---|
-| أبيض لبني (White / Milk / Cream / Beyaz / Ekru / Krem / Blanc / Neige / Hermine) | `#F5F0E6` | 13 | IKEA، Frette، Maribor، Madame Coco، Özdilek، Alexandre Turpault، Karaca، Chakra، Cotton Box، English Home، D. Porthault (+ Krem عند Nazik Home، و Beyaz عند Dantela، و Ekru عند Pupilla)، و**Taç (Sambre وGlienn)، وClasy (Britta Ekru)، 2026-12-17** | 47 | 2026-12-08 |
+| أبيض لبني (White / Milk / Cream / Beyaz / Ekru / Krem / Blanc / Neige / Hermine) | `#F5F0E6` | 16 | IKEA، Frette، Maribor، Madame Coco، Özdilek، Alexandre Turpault، Karaca، Chakra، Cotton Box، English Home، D. Porthault (+ Krem عند Nazik Home، و Beyaz عند Dantela، و Ekru عند Pupilla)، و**Taç (Sambre وGlienn)، وClasy (Britta Ekru)، 2026-12-17**، و**Yataş (Amy وEmber)، وKaşmir Home (Papillon وBelina)، وSoley (Seraphine Beyaz)، وAlexandre Turpault Hermine، 2026-12-21** | 53 | 2026-12-08 |
 | بيج رملي (Beige / Tan / Bej / Açıkbej / Gazelle) | `#CDB79E` | 10 | Frette، Dantela، Maribor، Madame Coco، Özdilek، Chakra، Pupilla، Karaca، Cotton Box (Lamp وClever Bej، وKiddo Krem، 2026-12-15)، وClasy (Britta Bej، 2026-12-17) | 21 | 2026-12-08 |
 | وردي بودرة (Pink / Pudra) | `#F2C4CE` | 7 | Dunelm، IKEA، Pupilla، Madame Coco، Karaca، Özdilek (Nemesia Pembe، 2026-12-14)، Clasy (Pink Dreams Pudra، 2026-12-15) (+ Dantela Lavinya Pudra من القايمة، و Kaşmir Home) | 16 | 2026-12-08 |
-| أخضر نعناعي / Sage (Green / Mint / Eucalyptus / Seladon) | `#A9BFA0` | 7 | IKEA، Dunelm، Maribor (صورة)، Dantela (Mint، و Veria Mint 2026-12-13)، Chakra (Seladon)، Pupilla (Mint، و Freya Haki)، English Home (Petrol Yeşili من الاسم) (+ Eucalyptus عند Alexandre Turpault) | 10 | 2026-12-08 |
-| أزرق / كحلي (Blue / Lacivert / Koyu Mavi / Minuit) | `#2E3B5C` | 5 | IKEA، Dunelm، Dantela، Özdilek، Madame Coco | 6 | 2026-12-08 |
+| أخضر نعناعي / Sage (Green / Mint / Eucalyptus / Seladon / Çağla / Adaçayı) | `#A9BFA0` | 9 | IKEA، Dunelm، Maribor (صورة)، Dantela (Mint، و Veria Mint 2026-12-13)، Chakra (Seladon)، Pupilla (Mint، و Freya Haki)، English Home (Petrol Yeşili من الاسم) (+ Eucalyptus عند Alexandre Turpault)، و**Kaşmir Home (Papillon وMario Çağla)، وKaraca (Carlo Adaçayı)، 2026-12-21** | 13 | 2026-12-08 |
+| أزرق / كحلي (Blue / Lacivert / Koyu Mavi / Minuit / İndigo / Saphir) | `#2E3B5C` (للخط الهادي ساڤير `#5E6F8E`) | 8 | IKEA، Dunelm، Dantela، Özdilek، Madame Coco (Alher Lacivert وChapele Mavi، 2026-12-21)، **Kaşmir Home (Belina وBenito İndigo)، وKaraca (Neos Mavi)، وAlexandre Turpault (Teophile Saphir، وشريط Jardin d'Hiver)، 2026-12-21** | 13 | 2026-12-08 (اتثبت 2026-12-21) |
 | رمادي حجري فاتح (Slate / Açık Gri / Soft Gri / Sıcak Gri / Soğuk Gri / Gris galet / Taş) | `#B9B6AE` | 6 | Frette، Madame Coco، Özdilek، Chakra، Alexandre Turpault، Karaca (Carmine Gri، و Kaşmir Home Freya Taş و Infinity Gri)، و Madame Coco Modena Gri | 13 | 2026-12-08 |
 | طوبي قرفة (Kiremit / Tarçın / Argile / Turuncu) | `#B5653F` (للأطفال الهادي `#B97A57`) | 4 | Madame Coco، Chakra، Alexandre Turpault، Cotton Box (Clever Turuncu وبايبينج Kiddo، صور 2026-12-15) | 7 | 2026-12-09 |
 | فيزون / موكا (Vizon / Kapiçino / Kahve) | `#9C8473` | 3 | Dantela، Chakra، Pupilla | 4 | 2026-12-08 |
 | أنتراسيت (Antrasit / Graphite) | `#3E4042` | 3 | Madame Coco (من القايمة)، Alexandre Turpault (اسم لون)، Dantela (Veria و Efra من القايمة) | 4 | 2026-12-09 (اترقّى 2026-12-10) |
 | أصفر (Yellow / Sarı / Jaune pollen) | `#F3DC8C` (للباليتة الهادية `#E9CF7A`) | 4 | IKEA، Alexandre Turpault (اسم لون)، Dantela (Lavinya Sarı من القايمة)، Karaca (Loretta Sarı، 2026-12-14) (+ Pupilla «Mimoza» من الاسم بس) | 4 | 2026-12-08 (اترقّى 2026-12-10، واتثبت 2026-12-14) |
 | زيتي / كاكي (Olive / Yağ Yeşili / Haki / Khaki) | `#7A7A4E` | 5 | Maribor (صورة)، Chakra (مناشف، وبيكيه Lillia)، Pupilla (Freya Haki)، Madame Coco (Selmor Haki، 2026-12-16)، Christy (Brixton Khaki، 2026-12-16) (+ Özdilek Woven أخضر غامق بالصورة) | 7 | 2026-12-08 (اترقّى 2026-12-16) |
-| مُردُم (Mürdüm، برقوقي مطفي) | `#74586A` (من معنى الاسم، غير مؤكد) | 3 | Pupilla (Luiza Mürdüm)، Özdilek (Ditsy وBlossom، من أسماء Akakçe)، Karaca (Lina Peştamal Mürdüm) | 4 | 2026-12-16 |
+| مُردُم (Mürdüm، برقوقي مطفي) | `#74586A` (من معنى الاسم وصورة Barocco) | 4 | Pupilla (Luiza Mürdüm)، Özdilek (Ditsy وBlossom، وBarocco Mürdüm 2026-12-21، صورة)، Karaca (Lina Peştamal Mürdüm)، Alexandre Turpault (مخدات Bucolique «hellébore»، صورة، 2026-12-21) | 6 | 2026-12-16 |
+| أحمر (Red / Kırmızı) | `#C8323C` (للبدايل طوبي `#A8423A`) | 3 | IKEA، Madame Coco (Billie، من القايمة)، Karaca (Carlo Kırmızı، 2026-12-21) | 3 | 2026-12-08 (اترقّى من «موجود» 2026-12-21، ومش في ذوقنا الهادي) |
 
 ## موضة
 | اللون | HEX تقريبي | البراندات | ملاحظة |
@@ -80,7 +83,6 @@
 ## موجود
 | اللون | HEX تقريبي | البراندات | عدد المنتجات |
 |---|---|---|---|
-| أحمر (Red / Kırmızı) | `#C8323C` | IKEA، Madame Coco (Billie، من القايمة) | 2 |
 | برتقالي / مانجا (Orange / Mango) | `#E8955A` | IKEA، Chakra (Bettie Mango/Ekru) | 2 |
 | مرجاني (Coral) | `#E8806A` | Maribor (صورة) | 1 |
 | تركواز (Turquoise) | `#5FA8A0` | Maribor (صورة)، Chakra (Turkuaz، من القايمة) | 2 |
@@ -154,3 +156,15 @@
 | ocre (بايبينج) | `#C49A4A` (تقريبي من الاسم) | موجود | Descamps Armand «passepoil ocre» | اسم اللون من الصفحة، الكود تقريبي |
 
 - **ملاحظة:** المطرز الأكتر شعبية النهارده نصه ملتي فاقع (Cotton Box Puff)، ونصه هادي بلون واحد أو لونين على أبيض أو بيج (Vanes، وDaniela، وOrvel). احنا ماشيين في الهادي.
+
+## باليتة 2026-12-21 (ملايات مطبوعة)
+هِرمين/أوف وايت `#F5F0E6` (شغال، 53، أرضية «عِرق البسلة» و«بَفتة»)، وساڤير هادي `#5E6F8E` (شغال، عيلة الأزرق 13 منتج عند 8 براندات، خط «عِرق البسلة» و«بَفتة»)، وكحلي `#2E3B5C` (نفس العيلة، شريط وبايبينج بس)، ومريمية/Çağla `#A9BFA0` (شغال، 13، ورق البسلة)، ومُردُم `#74586A` (شغال، 6، «رُمّان» ولمسة ورد البسلة)، ومُردُم فاتح `#DCD0D5` (مشتق، أرضية «رُمّان» المصبوغة). المصدر: أسماء الألوان في الصفحات، وبالعين من الصور، مش كتالوج صبغة.
+
+| اللون | HEX تقريبي | القايمة | النهارده | المصدر |
+|---|---|---|---|---|
+| Saphir + Hermine (مطبوع) | `#5E6F8E` على `#F5F0E6` (صورة) | شغال (عيلة الأزرق) | Alexandre Turpault Jardin d'Hiver وTeophile «Nouveau coloris» | اسم اللون من الصفحة، والكود بالعين |
+| أخضر غامق شبه أسود (أرضية) | `#26302A` (صورة) | موجود | Soley Seraphine | بالعين من الصورة |
+| برتقالي استوائي | `#D9824B` (صورة) | موجود (مع Turuncu) | Yataş Amy | بالعين، والاسم من البايع |
+| أحمر (Kırmızı) | `#B8323A` (صورة) | موجود (3 براندات: IKEA، Madame Coco، Karaca) | Karaca Carlo | اسم اللون من الصفحة. **اترقّى لـ «شغال» بالعدد**، بس مش في ذوقنا الهادي |
+
+- **ملاحظة:** الأحمر بقى عند 3 براندات (IKEA، وMadame Coco Billie، وKaraca Carlo)، يعني «شغال» بالقاعدة. بس ده أحمر شتوي/كريسماس، ومش ماشي مع ذوق أحمد الهادي، فبيستخدم في البدايل بس (طوبي `#A8423A`).

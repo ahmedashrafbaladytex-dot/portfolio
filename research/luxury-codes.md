@@ -112,3 +112,15 @@
 - **التصوير:** سرير بلون واحد غامق (Sycomore)، ولمبة وكتاب، وإضاءة جنبية (صورة صفحة Sublime).
 - **التغليف:** ماشفناهوش، غير مؤكد.
 - **اللي اتاخد عندنا:** موديل «زُرار» (قلبة مزدوجة 7 سم بلون واحد + تطريز على خط الخياطة بس).
+
+## Alexandre Turpault – المطبوع (فرنسا، اتدرس 2026-12-21؛ الملايات 2026-12-17، والكوفرتات 2026-12-19)
+المصادر: https://www.alexandre-turpault.com/fr/linge-de-lit.html ، https://www.alexandre-turpault.com/fr/parure-de-lit-jardin-d-hiver.html ، https://www.alexandre-turpault.com/fr/parure-de-lit-bucolique.html ، https://www.alexandre-turpault.com/fr/at-teophile-to-taie-d-oreiller-en-satin-de-coton-biologique-teophile.html (اتفتحوا في Playwright).
+- **الرسمة ليها أصل مكتوب في سطر:** «s'inspire des indiennes qui font partie de l'héritage décoratif français» (Jardin d'Hiver)، و«s'inspire des herbiers anciens et des jardins de Villandry au petit matin» (Bucolique)، و«Dessiné à la main par notre styliste en France».
+- **عِرق خطي + لمسة لون:** «fines estampes végétales ponctuées de touches colorées subtiles». في الصورة: عِرق أزرق رمادي على هِرمين، ونقط حمرا صغيرة بس.
+- **الضهر رسمة تانية:** «Dos imprimé au motif géométrique»، و«Dos imprimé d'une triple rayure». والطقم «réversible».
+- **شريط مدسوس بلون واحد بيربط الطقم:** «ruban de satin de coton bio coloris Saphir tissé en France»، وفي الملاية «inséré en bordure». ومع Bucolique «hellébore».
+- **الحرف:** «volant piqué 3 cm»، و«double rabat»، و«finition bouteille» (مسطح مدروز، مش كشكشة).
+- **الطباعة ديجيتال ومكتوبة كميزة:** «Impression numérique, son empreinte carbone est 4 fois inférieure à celle d'une impression rotative».
+- **السعر:** الطقم «À partir de 470,00 €»، والمخدة من 80 €. والسادة Teophile بلون «Saphir» الجديد: 55 €.
+- **التصوير:** المطبوع دايمًا جنبه مخدات سادة بلون غامق واحد (أزرق مع Jardin d'Hiver، ومُردُم مع Bucolique)، وخلفية هادية (ستارة بيضا، أو قوس حجر بيج).
+- **اتطبق عندنا:** «عِرق البسلة» (عِرق + لمسة لون + بايبينج مدسوس + ضهر مقلّم)، و«بَفتة» (المقلّم قماش لوحده).

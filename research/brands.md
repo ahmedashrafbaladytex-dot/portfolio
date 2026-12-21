@@ -57,8 +57,8 @@
 | Rivolta Carmignani | إيطاليا | اتأكدنا 2026-12-13: https://www.rivoltacarmignani.com ، والكولكشنز: https://www.rivoltacarmignani.com/collezioni/collezioni-casa/lounge/ (اتأكدنا 2026-12-14). اتدرس 2026-12-14. الجاي في الدور: Linens (الخط الفاخر) لو فتح، أو Frette تاني |
 | Society Limonta | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
 | Bellora | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
-| D. Porthault | فرنسا | اتأكدنا 2026-12-13: https://dporthaultparis.com/collections/bed-linens-all/Embroidered-Bed-Linens (مفروشات مطرزة ومطبوعة ومناشف). اتدرس 2026-12-13. صور المنتجات ماتحملتش |
-| Alexandre Turpault | فرنسا | اتأكدنا 2026-12-09: https://www.alexandre-turpault.com/fr/linge-de-bain/serviettes-de-bain.html (مفروشات ومناشف). اتدرس 2026-12-09 (مناشف)، و2026-12-17 (ملايات: https://www.alexandre-turpault.com/fr/linge-de-lit.html ، صفحات المنتجات بترجع 406 للقراية العادية وبتفتح في متصفح). الجاي في الدور: Descamps (ملايات بدانتيل «dentelles appliquées») أو Frette — الكوفرتات اتدرست 2026-12-19: https://www.alexandre-turpault.com/fr/decoration-textile/couvre-lits.html (curl بيرجع 406، بيفتح في Playwright). الجاي في الدور: Descamps لو اتفتح في متصفح، أو Frette |
+| D. Porthault | فرنسا | مابيفتحش 2026-12-21 (البروكسي رافض). اتأكدنا 2026-12-13: https://dporthaultparis.com/collections/bed-linens-all/Embroidered-Bed-Linens (مفروشات مطرزة ومطبوعة ومناشف). اتدرس 2026-12-13. صور المنتجات ماتحملتش |
+| Alexandre Turpault | فرنسا | المطبوع اتدرس 2026-12-21 (Jardin d'Hiver وBucolique). اتأكدنا 2026-12-09: https://www.alexandre-turpault.com/fr/linge-de-bain/serviettes-de-bain.html (مفروشات ومناشف). اتدرس 2026-12-09 (مناشف)، و2026-12-17 (ملايات: https://www.alexandre-turpault.com/fr/linge-de-lit.html ، صفحات المنتجات بترجع 406 للقراية العادية وبتفتح في متصفح). الجاي في الدور: Descamps (ملايات بدانتيل «dentelles appliquées») أو Frette — الكوفرتات اتدرست 2026-12-19: https://www.alexandre-turpault.com/fr/decoration-textile/couvre-lits.html (curl بيرجع 406، بيفتح في Playwright). الجاي في الدور: Descamps لو اتفتح في متصفح، أو Frette |
 | Yves Delorme | فرنسا | مابيفتحش مرتين (2026-12-08 و 2026-12-10). يتشال من الدور لحد ما الشبكة تسمح |
 | Linens (الخط الفاخر) | تركيا | اتأكدنا 2026-12-15: https://www.linens.com.tr (بريميوم من مجموعة Zorlu/Taç أكتر منه فاخر). اتدرس 2026-12-15. الجاي في الدور: Frette تاني (صفحة أطفال مفيش: /en_US/kids طلعت 410)، أو Alexandre Turpault |
 | Chakra | تركيا | اتأكدنا 2026-12-10: https://www.chakra.com.tr/yatak-odasi. اتدرس 2026-12-10 (بريميوم أكتر منه فاخر) |
@@ -101,3 +101,12 @@
 - Karaca: صفحة /nakisli-nevresim-takimi طلعت 404. المطرز بيظهر في https://www.karaca.com/nevresim-takimi (Blanca، وOrvin، وVanes)، وصور 1000×1000 بتتحمل.
 - **براند جديد:** Soley (Anemon Krep Nakışlı، #11 في قايمة المطرز على Akakçe). الموقع الرسمي لسه.
 - محجوب على شبكتنا: statics-mp.boyner.com.tr (صور Dantela على Boyner).
+
+## روابط الملايات المطبوعة (اتأكدنا 2026-12-21)
+- Akakçe «En Popüler Baskılı Nevresim Takımı»: https://www.akakce.com/nevresim-takimi/baskili-nevresim-takimi.html (1,998 منتج، القايمة في ld+json @graph، والصور الكبيرة على cdn.akakce.com/z/<براند>/<اسم>.jpg).
+- Karaca نيفريسم: https://www.karaca.com/nevresim-takimi (ItemList في JSON، أول الصفحة **Kaşmir Home** Papillon وMery وBelina وMario). المواصفات في «Ürün Bilgileri»، والصور 1000×1000 على cdn.karaca.com بتتحمل.
+- **براندات جديدة:** **Yataş** (Amy وEmber، الصور على Akakçe بتتحمل)، و**Kaşmir Home** (من مجموعة Karaca، بيتباع على karaca.com).
+- Pupilla مطبوع: Felicita وMariel (Poplin، 3,875 TL)، وMidnight (Pamuk Saten، 6,290 TL). السعر في ld+json، والصور محجوبة.
+- Alexandre Turpault مطبوع: https://www.alexandre-turpault.com/fr/parure-de-lit-jardin-d-hiver.html و/parure-de-lit-bucolique.html (Playwright).
+- **مابيفتحوش (2026-12-21):** dporthaultparis.com (البروكسي رافض)، وFrette (Cloudflare)، وmatouk.com، وannedesolene.fr.
+
