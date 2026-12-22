@@ -9,7 +9,9 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-21 (188 مشاهدة من 12 تشغيلة، 34 براند). النهارده (ملايات مطبوعة) زاد: **أزرق/كحلي 7** (Kaşmir Home Belina وBenito İndigo، وKaraca Neos Mavi، وMadame Coco Alher Lacivert، وChapele Mavi بالاسم، وAlexandre Turpault Teophile Saphir وشريط Jardin d'Hiver) فبقى 8 براندات، و**أوف وايت/أبيض 6** (Papillon، وBelina، وAmy، وEmber، وSeraphine، وJardin d'Hiver Hermine)، و**Çağla/Adaçayı 3** (Papillon، وMario، وCarlo)، و**Pudra/Rose 3** (Mery، وEmber، وLevina)، و**Mürdüm 1** (Özdilek Barocco) + hellébore (Bucolique، صورة)، و**Bej 1** (Taç Aurix)، و**Kırmızı 1** (Karaca Carlo)، و**Turuncu 1** (Yataş Amy، من اسم البايع). براندات جديدة: Yataş وKaşmir Home.
+**آخر تحديث:** 2026-12-22 (199 مشاهدة من 13 تشغيلة، 36 براند). النهارده (ملايات أطفال) زاد: **خوخي/Somon 3** (ملايات Yataş Boone وWonderland السادة، صورة، وCotton Box Rapeti «Somon» من اسم القايمة) فاترقّى لـ «شغال» (3 براندات مع Madame Coco Fabrice Somon 12-19)، و**أصفر/Hardal 2** (Ecocotton Larina Hardal، وCasadora Happy Bee «Sarı»)، و**أوف وايت/أبيض 4** (Casadora، وBoone، وUnicorn، وقلبة Cotton Box Cuddly)، و**Bej 2** (Wonderland، وCuddly)، و**Mavi 1** (Cotton Box Miniyo Mavi)، و**Pembe/Pudra 2** (Yataş Unicorn، وClasy Sweet Dreams)، وأخضر صريح 1 (IKEA Grönfink). والفاخر: Frette «Milk/Verdigris» و«Milk/Savage Beige» (Grace Avant Garde Embroidery، New Arrivals). براندات جديدة: Casadora وEcocotton.
+
+**التحديث اللي قبله:** 2026-12-21 (188 مشاهدة من 12 تشغيلة، 34 براند). النهارده (ملايات مطبوعة) زاد: **أزرق/كحلي 7** (Kaşmir Home Belina وBenito İndigo، وKaraca Neos Mavi، وMadame Coco Alher Lacivert، وChapele Mavi بالاسم، وAlexandre Turpault Teophile Saphir وشريط Jardin d'Hiver) فبقى 8 براندات، و**أوف وايت/أبيض 6** (Papillon، وBelina، وAmy، وEmber، وSeraphine، وJardin d'Hiver Hermine)، و**Çağla/Adaçayı 3** (Papillon، وMario، وCarlo)، و**Pudra/Rose 3** (Mery، وEmber، وLevina)، و**Mürdüm 1** (Özdilek Barocco) + hellébore (Bucolique، صورة)، و**Bej 1** (Taç Aurix)، و**Kırmızı 1** (Karaca Carlo)، و**Turuncu 1** (Yataş Amy، من اسم البايع). براندات جديدة: Yataş وKaşmir Home.
 
 **التحديث اللي قبله:** 2026-12-20 (170 مشاهدة من 11 تشغيلة، 32 براند).
 
@@ -65,10 +67,11 @@
 | طوبي قرفة (Kiremit / Tarçın / Argile / Turuncu) | `#B5653F` (للأطفال الهادي `#B97A57`) | 4 | Madame Coco، Chakra، Alexandre Turpault، Cotton Box (Clever Turuncu وبايبينج Kiddo، صور 2026-12-15) | 7 | 2026-12-09 |
 | فيزون / موكا (Vizon / Kapiçino / Kahve) | `#9C8473` | 3 | Dantela، Chakra، Pupilla | 4 | 2026-12-08 |
 | أنتراسيت (Antrasit / Graphite) | `#3E4042` | 3 | Madame Coco (من القايمة)، Alexandre Turpault (اسم لون)، Dantela (Veria و Efra من القايمة) | 4 | 2026-12-09 (اترقّى 2026-12-10) |
-| أصفر (Yellow / Sarı / Jaune pollen) | `#F3DC8C` (للباليتة الهادية `#E9CF7A`) | 4 | IKEA، Alexandre Turpault (اسم لون)، Dantela (Lavinya Sarı من القايمة)، Karaca (Loretta Sarı، 2026-12-14) (+ Pupilla «Mimoza» من الاسم بس) | 4 | 2026-12-08 (اترقّى 2026-12-10، واتثبت 2026-12-14) |
+| أصفر / مسطردة (Yellow / Sarı / Hardal / Jaune pollen) | `#F3DC8C` (للباليتة الهادية `#E9CF7A`، والمسطردة `#C99A3E`) | 6 | IKEA، Alexandre Turpault (اسم لون)، Dantela (Lavinya Sarı من القايمة)، Karaca (Loretta Sarı، 2026-12-14) (+ Pupilla «Mimoza» من الاسم بس)، و**Ecocotton (Larina Hardal)، وCasadora (Happy Bee Sarı)، 2026-12-22** | 6 | 2026-12-08 (اترقّى 2026-12-10، واتثبت 2026-12-14) |
 | زيتي / كاكي (Olive / Yağ Yeşili / Haki / Khaki) | `#7A7A4E` | 5 | Maribor (صورة)، Chakra (مناشف، وبيكيه Lillia)، Pupilla (Freya Haki)، Madame Coco (Selmor Haki، 2026-12-16)، Christy (Brixton Khaki، 2026-12-16) (+ Özdilek Woven أخضر غامق بالصورة) | 7 | 2026-12-08 (اترقّى 2026-12-16) |
 | مُردُم (Mürdüm، برقوقي مطفي) | `#74586A` (من معنى الاسم وصورة Barocco) | 4 | Pupilla (Luiza Mürdüm)، Özdilek (Ditsy وBlossom، وBarocco Mürdüm 2026-12-21، صورة)، Karaca (Lina Peştamal Mürdüm)، Alexandre Turpault (مخدات Bucolique «hellébore»، صورة، 2026-12-21) | 6 | 2026-12-16 |
 | أحمر (Red / Kırmızı) | `#C8323C` (للبدايل طوبي `#A8423A`) | 3 | IKEA، Madame Coco (Billie، من القايمة)، Karaca (Carlo Kırmızı، 2026-12-21) | 3 | 2026-12-08 (اترقّى من «موجود» 2026-12-21، ومش في ذوقنا الهادي) |
+| خوخي / سومون (Somon / Peach) | `#EED9CC` | 3 | Madame Coco (Fabrice Somon، 2026-12-19)، Yataş (ملايات Boone وWonderland السادة، صورة، 2026-12-22)، Cotton Box (Rapeti Somon، من اسم القايمة، 2026-12-22) | 4 | 2026-12-19 (اترقّى 2026-12-22) |
 
 ## موضة
 | اللون | HEX تقريبي | البراندات | ملاحظة |
@@ -117,6 +120,11 @@
 أوف وايت (استيكر Off White) `#F5F0E6` (شغال، 12 براند، 9 منتجات النهارده: أرضية ودانتيل «نرجس» و«لبلاب»)، وبيج (استيكر Beige/Soft Brown فاتح) `#CDB79E` (شغال، 10 براندات بـ Clasy Britta)، ومريمية (استيكر Olive Green فاتح) `#A9BFA0` (شغال، 7 براندات، Karaca Velisse Adaçayı النهارده: دانتيل لون في لون)، وبودرة (استيكر Body Rose) `#E6CFC9` (شغال، Karaca Delvyn وNazik Blenda)، ورمادي حجري (استيكر Gray) `#A2A3A0` (شغال، Clasy Britta Gri)، وورد ناشف `#C9A9A6` (موضة، براندين: Chakra وClasy). المصدر: أسماء الألوان في الصفحات، وبالعين من 12 صورة (Karaca وAkakçe وAlexandre Turpault)، مش كتالوج صبغة.
 - **ملاحظة:** الدانتيل بيتعمل **بنفس لون القماش** في أغلب الأكتر مبيعًا (Velisse مريمية على مريمية، وElvion أبيض على أبيض). ده نفس ذوق أحمد «لون في لون».
 
+## باليتة 2026-12-22 (ملايات أطفال)
+أوف وايت فاتح `#F8F5EF` (شغال، 57، أرضية «فانوس صغير» و«طيارة ورق»)، وخوخي `#EED9CC` (**شغال، اترقّى النهارده**، 3 براندات، شاش «مِشوار القنفد» ونص الطيارة)، وكشمير/بيج `#D6C2B2` (شغال، 24)، ومسطردة هادية `#C99A3E` (شغال، عيلة الأصفر، 6 براندات، إزاز الفانوس ونص الطيارة)، وسيج `#A9BFA0` (شغال، 14، ورقة القنفد وفانوس واحد)، وساڤير هادي `#5E6F8E` (شغال، 8 براندات، خط التطريز والطباعة). والخيط البني للقنفد من درجات الكشمير الغامقة في الكوفرتات (`#9A8273` و`#6B5646`). المصدر: أسماء الألوان في الصفحات والصور.
+- **ملاحظة:** الأطفال التركي الأكتر شعبية = أرضية فاتحة + **ملاية سادة خوخي** (Yataş Boone وWonderland). والأغلى = لون واحد ترابي على شاش (Ecocotton Hardal).
+- **Frette (فاخر):** اسم اللون اتنين «أرضية/خيط» (Milk/Verdigris، وMilk/Savage Beige). ده نفس منطق «أبيض مع لون غامق واحد» اللي في «موضة».
+
 ## ألوان المصنع الرسمية (استيكرات بلدي تكس، بعتها صاحب الشغل 2026-12-16)
 الأكواد متاخدة من صور الاستيكرات (شاشة مش كارتة صباغة)، فهي تقريبية وتتطابق على القماش. **12 لون:**
 
@@ -143,7 +151,7 @@
 | Saphir (أزرق رمادي غامق) مع Hermine | `#3E4E63` (صورة) | موضة | Alexandre Turpault Merveille، «Nouveaux coloris» | اسم اللون من الصفحة، الكود بالعين |
 | برجندي غامق | `#5A2430` (صورة) | موجود | Alexandre Turpault Poésie | بالعين، الاسم مش ظاهر |
 | Haki | `#8C8A6E` | موجود | Madame Coco Vue | اسم اللون من الصفحة، الكود تقريبي |
-| Somon | `#E3A28C` | موجود | Madame Coco Fabrice | اسم اللون من الصفحة |
+| Somon | `#E3A28C` | ⬆️ اترقّى لـ «شغال» 2026-12-22 (شوف «خوخي / سومون») | Madame Coco Fabrice | اسم اللون من الصفحة |
 | Rose (كوفرتات) | `#E6CFC9` (صورة) | شغال (مع Pudra) | Kaşmir Aurora وEternal | بالعين من الصور |
 
 ## باليتة 2026-12-20 (ملايات مطرزة)

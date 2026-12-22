@@ -52,7 +52,7 @@
 
 | البراند | البلد | الحالة |
 |---|---|---|
-| Frette | إيطاليا | اتأكدنا 2026-12-08: https://www.frette.com/en_US/bed-linens (بيعمل مفروشات ومناشف). اتدرس 2026-12-08 | المناشف اتدرست 2026-12-16: https://www.frette.com/en_US/best-sellers-bath (صفحة /en_US/bath بترجع 410). الجاي في الدور: Alexandre Turpault (ملايات) أو Descamps
+| Frette | إيطاليا | اتأكدنا 2026-12-08: https://www.frette.com/en_US/bed-linens (بيعمل مفروشات ومناشف، وبيحوّل على /en_US/bed-linens-shop-all وبيفتح في Playwright 2026-12-22). اتدرس 2026-12-08، وخط Grace والتطريز الجديد 2026-12-22. مفيش قسم أطفال. الجاي في الدور: Descamps (مناشف أو كوفرتات) | المناشف اتدرست 2026-12-16: https://www.frette.com/en_US/best-sellers-bath (صفحة /en_US/bath بترجع 410). الجاي في الدور: Alexandre Turpault (ملايات) أو Descamps
 | Pratesi | إيطاليا | مابيفتحش مرتين (2026-12-09، و2026-12-13: /en/bed-linens طلعت 404). يتشال من الدور |
 | Rivolta Carmignani | إيطاليا | اتأكدنا 2026-12-13: https://www.rivoltacarmignani.com ، والكولكشنز: https://www.rivoltacarmignani.com/collezioni/collezioni-casa/lounge/ (اتأكدنا 2026-12-14). اتدرس 2026-12-14. الجاي في الدور: Linens (الخط الفاخر) لو فتح، أو Frette تاني |
 | Society Limonta | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
@@ -109,4 +109,11 @@
 - Pupilla مطبوع: Felicita وMariel (Poplin، 3,875 TL)، وMidnight (Pamuk Saten، 6,290 TL). السعر في ld+json، والصور محجوبة.
 - Alexandre Turpault مطبوع: https://www.alexandre-turpault.com/fr/parure-de-lit-jardin-d-hiver.html و/parure-de-lit-bucolique.html (Playwright).
 - **مابيفتحوش (2026-12-21):** dporthaultparis.com (البروكسي رافض)، وFrette (Cloudflare)، وmatouk.com، وannedesolene.fr.
+
+## روابط الأطفال (اتأكدنا 2026-12-22)
+- Akakçe بيبي «En Popüler» (ld+json ItemList، والصور الكبيرة على cdn.akakce.com/z/<براند>/<اسم>.jpg): https://www.akakce.com/bebek-nevresim-takimi.html — المطرز: https://www.akakce.com/bebek-nevresim-takimi/nakisli-bebek-nevresim-takimi.html — أطفال سنجل (كله مرخص تقريبًا): https://www.akakce.com/nevresim-takimi/cocuk-nevresim-takimi.html
+- المواصفات (مقاس الكفر والملاية والمخدة والخامة) في جزء «Özellikleri» في صفحة المنتج على Akakçe.
+- **براندات جديدة:** **Casadora** (Baby Happy Bee، وSimba، وForest Amigos، وBoubou، وDino: «%100 Organik Pamuk Saten»، 2,952–4,392 TL)، و**Ecocotton** (Larina Hardal وMirela، شاش أورجانيك). الموقع الرسمي لسه لـ الاتنين.
+- **Yataş Mini** (Boone، وWonderland، وUnicorn، وFriends، وHermal): صور Akakçe بتتحمل، وصور p1-img-yatas.mncdn.com محجوبة.
+- محجوب: n11scdn.akamaized.net (صور Cotton Box Mamiduck).
 

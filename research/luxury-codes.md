@@ -124,3 +124,14 @@
 - **السعر:** الطقم «À partir de 470,00 €»، والمخدة من 80 €. والسادة Teophile بلون «Saphir» الجديد: 55 €.
 - **التصوير:** المطبوع دايمًا جنبه مخدات سادة بلون غامق واحد (أزرق مع Jardin d'Hiver، ومُردُم مع Bucolique)، وخلفية هادية (ستارة بيضا، أو قوس حجر بيج).
 - **اتطبق عندنا:** «عِرق البسلة» (عِرق + لمسة لون + بايبينج مدسوس + ضهر مقلّم)، و«بَفتة» (المقلّم قماش لوحده).
+
+## Frette – خط Grace والتطريز الجديد (إيطاليا، اتدرس 2026-12-22؛ الملايات 2026-12-08، والمناشف 2026-12-16)
+المصادر: https://www.frette.com/en_US/bed-linens-shop-all ، https://www.frette.com/en_US/grace-avant-garde-embroidery-sham.html ، https://www.frette.com/en_US/grace-sheet-set.html (Playwright). Frette مالهاش قسم أطفال (/en_US/kids بترجع 410).
+- **التطريز طبقة فوق موديل ناجح:** Grace Sheet Set «Best Sellers» سادة («finished with an elegant shadow stich»)، وفوقه نسخة جديدة «Grace Avant Garde Embroidery» في «New Arrivals».
+- **تطريز على وش المخدة بس، والحرف بسيط:** «embroidery across the front inspired by the collection's signature design language. Finished with a simple hem for a clean and elegant presentation».
+- **اسم اللون = أرضية/خيط:** «Milk/Verdigris»، و«Milk/Savage Beige». الأرضية دايمًا فاتحة، والخيط لون واحد هادي.
+- **الخامة:** «100% cotton sateen»، و«long-staple cotton sateen»، و«Made in Italy».
+- **السعر:** المخدة المطرزة 53×94 بـ $650، والسادة من نفس الخط بـ $290–310. يعني التطريز بيضاعف السعر أكتر من مرتين.
+- **التصوير (صورة):** أوضة رمادي غامقة، وساتان بيج مكرمش، ومخدات بيضا ورا الملون، واكسسوارات قليلة.
+- **اتطبق عندنا:** «فانوس صغير» (أرضية فاتحة + خيط هادي، والتطريز على ملاية سادة أساسية، وخدادية بحرف بسيط).
+
