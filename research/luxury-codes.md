@@ -135,3 +135,13 @@
 - **التصوير (صورة):** أوضة رمادي غامقة، وساتان بيج مكرمش، ومخدات بيضا ورا الملون، واكسسوارات قليلة.
 - **اتطبق عندنا:** «فانوس صغير» (أرضية فاتحة + خيط هادي، والتطريز على ملاية سادة أساسية، وخدادية بحرف بسيط).
 
+
+## Descamps – المناشف (فرنسا، اتدرس 2026-12-23؛ الصنعة 2026-12-12، والملايات 2026-12-20)
+المصدر: https://www.descamps.com/fr/linge-de-bain/bain/draps-de-bain (Playwright).
+- **الخيط المصبوغ بلونين هو الرسمة:** «Tissé teint bicolore Gris Granit et Gris clair et motif cannage iconique Descamps tissé dans le galon» (Florilège، https://www.descamps.com/fr/linge-de-bain/bain/draps-de-bain/drap-de-bain-florilege-granit). لونين من نفس العيلة، والموتيف في الشريط بس.
+- **الوزن مكتوب صريح:** Florilège «100% coton peigné 550 g/m²»، وDivine «100% coton nid d'abeille, 260g/m²… tissage armuré… séchage rapide» (https://www.descamps.com/fr/linge-de-bain/bain/draps-de-bain/drap-de-bain-divine-eponge-celadon).
+- **التطريز علامة صغيرة على الشريط:** Divine «Broderie couronne sur le galon». مش رسمة على الفوطة.
+- **12 لون بأسماء من الطبيعة لنفس الخط:** Khôl، وNocturne، وVert، وPrusse، وOrage، وCéladon، وTerre cuite، وPlatine، وNuage، وMagnolia، وLin، وBallerine (La Mousseuse وDivine).
+- **الطقم اسمه «Parure de bain»:** فوطة حمام 100×150 + serviette de toilette + serviette invité + برنس كيمونو، بنفس الاسم واللون.
+- **الأسعار:** La Mousseuse 105 €، وDivine 69 €، وFlorilège 109 € (فوطة 100×150)، وبرنس Florilège 210 €.
+- **التصوير:** رصّة فوط مطبقة على أبيض، الشريط باين في الطرف (صورة La Mousseuse Sapin). **التغليف:** ماشفناهوش، غير مؤكد.

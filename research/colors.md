@@ -9,7 +9,9 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-22 (199 مشاهدة من 13 تشغيلة، 36 براند). النهارده (ملايات أطفال) زاد: **خوخي/Somon 3** (ملايات Yataş Boone وWonderland السادة، صورة، وCotton Box Rapeti «Somon» من اسم القايمة) فاترقّى لـ «شغال» (3 براندات مع Madame Coco Fabrice Somon 12-19)، و**أصفر/Hardal 2** (Ecocotton Larina Hardal، وCasadora Happy Bee «Sarı»)، و**أوف وايت/أبيض 4** (Casadora، وBoone، وUnicorn، وقلبة Cotton Box Cuddly)، و**Bej 2** (Wonderland، وCuddly)، و**Mavi 1** (Cotton Box Miniyo Mavi)، و**Pembe/Pudra 2** (Yataş Unicorn، وClasy Sweet Dreams)، وأخضر صريح 1 (IKEA Grönfink). والفاخر: Frette «Milk/Verdigris» و«Milk/Savage Beige» (Grace Avant Garde Embroidery، New Arrivals). براندات جديدة: Casadora وEcocotton.
+**آخر تحديث:** 2026-12-23 (219 مشاهدة من 14 تشغيلة، 38 براند). النهارده (مناشف) زاد: **أوف وايت/إكرو 6** (Yataş Essentials، وChakra Derin، وSarev Ekru، وKaşmir Dream، وPupilla Vita، وDescamps Ivoire)، و**كابتشينو/Kahve 2** (Pupilla Vita Ekru-Kapiçino وKahve-Açıkbej، وKaraca Anisa Kahverengi، صورة)، و**أنتراسيت/Granit 3** (Descamps Florilège Granit، وSarev Antrasit، وKaraca Eliza Antrasit)، و**Gri 2** (Evidea Zeleno، وCotton Box صورة)، و**Mürdüm 2** (Bella Maison Rose، وÖzdilek Ditsy)، و**Lila 2** (Pupilla Vita Lila-Bej، وSoley Piano) فاترقّى لـ «شغال» (3 براندات مع Chakra)، و**Céladon/Yeşil 2** (Descamps Divine، وEvidea)، وأحمر وبرجندي (Özdilek Colourist، صورة)، وPembe (Soley Minerva، وSarev). والفاخر: Descamps بأسماء طبيعية (Khôl، وNocturne، وPrusse، وOrage، وTerre cuite، وPlatine، وNuage، وMagnolia، وLin، وBallerine، وSapin، وCuivre). براندات جديدة: Evidea وSarev.
+
+**التحديث اللي قبله:** 2026-12-22 (199 مشاهدة من 13 تشغيلة، 36 براند). النهارده (ملايات أطفال) زاد: **خوخي/Somon 3** (ملايات Yataş Boone وWonderland السادة، صورة، وCotton Box Rapeti «Somon» من اسم القايمة) فاترقّى لـ «شغال» (3 براندات مع Madame Coco Fabrice Somon 12-19)، و**أصفر/Hardal 2** (Ecocotton Larina Hardal، وCasadora Happy Bee «Sarı»)، و**أوف وايت/أبيض 4** (Casadora، وBoone، وUnicorn، وقلبة Cotton Box Cuddly)، و**Bej 2** (Wonderland، وCuddly)، و**Mavi 1** (Cotton Box Miniyo Mavi)، و**Pembe/Pudra 2** (Yataş Unicorn، وClasy Sweet Dreams)، وأخضر صريح 1 (IKEA Grönfink). والفاخر: Frette «Milk/Verdigris» و«Milk/Savage Beige» (Grace Avant Garde Embroidery، New Arrivals). براندات جديدة: Casadora وEcocotton.
 
 **التحديث اللي قبله:** 2026-12-21 (188 مشاهدة من 12 تشغيلة، 34 براند). النهارده (ملايات مطبوعة) زاد: **أزرق/كحلي 7** (Kaşmir Home Belina وBenito İndigo، وKaraca Neos Mavi، وMadame Coco Alher Lacivert، وChapele Mavi بالاسم، وAlexandre Turpault Teophile Saphir وشريط Jardin d'Hiver) فبقى 8 براندات، و**أوف وايت/أبيض 6** (Papillon، وBelina، وAmy، وEmber، وSeraphine، وJardin d'Hiver Hermine)، و**Çağla/Adaçayı 3** (Papillon، وMario، وCarlo)، و**Pudra/Rose 3** (Mery، وEmber، وLevina)، و**Mürdüm 1** (Özdilek Barocco) + hellébore (Bucolique، صورة)، و**Bej 1** (Taç Aurix)، و**Kırmızı 1** (Karaca Carlo)، و**Turuncu 1** (Yataş Amy، من اسم البايع). براندات جديدة: Yataş وKaşmir Home.
 
@@ -65,13 +67,14 @@
 | أزرق / كحلي (Blue / Lacivert / Koyu Mavi / Minuit / İndigo / Saphir) | `#2E3B5C` (للخط الهادي ساڤير `#5E6F8E`) | 8 | IKEA، Dunelm، Dantela، Özdilek، Madame Coco (Alher Lacivert وChapele Mavi، 2026-12-21)، **Kaşmir Home (Belina وBenito İndigo)، وKaraca (Neos Mavi)، وAlexandre Turpault (Teophile Saphir، وشريط Jardin d'Hiver)، 2026-12-21** | 13 | 2026-12-08 (اتثبت 2026-12-21) |
 | رمادي حجري فاتح (Slate / Açık Gri / Soft Gri / Sıcak Gri / Soğuk Gri / Gris galet / Taş) | `#B9B6AE` | 6 | Frette، Madame Coco، Özdilek، Chakra، Alexandre Turpault، Karaca (Carmine Gri، و Kaşmir Home Freya Taş و Infinity Gri)، و Madame Coco Modena Gri | 13 | 2026-12-08 |
 | طوبي قرفة (Kiremit / Tarçın / Argile / Turuncu) | `#B5653F` (للأطفال الهادي `#B97A57`) | 4 | Madame Coco، Chakra، Alexandre Turpault، Cotton Box (Clever Turuncu وبايبينج Kiddo، صور 2026-12-15) | 7 | 2026-12-09 |
-| فيزون / موكا (Vizon / Kapiçino / Kahve) | `#9C8473` | 3 | Dantela، Chakra، Pupilla | 4 | 2026-12-08 |
-| أنتراسيت (Antrasit / Graphite) | `#3E4042` | 3 | Madame Coco (من القايمة)، Alexandre Turpault (اسم لون)، Dantela (Veria و Efra من القايمة) | 4 | 2026-12-09 (اترقّى 2026-12-10) |
+| فيزون / موكا / كابتشينو (Vizon / Kapiçino / Kahve / Kahverengi) | `#9C8473` (كابتشينو الكوفرتات `#A78C74`) | 4 | Dantela، Chakra، Pupilla (Vita Ekru-Kapiçino وKahve-Açıkbej، 2026-12-23)، Karaca (Anisa Kahverengi، صورة، 2026-12-23) | 6 | 2026-12-08 |
+| أنتراسيت / جرانيت (Antrasit / Graphite / Granit) | `#3E4042` (للمناشف جرانيت `#5B5E5E`) | 6 | Madame Coco (من القايمة)، Alexandre Turpault (اسم لون)، Dantela (Veria و Efra من القايمة)، **Descamps (Florilège Granit)، وSarev (Soho Antrasit)، وKaraca (Eliza Antrasit)، 2026-12-23** | 7 | 2026-12-09 (اترقّى 2026-12-10) |
 | أصفر / مسطردة (Yellow / Sarı / Hardal / Jaune pollen) | `#F3DC8C` (للباليتة الهادية `#E9CF7A`، والمسطردة `#C99A3E`) | 6 | IKEA، Alexandre Turpault (اسم لون)، Dantela (Lavinya Sarı من القايمة)، Karaca (Loretta Sarı، 2026-12-14) (+ Pupilla «Mimoza» من الاسم بس)، و**Ecocotton (Larina Hardal)، وCasadora (Happy Bee Sarı)، 2026-12-22** | 6 | 2026-12-08 (اترقّى 2026-12-10، واتثبت 2026-12-14) |
 | زيتي / كاكي (Olive / Yağ Yeşili / Haki / Khaki) | `#7A7A4E` | 5 | Maribor (صورة)، Chakra (مناشف، وبيكيه Lillia)، Pupilla (Freya Haki)، Madame Coco (Selmor Haki، 2026-12-16)، Christy (Brixton Khaki، 2026-12-16) (+ Özdilek Woven أخضر غامق بالصورة) | 7 | 2026-12-08 (اترقّى 2026-12-16) |
 | مُردُم (Mürdüm، برقوقي مطفي) | `#74586A` (من معنى الاسم وصورة Barocco) | 4 | Pupilla (Luiza Mürdüm)، Özdilek (Ditsy وBlossom، وBarocco Mürdüm 2026-12-21، صورة)، Karaca (Lina Peştamal Mürdüm)، Alexandre Turpault (مخدات Bucolique «hellébore»، صورة، 2026-12-21) | 6 | 2026-12-16 |
 | أحمر (Red / Kırmızı) | `#C8323C` (للبدايل طوبي `#A8423A`) | 3 | IKEA، Madame Coco (Billie، من القايمة)، Karaca (Carlo Kırmızı، 2026-12-21) | 3 | 2026-12-08 (اترقّى من «موجود» 2026-12-21، ومش في ذوقنا الهادي) |
 | خوخي / سومون (Somon / Peach) | `#EED9CC` | 3 | Madame Coco (Fabrice Somon، 2026-12-19)، Yataş (ملايات Boone وWonderland السادة، صورة، 2026-12-22)، Cotton Box (Rapeti Somon، من اسم القايمة، 2026-12-22) | 4 | 2026-12-19 (اترقّى 2026-12-22) |
+| ليلكي (Lila / Lavanta) | `#B9A6C9` | 3 | Pupilla (Vita Lila-Bej، 2026-12-23)، وChakra (Lillia Lavanta)، وSoley (Piano Lila، 2026-12-23) | 4 | 2026-12-08 (اترقّى 2026-12-23، ومش هو الموف الغامق بتاعنا) |
 
 ## موضة
 | اللون | HEX تقريبي | البراندات | ملاحظة |
@@ -89,7 +92,6 @@
 | برتقالي / مانجا (Orange / Mango) | `#E8955A` | IKEA، Chakra (Bettie Mango/Ekru) | 2 |
 | مرجاني (Coral) | `#E8806A` | Maribor (صورة) | 1 |
 | تركواز (Turquoise) | `#5FA8A0` | Maribor (صورة)، Chakra (Turkuaz، من القايمة) | 2 |
-| ليلكي / لافندر (Lila / Lavanta) | `#B9A6C9` | Pupilla، Chakra (Lillia Lavanta) | 2 |
 | فوشيا (Fuşya) | `#C2407E` | Dantela (Valeria Vita) | 1 |
 | أخضر بترولي (Petrol Yeşili) | `#2F5E5E` | English Home (Atelier Stitch، من الاسم بس، 2026-12-13) | 1 |
 | دهبي (Gold، كخيط تطريز على أبيض) | `#C9A96E` | English Home (Chain Beyaz – Gold، من الاسم بس، 2026-12-13) | 1 |
@@ -176,3 +178,8 @@
 | أحمر (Kırmızı) | `#B8323A` (صورة) | موجود (3 براندات: IKEA، Madame Coco، Karaca) | Karaca Carlo | اسم اللون من الصفحة. **اترقّى لـ «شغال» بالعدد**، بس مش في ذوقنا الهادي |
 
 - **ملاحظة:** الأحمر بقى عند 3 براندات (IKEA، وMadame Coco Billie، وKaraca Carlo)، يعني «شغال» بالقاعدة. بس ده أحمر شتوي/كريسماس، ومش ماشي مع ذوق أحمد الهادي، فبيستخدم في البدايل بس (طوبي `#A8423A`).
+
+## باليتة 2026-12-23 (مناشف)
+أوف وايت/إكرو `#F5F0E6` (شغال، 63، أرضية «بُلطي» و«فِخار» وقلم «حمّام السوق»)، وكابتشينو `#A78C74` (شغال، 6، وبرة «بلح» وحزام «فِخار»)، ورمادي جرانيت `#5B5E5E` (شغال، 7، خيط «بُلطي» وخط «فِخار»)، ورمادي حجري `#A2A3A0` (شغال، 21، أرضية «حمّام السوق»)، ومُردُم `#74586A` (شغال، 8)، وسيلادون `#A9BFA0` (شغال، 16، فقاعات «بُلطي»). و«بلح» بيتعمل بالخمس ألوان المعتمدة (الوبرة الأساسية والأرضية الفاتحة). المصدر: أسماء الألوان في الصفحات، وبالعين من 13 صورة (Akakçe، وKaraca، وDescamps)، مش كتالوج صبغة.
+- **ملاحظة:** أول القوايم سادة ملونة بشريط Dobby (أبيض، وأحمر، وبرجندي، وبينك). والأشيك (Descamps Florilège، وPupilla Vita، وChakra Derin) **لونين من الخيط** في الفوطة الواحدة.
+- **Lila اترقّى لـ «شغال»** (3 براندات)، بس هو ليلكي فاتح مش الموف الغامق بتاعنا، فمادخلش الباليتة.

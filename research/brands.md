@@ -62,7 +62,7 @@
 | Yves Delorme | فرنسا | مابيفتحش مرتين (2026-12-08 و 2026-12-10). يتشال من الدور لحد ما الشبكة تسمح |
 | Linens (الخط الفاخر) | تركيا | اتأكدنا 2026-12-15: https://www.linens.com.tr (بريميوم من مجموعة Zorlu/Taç أكتر منه فاخر). اتدرس 2026-12-15. الجاي في الدور: Frette تاني (صفحة أطفال مفيش: /en_US/kids طلعت 410)، أو Alexandre Turpault |
 | Chakra | تركيا | اتأكدنا 2026-12-10: https://www.chakra.com.tr/yatak-odasi. اتدرس 2026-12-10 (بريميوم أكتر منه فاخر) |
-| Descamps | فرنسا | اتأكدنا 2026-12-12: https://www.descamps.com/fr/univers-descamps/descamps/notre-savoir-faire. اتدرس 2026-12-12، والملايات 2026-12-20 (بيفتح في Playwright). الجاي في الدور: Frette (مناشف أو كوفرتات لو فتح)، أو D. Porthault (مناشف) |
+| Descamps | فرنسا | اتأكدنا 2026-12-12: https://www.descamps.com/fr/univers-descamps/descamps/notre-savoir-faire. اتدرس 2026-12-12، والملايات 2026-12-20، و**المناشف 2026-12-23**: https://www.descamps.com/fr/linge-de-bain/bain/draps-de-bain (Playwright، والرابط /fr/linge-de-bain-descamps/tous بيقول «Produit non disponible»). الجاي في الدور: Alexandre Turpault أو Frette (جوبير/ملايات بدانتيل)، أو D. Porthault لو الشبكة سمحت |
 | — براندات مصرية فاخرة — | مصر | **الفريق يدوّر عليها ويضيفها** بعد ما يتأكد من موقعها الرسمي ومنتجاتها. ماحطّتش أسماء لأني مش متأكد منها |
 
 ## توزيع البراندات على أيام الأسبوع
@@ -117,3 +117,11 @@
 - **Yataş Mini** (Boone، وWonderland، وUnicorn، وFriends، وHermal): صور Akakçe بتتحمل، وصور p1-img-yatas.mncdn.com محجوبة.
 - محجوب: n11scdn.akamaized.net (صور Cotton Box Mamiduck).
 
+
+## روابط المناشف (اتأكدنا 2026-12-23)
+- Akakçe (القوايم في ld+json ItemList «En Popüler»): https://www.akakce.com/havlu.html ، و/havlu/jakarli.html ، و/havlu/nakisli-havlu.html ، و/havlu/ceyizlik.html ، و/havlu/puskullu-havlu.html. الصور الكبيرة على cdn.akakce.com/z/<براند>/<اسم>.jpg بتتحمل، والمواصفات في «Malzeme Türü» و«Ürün Özellikleri».
+- Karaca مناشف: https://www.karaca.com/havlu (ItemList 30 منتج، أوله Green Black Hereke وKaşmir Home Dream). الصور 600×600 على cdn.karaca.com بتتحمل.
+- Pupilla: https://www.pupillacollection.com/havlu (أوله Vita Penye 470 TL) و/nakisli-aksesuarli-havlu. الوصف في «description» جوه الصفحة، والصور (cdn.myikas.com) محجوبة.
+- Descamps مناشف: https://www.descamps.com/fr/linge-de-bain/bain/draps-de-bain ، و/serviettes-de-toilette ، و/serviettes-invite ، والكولكشنز /fr/linge-de-bain/collections/divine و/prestigieuse (Playwright بس).
+- **براندات جديدة:** **Evidea** (Soft Zeleno، #1 في الشراشيب)، و**Sarev** (Soho، جاكار). الموقع الرسمي لسه للاتنين.
+- محجوب: cdn.myikas.com، وstatics-mp.boyner.com.tr، وiis-akakce.akamaized.net.
