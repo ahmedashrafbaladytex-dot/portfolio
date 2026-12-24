@@ -2,4 +2,5 @@
 - بلح (الأصلية 1024×1536): https://www.canva.com/M/MAHeiuiVfno
 - حمّام السوق (الأصلية 1024×1536): https://www.canva.com/M/MAHeitPIRTU
 - بُلطي (الأصلية 1024×1536): https://www.canva.com/M/MAHemI4XYY0
-- فِخار: ماتعملش. رصيد Canva AI خلص، والتكبير 4× كمان اترفض لنفس السبب.
+- فِخار (الأصلية 1024×1536): https://www.canva.com/M/MAHerxrRFQg
+- التكبير 4×: اترفض («Not enough AI credits»).
