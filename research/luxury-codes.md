@@ -145,3 +145,15 @@
 - **الطقم اسمه «Parure de bain»:** فوطة حمام 100×150 + serviette de toilette + serviette invité + برنس كيمونو، بنفس الاسم واللون.
 - **الأسعار:** La Mousseuse 105 €، وDivine 69 €، وFlorilège 109 € (فوطة 100×150)، وبرنس Florilège 210 €.
 - **التصوير:** رصّة فوط مطبقة على أبيض، الشريط باين في الطرف (صورة La Mousseuse Sapin). **التغليف:** ماشفناهوش، غير مؤكد.
+
+
+## Frette – الدانتيل (إيطاليا، اتدرس 2026-12-24؛ الملايات 2026-12-08، والمناشف 2026-12-16، وGrace 2026-12-22)
+المصادر: https://www.frette.com/en_US/bed-linens-shop-all?prefn1=family&prefv1=Balance%20Lace ، https://www.frette.com/en_US/bed-linens-shop-all?prefn1=family&prefv1=Forever%20Lace ، https://www.frette.com/en_US/balance-lace-sham.html ، https://www.frette.com/en_US/forever-lace-sham.html ، https://www.frette.com/en_US/forever-lace-sheet-set.html (Playwright).
+- **الدانتيل إطار مقفول جوه فلانش:** في صور Balance Lace وForever Lace، شريط دانتيل رفيع (حوالي 3–4 سم بالعين، غير مؤكد) مستطيل بالأربع جهات جوه فلانش أكسفورد عريض، والنص سادة.
+- **الكلام:** «the simple minimalism of the main portion of the sham makes this style ideally suited to today's tastes». والدانتيل «delicate macrame lace» و«shagreen lace embroidery» (ملمس جلد سمك، خلايا، مش ورد).
+- **لون واحد، والدانتيل بلون القماش:** Forever Lace = White بس، وBalance Lace = Milk بس.
+- **الأسعار:** Balance Lace Sham $700، وForever Lace Sham $575، وBoudoir $365، وطقم الملايات $2,275، والكفر $1,520–1,925. قصاد Grace Sham السادة $290–310: **الدانتيل بيضاعف السعر**.
+- **الطقم بيكمل في الحمام:** Balance Lace Bath Sheet $425 وHand Towel $160 بنفس الدانتيل.
+- **الخامة:** «Frette's Signature Sateen».
+- **التصوير (صورة):** مخدتين على ملاية مطبقة، وخلفية ستارة كتان بيج، ومفيش اكسسوارات.
+- **اتطبق عندنا:** «طَمي» (2026-12-24).

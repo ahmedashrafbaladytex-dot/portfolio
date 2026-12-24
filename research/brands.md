@@ -25,6 +25,7 @@
 | Tivolyo Home | بيكيه، نيفريسم | https://tivolyohome.com (ظهر في البحث، مافتحناهوش) | لسه |
 | Clasy | نيفريسم، جوبير | على Akakçe: https://www.akakce.com/nevresim-takimi/en-ucuz-clasy-britta-cift-kisilik-fiyati,672836028.html (Britta، #24 في «Dantelli»، الصورة اتحملت 2026-12-17). Trendyol بيرجّع 403 | Akakçe اتأكد 2026-12-17، والموقع الرسمي لسه |
 | Cotton Box | نيفريسم مطرز (3D Nakışlı، Puff)، وبيبي مطرز (Cuddly، وPunch): أول 4 في «الأكتر شراءً» في https://www.akakce.com/bebek-nevresim-takimi/nakisli-bebek-nevresim-takimi.html (اتأكدنا 2026-12-15) | على Akakçe: https://www.akakce.com/nevresim-takimi/en-ucuz-cotton-box-perla-3d-nakisli-saten-fiyati,538822329.html | الموقع الرسمي لسه (Akakçe اتأكد 2026-12-13) |
+| Çeyiz Diyarı | نيفريسم جهاز «Fransız Dantelli» (Hüsna Cappucino #4، وSeda Krem #6، وPuka Sade Bej #7 في «Dantelli») | على Akakçe: https://www.akakce.com/nevresim-takimi/en-ucuz-ceyiz-diyari-fransiz-dantelli-husna-ceyizlik-cappucino-fiyati,373416998.html (الصور محجوبة، والموقع الرسمي ceyizdiyari.com البروكسي رافضه 2026-12-24) | Akakçe اتأكد 2026-12-24 |
 | Nazik Home | نيفريسم دانتيل + بيكيه (طقم 7 قطع) | على Akakçe بس: https://www.akakce.com/nevresim-takimi/en-ucuz-nazik-home-juliette-dantelli-ve-pike-7-parca-seti-krem-cift-kisilik-fiyati,792727556.html | الموقع الرسمي لسه |
 
 ## أوروبي
@@ -52,7 +53,7 @@
 
 | البراند | البلد | الحالة |
 |---|---|---|
-| Frette | إيطاليا | اتأكدنا 2026-12-08: https://www.frette.com/en_US/bed-linens (بيعمل مفروشات ومناشف، وبيحوّل على /en_US/bed-linens-shop-all وبيفتح في Playwright 2026-12-22). اتدرس 2026-12-08، وخط Grace والتطريز الجديد 2026-12-22. مفيش قسم أطفال. الجاي في الدور: Descamps (مناشف أو كوفرتات) | المناشف اتدرست 2026-12-16: https://www.frette.com/en_US/best-sellers-bath (صفحة /en_US/bath بترجع 410). الجاي في الدور: Alexandre Turpault (ملايات) أو Descamps
+| Frette | إيطاليا | اتأكدنا 2026-12-08: https://www.frette.com/en_US/bed-linens (بيعمل مفروشات ومناشف، وبيحوّل على /en_US/bed-linens-shop-all وبيفتح في Playwright 2026-12-22). اتدرس 2026-12-08، وخط Grace والتطريز الجديد 2026-12-22، و**الدانتيل (Balance Lace وForever Lace) 2026-12-24**: https://www.frette.com/en_US/bed-linens-shop-all?prefn1=family&prefv1=Forever%20Lace. مفيش قسم أطفال. الجاي في الدور يوم الجوبير الجاي: Alexandre Turpault أو Descamps («dentelles appliquées»). الجاي في الدور: Descamps (مناشف أو كوفرتات) | المناشف اتدرست 2026-12-16: https://www.frette.com/en_US/best-sellers-bath (صفحة /en_US/bath بترجع 410). الجاي في الدور: Alexandre Turpault (ملايات) أو Descamps
 | Pratesi | إيطاليا | مابيفتحش مرتين (2026-12-09، و2026-12-13: /en/bed-linens طلعت 404). يتشال من الدور |
 | Rivolta Carmignani | إيطاليا | اتأكدنا 2026-12-13: https://www.rivoltacarmignani.com ، والكولكشنز: https://www.rivoltacarmignani.com/collezioni/collezioni-casa/lounge/ (اتأكدنا 2026-12-14). اتدرس 2026-12-14. الجاي في الدور: Linens (الخط الفاخر) لو فتح، أو Frette تاني |
 | Society Limonta | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
@@ -125,3 +126,11 @@
 - Descamps مناشف: https://www.descamps.com/fr/linge-de-bain/bain/draps-de-bain ، و/serviettes-de-toilette ، و/serviettes-invite ، والكولكشنز /fr/linge-de-bain/collections/divine و/prestigieuse (Playwright بس).
 - **براندات جديدة:** **Evidea** (Soft Zeleno، #1 في الشراشيب)، و**Sarev** (Soho، جاكار). الموقع الرسمي لسه للاتنين.
 - محجوب: cdn.myikas.com، وstatics-mp.boyner.com.tr، وiis-akakce.akamaized.net.
+
+
+## روابط الجوبير (اتأكدنا 2026-12-24)
+- Akakçe «Dantelli» الأكتر شعبية: https://www.akakce.com/nevresim-takimi/dantelli-nevresim-takimi,11.html (171 منتج). أول 10: Nazik Blenda، وDantela Valeria Vita، وNazik Juliette، و**Çeyiz Diyarı Hüsna**، و**Karaca Teora Pudra**، وÇeyiz Diyarı Seda، وPuka Sade، و**Karaca Ricamo**، وKaraca Velisse، وLunelle.
+- صور Karaca الجديدة بتتحمل: https://cdn.akakce.com/z/karaca-home/karaca-home-teora-dantelli-pudra-cift-kisilik.jpg (و-ricamo-، و-white-collection-mia-beyaz-). صفحات Teora وRicamo وMia على karaca.com طلعت 404 بالروابط اللي جربناها.
+- Dantela صورة صغيرة: https://cdn.akakce.com/dantela/dantela-valeria-vita-pamuk-saten-x.jpg (نسخة /z/ طلعت 404).
+- **براندات جديدة:** Çeyiz Diyarı، وTomira، وYekpare (صورهم محجوبة على iis-akakce.akamaized.net).
+- Frette دانتيل: Balance Lace وForever Lace (فوق، Playwright).
