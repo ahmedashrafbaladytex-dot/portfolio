@@ -4,3 +4,7 @@
 - nawwaret-elotn-flat.png: حرف دانتيل 70 مم، قطاع 50 سم.
 - mesht-elnol-flat.png: كسرات + إنسرشن 22 مم، قطاع 30 سم.
 - wara2-elgawafa-flat.png: تكرار 36×36 نص نقلة (المعروض 72×72).
+
+## صور Canva
+- طَمي (الأصلية 1024×1536): https://www.canva.com/M/MAHevbrpMQI
+- نوّارة القطن، مِشط النول، ورق الجوافة: ماتعملوش، والتكبير 4× اترفض («Not enough AI credits») بعد صورة واحدة.
