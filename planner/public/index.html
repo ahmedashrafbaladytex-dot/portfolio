@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مخطط التطريز – بلدي تكس</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#f4f5f3;--card:#fff;--text:#22302b;--muted:#5d6b65;--line:#dde2de;--main:#2f5d50;--soft:#e6eeea;
+  --bad:#a62b1f;--bad-soft:#fbe9e6;--warn:#825300;--warn-soft:#fcf1da}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 "Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:12px 20px 0}
+.wrap{max-width:1180px;margin:auto}
+h1{font-size:20px;margin:0 0 8px} h2{font-size:18px;margin:0}
+button,input,select{font:inherit;color:inherit;border:1px solid #b9c3be;border-radius:8px;background:#fff;padding:7px 12px;min-height:40px}
+button{cursor:pointer} button:hover{background:var(--soft)} button:disabled{opacity:.5;cursor:default}
+button.main{background:var(--main);border-color:var(--main);color:#fff} button.main:hover{background:#244a40}
+:focus-visible{outline:3px solid #7fb3a2;outline-offset:1px}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;white-space:nowrap}
+nav button[aria-current=page]{border-color:var(--main);font-weight:600}
+main{padding:18px 20px 60px}
+.bar{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:14px}
+.bar label{display:grid;font-size:14px;color:var(--muted)}
+.note{border-radius:8px;padding:10px 14px;margin-bottom:12px;background:var(--warn-soft);color:var(--warn)}
+.note.bad{background:var(--bad-soft);color:var(--bad)}
+.sum{margin:0 0 14px;font-size:17px}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:16px;overflow:hidden}
+section>.head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 16px;align-items:center}
+.muted{color:var(--muted);font-size:14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%} th,td{text-align:start;padding:9px 12px;border-top:1px solid var(--line);vertical-align:middle}
+th{font-size:14px;color:var(--muted);font-weight:600;white-space:nowrap} td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.change td{background:var(--soft);padding:5px 12px;font-size:14px}
+.tag{display:inline-block;border-radius:6px;padding:1px 8px;font-size:14px;white-space:nowrap;background:var(--soft)}
+.tag.late,.tag.urgent{background:var(--bad-soft);color:var(--bad)} .tag.tight,.tag.tbd{background:var(--warn-soft);color:var(--warn)}
+.empty{padding:16px;color:var(--muted);border-top:1px solid var(--line)}
+dialog{border:1px solid var(--line);border-radius:12px;padding:20px;width:min(560px,94vw);color:inherit}
+dialog::backdrop{background:#0006}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:14px 0}
+.fields label{display:grid;gap:3px;font-size:14px} .fields label.check{display:flex;align-items:center;gap:8px;font-size:16px}
+.fields input[type=checkbox]{min-height:0;width:20px;height:20px}
+.row{display:flex;gap:8px}
+@media print{header,.bar,.noprint{display:none!important} body{background:#fff;font-size:13px} main{padding:0} section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>مخطط التطريز</h1><nav id="nav" aria-label="الأقسام"></nav></div></header>
+<main class="wrap"><div id="msg" role="status"></div><div id="view"></div></main>
+<dialog id="dlg"></dialog>
+<script>
+'use strict';
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const day = s => new Date(s.slice(0,10)+'T00:00').toLocaleDateString('ar-EG-u-nu-latn',{weekday:'long',day:'numeric',month:'numeric'});
+const at = s => `${day(s)} <bdi>${s.slice(11,16)}</bdi>`;
+const hours = m => m < 60 ? `${m} د` : `${Math.floor(m/60)} س${m%60 ? ` ${m%60} د` : ''}`;
+const RISK = {late:'هيتأخر', tight:'على آخر يوم', ok:'في الميعاد'};
+
+// الحقل: [العمود، الاسم، النوع، لازم؟]
+const T = {
+  orders:{title:'الطلبات', one:'طلب', key:'order_code', fields:[['order_code','كود الطلب (سيبه فاضي وهيتعمل لوحده)'],['customer','العميل'],
+    ['sku_code','الصنف','sku',1],['quantity','الكمية','number',1],['quantity_done','اللي خلص منها','number'],['due_date','ميعاد التسليم','date',1],
+    ['priority','الأولوية',{normal:'عادي',urgent:'عاجل'}],['status','الحالة',{open:'مفتوح',done:'خلص',cancelled:'ملغي'}],['notes','ملاحظات'],
+    ['material_ready','الخامة جاهزة','check'],['is_sample','بيانات تجريبية','check']],
+    cols:['order_code','customer','sku_code','quantity','quantity_done','due_date','priority','material_ready']},
+  skus:{title:'الأصناف', one:'صنف', key:'sku_code', tbd:['color_code','motif_w_cm','motif_h_cm','stitch_min_per_batch'],
+    fields:[['sku_code','كود الصنف','',1],['brand','الماركة'],['category','القسم'],['color_code','كود اللون'],['motif_w_cm','عرض الرسمة (سم)','number'],
+    ['motif_h_cm','ارتفاع الرسمة (سم)','number'],['stitch_min_per_batch','دقايق التشغيلة الواحدة','number'],['lace_sku','كود الدانتيل'],
+    ['box_size','مقاس العلبة'],['is_sample','أرقام تجريبية','check']],
+    cols:['sku_code','brand','category','color_code','motif_w_cm','motif_h_cm','stitch_min_per_batch']},
+  machines:{title:'الماكينات', one:'ماكينة', key:'machine_id', tbd:['heads','head_spacing_cm','max_width_cm','max_height_cm','shift_minutes','changeover_minutes'],
+    fields:[['machine_id','كود الماكينة','',1],['heads','عدد الرؤوس','number'],['head_spacing_cm','المسافة بين الرؤوس (سم)','number'],
+    ['max_width_cm','أقصى عرض رسمة (سم)','number'],['max_height_cm','أقصى ارتفاع رسمة (سم)','number'],['shift_start','بداية الوردية','time'],
+    ['shift_minutes','دقايق الوردية (من غير الراحات)','number'],['changeover_minutes','دقايق تغيير اللون','number'],
+    ['active','شغالة','check'],['is_sample','أرقام تجريبية','check']],
+    cols:['machine_id','heads','head_spacing_cm','shift_start','shift_minutes','changeover_minutes','active']}
+};
+let data = null, plan = null, tab = 'plan', start = iso(new Date()), ticket = 0;
+
+async function api(path, method = 'GET', body) {
+  let r;
+  try { r = await fetch('/api/' + path, {method, headers: body ? {'Content-Type':'application/json'} : {}, body: body && JSON.stringify(body)}); }
+  catch { throw new Error('السيرفر مش بيرد. اتأكد إنه شغال.'); }
+  const out = await r.json();
+  if (!r.ok) throw new Error(out.error || 'حصل خطأ');
+  return out;
+}
+const say = (text = '') => { $('#msg').innerHTML = text ? `<div class="note bad">${esc(text)}</div>` : ''; };
+
+async function refresh() {
+  const mine = ++ticket;
+  say(); plan = null; draw();
+  try {
+    const d = await api('data'); if (mine !== ticket) return;
+    data = d; draw();
+    const p = await api('plan?start=' + start); if (mine !== ticket) return;
+    plan = p; draw();
+  } catch (e) { if (mine === ticket) { plan = {failed: true}; draw(); say(e.message); } }
+}
+
+function draw() {
+  const tabs = {plan: 'خطة الشغل', orders: 'الطلبات', skus: 'الأصناف', machines: 'الماكينات'};
+  $('#nav').innerHTML = Object.entries(tabs).map(([k, v]) => `<button data-tab="${k}" ${k === tab ? 'aria-current="page"' : ''}>${v}</button>`).join('');
+  $('#view').innerHTML = tab === 'plan' ? planView() : tableView(tab);
+}
+
+function planView() {
+  const bar = `<div class="bar"><label>بداية الخطة<input type="date" id="start" value="${start}"></label>
+    <button class="main" data-do="refresh" ${plan ? '' : 'disabled'}>احسب الخطة من جديد</button><button data-do="print" ${plan && !plan.failed ? '' : 'disabled'}>اطبع</button></div>`;
+  if (!plan) return bar + '<p class="muted">بيحسب أحسن ترتيب… ممكن ياخد لحد 15 ثانية.</p>';
+  if (plan.failed) return bar;
+  const jobs = plan.machines.flatMap(m => m.jobs);
+  let h = bar;
+  if (plan.uses_sample) h += '<div class="note"><strong>خطة تجريبية.</strong> فيها أرقام مش حقيقية، ما تشغّلش عليها المصنع.</div>';
+  if (plan.incomplete_machines.length) h += `<div class="note">ماكينات بياناتها ناقصة ومش داخلة الخطة: <bdi>${esc(plan.incomplete_machines.map(m => m.machine_id).join('، '))}</bdi></div>`;
+  h += `<p class="sum">من ${day(plan.start_date)}: <strong>${jobs.length}</strong> طلب في الخطة، <strong>${plan.late_count}</strong> هيتأخر، <strong>${plan.changeovers}</strong> تغيير لون، <strong>${plan.excluded.length}</strong> مستبعد.</p>`;
+  for (const m of plan.machines) {
+    h += `<section><div class="head"><h2><bdi>${esc(m.machine_id)}</bdi></h2><span class="muted">${m.jobs.length ? 'آخر شغل: ' + at(m.jobs.at(-1).finish) : ''}</span></div>`;
+    h += m.jobs.length ? `<div class="scroll"><table><thead><tr><th>#</th><th>الطلب</th><th>الصنف واللون</th><th>الكمية</th><th>البداية</th><th>النهاية</th><th>التسليم</th><th class="noprint">تثبيت</th></tr></thead><tbody>` +
+      m.jobs.map((j, i) => (j.color_change ? `<tr class="change"><td colspan="8">تغيير لون إلى <bdi>${esc(j.color_code)}</bdi> (${m.changeover_minutes} دقيقة)</td></tr>` : '') +
+      `<tr><td>${i + 1}</td><td><strong><bdi>${esc(j.order_code)}</bdi></strong> ${j.priority === 'urgent' ? '<span class="tag urgent">عاجل</span>' : ''}<div class="muted">${esc(j.customer)}</div></td>
+      <td><bdi>${esc(j.sku_code)}</bdi><div class="muted"><bdi>${esc(j.color_code)}</bdi></div></td>
+      <td class="n">${j.remaining}<div class="muted">${j.runs} تشغيلة × ${j.heads} رؤوس، ${hours(j.minutes)}</div></td><td class="n">${at(j.start)}</td><td class="n">${at(j.finish)}</td>
+      <td class="n">${day(j.due_date)}<div><span class="tag ${j.risk}">${RISK[j.risk]}</span></div></td>
+      <td class="noprint n"><button data-pin="${esc(j.order_code)}">${j.pinned_machine_id ? 'متثبت' + (j.pinned_seq ? ` (${j.pinned_seq})` : '') : 'ثبّت'}</button></td></tr>`).join('') + '</tbody></table></div>'
+      : '<div class="empty">مفيش شغل على الماكينة دي.</div>';
+    h += '</section>';
+  }
+  if (!plan.machines.length) h += '<section><div class="empty" style="border:0">مفيش ماكينة جاهزة للخطة. كمّل بيانات الماكينات من تبويب «الماكينات».</div></section>';
+  if (plan.excluded.length) h += `<section><div class="head"><h2>طلبات مستبعدة</h2></div><div class="scroll"><table><thead><tr><th>الطلب</th><th>الصنف</th><th>التسليم</th><th>السبب</th><th class="noprint"></th></tr></thead><tbody>` +
+    plan.excluded.map(e => `<tr><td><strong><bdi>${esc(e.order_code)}</bdi></strong><div class="muted">${esc(e.customer)}</div></td><td><bdi>${esc(e.sku_code)}</bdi></td><td class="n">${day(e.due_date)}</td><td>${esc(e.reason)}</td>
+    <td class="noprint n"><button data-fix="${esc(e.order_code)}" data-code="${e.code}">${e.code === 'pin' ? 'عدّل التثبيت' : 'عدّل'}</button></td></tr>`).join('') + '</tbody></table></div></section>';
+  return h + '<p class="muted">الأوقات تقريبية لأن الوردية محسوبة من غير الراحات.</p>';
+}
+
+function show(table, f, row) {
+  const [name, , type] = f, v = row[name];
+  if (v === null || v === undefined || v === '') return T[table].tbd?.includes(name) ? '<span class="tag tbd">ناقص</span>' : '';
+  if (type === 'check') return v ? 'أيوه' : 'لأ';
+  if (type === 'date') return day(v);
+  if (type === 'time') return esc(v.slice(0, 5));
+  if (type && typeof type === 'object') return esc(type[v]);
+  return `<bdi>${esc(v)}</bdi>`;
+}
+function tableView(t) {
+  if (!data) return '<p class="muted">بيحمّل…</p>';
+  const c = T[t], fields = c.cols.map(n => c.fields.find(f => f[0] === n));
+  return `<div class="bar"><button class="main" data-edit="">ضيف ${c.one}</button></div><section>` + (data[t].length ?
+    `<div class="scroll"><table><thead><tr>${fields.map(f => `<th>${f[1].replace(/ \(سيبه.*/, '')}</th>`).join('')}<th></th></tr></thead><tbody>` +
+    data[t].map(r => `<tr>${fields.map(f => `<td>${show(t, f, r)}${f[0] === c.key && r.is_sample ? ' <span class="tag tbd">تجريبي</span>' : ''}</td>`).join('')}<td><button data-edit="${esc(r[c.key])}">عدّل</button></td></tr>`).join('') +
+    '</tbody></table></div>' : `<div class="empty" style="border:0">مفيش بيانات لسه. ابدأ بـ «ضيف ${c.one}».</div>`) + '</section>';
+}
+
+const options = (list, v) => list.map(([k, n]) => `<option value="${esc(k)}" ${k === (v ?? '') ? 'selected' : ''}>${esc(n)}</option>`).join('');
+function dialog(title, fields, save) {
+  const d = $('#dlg');
+  d.innerHTML = `<form><h2>${title}</h2><div class="fields">${fields}</div><div class="err" role="alert"></div><div class="row"><button class="main">احفظ</button><button type="button" data-do="close">إلغاء</button></div></form>`;
+  d.querySelector('form').onsubmit = async e => {
+    e.preventDefault();
+    const b = d.querySelector('.main'); b.disabled = true;
+    try { await save(e.target); d.close(); refresh(); }
+    catch (x) { d.querySelector('.err').innerHTML = `<div class="note bad">${esc(x.message)}</div>`; b.disabled = false; }
+  };
+  d.showModal();
+}
+function edit(t, key) {
+  const c = T[t], old = key ? data[t].find(r => r[c.key] === key) : null;
+  const row = old || {priority: 'normal', status: 'open', active: true, shift_start: '08:00', quantity_done: 0};
+  const html = c.fields.map(([n, label, type, must]) => {
+    const v = row[n], a = `name="${n}" ${must ? 'required' : ''}`;
+    if (old && n === c.key) return `<div>${label.replace(/ \(سيبه.*/, '')}<br><strong><bdi>${esc(v)}</bdi></strong></div>`;
+    if (type === 'check') return `<label class="check"><input type="checkbox" name="${n}" ${v ? 'checked' : ''}>${label}</label>`;
+    if (type === 'sku') return `<label>${label}<select ${a}>${options([['', 'اختار الصنف'], ...data.skus.map(s => [s.sku_code, s.sku_code])], v)}</select></label>`;
+    if (typeof type === 'object') return `<label>${label}<select ${a}>${options(Object.entries(type), v)}</select></label>`;
+    return `<label>${label}<input ${a} type="${type || 'text'}" ${type === 'number' ? 'step="any" min="0"' : ''} value="${esc(type === 'time' ? (v || '').slice(0, 5) : v)}"></label>`;
+  }).join('');
+  dialog(old ? `تعديل ${c.one}` : `${c.one} جديد`.replace('ماكينة جديد', 'ماكينة جديدة'), html, form => {
+    const body = {};
+    for (const [n, , type] of c.fields) { const el = form.elements[n]; if (el) body[n] = type === 'check' ? el.checked : el.value === '' ? null : type === 'number' ? Number(el.value) : el.value; }
+    return old ? api(`${t}/${encodeURIComponent(key)}`, 'PUT', body) : api(t, 'POST', body);
+  });
+}
+function pin(code) {
+  const o = data.orders.find(r => r.order_code === code);
+  dialog(`تثبيت <bdi>${esc(code)}</bdi>`, `<label>الماكينة<select name="m">${options([['', 'من غير تثبيت'], ...data.machines.map(m => [m.machine_id, m.machine_id])], o.pinned_machine_id)}</select></label>
+    <label>ترتيبه في أول الماكينة (اختياري)<input name="s" type="number" min="1" step="1" value="${esc(o.pinned_seq)}"></label>
+    <p class="muted" style="grid-column:1/-1;margin:0">الطلبات اللي ليها ترتيب بتتشغل الأول: 1 وبعده 2 وهكذا، والباقي بيترتب بعدها.</p>`,
+    f => api('orders/' + encodeURIComponent(code), 'PUT', {pinned_machine_id: f.elements.m.value || null, pinned_seq: f.elements.m.value && f.elements.s.value ? Number(f.elements.s.value) : null}));
+}
+function fix(code, why) {
+  const o = data.orders.find(r => r.order_code === code);
+  if (why === 'pin') pin(code);
+  else if ((why === 'sku_data' || why === 'too_big') && data.skus.some(s => s.sku_code === o.sku_code)) edit('skus', o.sku_code);
+  else if (why === 'no_machine') { tab = 'machines'; draw(); }
+  else edit('orders', code);
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const d = b.dataset;
+  if (d.tab) { tab = d.tab; draw(); }
+  else if (d.pin) pin(d.pin);
+  else if (d.fix) fix(d.fix, d.code);
+  else if ('edit' in d) edit(tab, d.edit);
+  else if (d.do === 'refresh') refresh();
+  else if (d.do === 'print') print();
+  else if (d.do === 'close') $('#dlg').close();
+});
+document.addEventListener('change', e => { if (e.target.id === 'start' && e.target.value) { start = e.target.value; refresh(); } });
+refresh();
+</script>
+</body>
+</html>

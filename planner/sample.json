@@ -1,0 +1,22 @@
+{
+  "machines": [
+    {"machine_id": "EMB-A1", "heads": 6, "head_spacing_cm": 40, "max_width_cm": 100, "max_height_cm": 100, "shift_start": "08:00", "shift_minutes": 420, "changeover_minutes": 20, "active": true, "is_sample": true},
+    {"machine_id": "EMB-A2", "heads": 6, "head_spacing_cm": 40, "max_width_cm": 100, "max_height_cm": 100, "shift_start": "08:00", "shift_minutes": 420, "changeover_minutes": 20, "active": true, "is_sample": true}
+  ],
+  "skus": [
+    {"sku_code": "LAVA_BED_CREAM_01", "brand": "Lava", "category": "ملايات", "color_code": "CREAM", "motif_w_cm": 35, "motif_h_cm": 20, "stitch_min_per_batch": 25, "lace_sku": null, "box_size": "50x35", "is_sample": true},
+    {"sku_code": "LAVA_COV_SAGE_01", "brand": "Lava", "category": "كوفرتات", "color_code": "SAGE", "motif_w_cm": 70, "motif_h_cm": 60, "stitch_min_per_batch": 45, "lace_sku": null, "box_size": "60x40x20", "is_sample": true},
+    {"sku_code": "OWH_TOWEL_OFFW_01", "brand": "Off White House", "category": "مناشف", "color_code": "OFF_WHITE", "motif_w_cm": 12, "motif_h_cm": 8, "stitch_min_per_batch": 10, "lace_sku": null, "box_size": "15x25x10", "is_sample": true},
+    {"sku_code": "LAVAKIDS_SET_PINK_01", "brand": "LAVA KIDS", "category": "ملايات", "color_code": "DUSTY_PINK", "motif_w_cm": 30, "motif_h_cm": 30, "stitch_min_per_batch": 30, "lace_sku": null, "box_size": "50x35", "is_sample": true}
+  ],
+  "orders": [
+    {"order_code": "DEMO-01", "customer": "عميل تجريبي 1", "sku_code": "LAVA_BED_CREAM_01", "quantity": 60, "quantity_done": 0, "due_in_days": 1, "priority": "normal", "material_ready": true, "status": "open", "pinned_machine_id": null, "pinned_seq": null, "notes": null, "is_sample": true},
+    {"order_code": "DEMO-02", "customer": "عميل تجريبي 2", "sku_code": "LAVA_COV_SAGE_01", "quantity": 24, "quantity_done": 0, "due_in_days": 2, "priority": "urgent", "material_ready": true, "status": "open", "pinned_machine_id": null, "pinned_seq": null, "notes": null, "is_sample": true},
+    {"order_code": "DEMO-03", "customer": "عميل تجريبي 3", "sku_code": "OWH_TOWEL_OFFW_01", "quantity": 200, "quantity_done": 0, "due_in_days": 2, "priority": "normal", "material_ready": true, "status": "open", "pinned_machine_id": null, "pinned_seq": null, "notes": null, "is_sample": true},
+    {"order_code": "DEMO-04", "customer": "عميل تجريبي 4", "sku_code": "LAVAKIDS_SET_PINK_01", "quantity": 48, "quantity_done": 0, "due_in_days": 3, "priority": "normal", "material_ready": true, "status": "open", "pinned_machine_id": null, "pinned_seq": null, "notes": null, "is_sample": true},
+    {"order_code": "DEMO-05", "customer": "عميل تجريبي 5", "sku_code": "LAVA_BED_CREAM_01", "quantity": 90, "quantity_done": 0, "due_in_days": 4, "priority": "normal", "material_ready": true, "status": "open", "pinned_machine_id": null, "pinned_seq": null, "notes": null, "is_sample": true},
+    {"order_code": "DEMO-06", "customer": "عميل تجريبي 6", "sku_code": "OWH_TOWEL_OFFW_01", "quantity": 120, "quantity_done": 0, "due_in_days": 1, "priority": "urgent", "material_ready": true, "status": "open", "pinned_machine_id": null, "pinned_seq": null, "notes": null, "is_sample": true},
+    {"order_code": "DEMO-07", "customer": "عميل تجريبي 7", "sku_code": "LAVA_COV_SAGE_01", "quantity": 30, "quantity_done": 0, "due_in_days": 5, "priority": "normal", "material_ready": true, "status": "open", "pinned_machine_id": null, "pinned_seq": null, "notes": null, "is_sample": true},
+    {"order_code": "DEMO-08", "customer": "عميل تجريبي 8", "sku_code": "LAVAKIDS_SET_PINK_01", "quantity": 36, "quantity_done": 0, "due_in_days": 2, "priority": "normal", "material_ready": false, "status": "open", "pinned_machine_id": null, "pinned_seq": null, "notes": null, "is_sample": true}
+  ]
+}
