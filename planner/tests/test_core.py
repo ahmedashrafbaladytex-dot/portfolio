@@ -221,9 +221,9 @@ def test_catalogue_sizes_on_feiya():
     pieces = {s["sku_code"]: s["pieces"] for s in data["skus"]}
     runs = lambda p: tuple(pieces_per_run(m, p) for m in (m12, m6, m60))
     assert runs(pieces["براويز"][0]) == (2, 1, 3) and runs(pieces["براويز"][1]) == (6, 3, 6)
-    # كيس مخدة الكاروه وشريط المخدة الطويلة (45 سم على راس واحدة) على الـ 60 بس
-    assert [runs(p) for p in pieces["كاروه المحلة"]] == [(0, 0, 6), (0, 0, 12)]
-    assert [runs(p) for p in pieces["زهر بري"]] == [(6, 3, 6), (6, 3, 12)]
+    # المطرز في الطقمين دول الـ 2 خدادية بس، ورسمة الكاروه على الـ 60 بس
+    assert [runs(p) for p in pieces["كاروه المحلة"]] == [(0, 0, 6)]
+    assert [runs(p) for p in pieces["زهر بري"]] == [(6, 3, 6)]
 
 
 def test_only_first_thread_stops_the_machine():
