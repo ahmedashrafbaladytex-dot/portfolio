@@ -3,9 +3,9 @@ import threading
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from urllib.parse import parse_qs, urlsplit
 import pytest
-from store import COLUMNS, LocalStore, StoreError, SupabaseStore, clean
+from store import COLUMNS, LocalStore, Photos, StoreError, SupabaseStore, clean
 
-ORDER = dict(sku_code="LAVA_BED_CREAM_01", quantity=5, due_date="2027-01-01")
+ORDER = dict(sku_code="LAVA 904", quantity=5, due_date="2027-01-01")
 
 
 def test_clean_fills_defaults_and_drops_unknown():
@@ -24,7 +24,7 @@ def test_clean_rejects(bad):
 
 def test_partial_keeps_key_and_can_clear_values():
     assert clean("orders", dict(order_code="X", pinned_machine_id=""), True) == {"pinned_machine_id": None}
-    assert clean("skus", dict(motif_w_cm=None), True) == {"motif_w_cm": None}
+    assert clean("skus", dict(pieces=None), True) == {"pieces": None}
 
 
 def test_local_store(tmp_path):
@@ -94,3 +94,34 @@ def test_supabase_unreachable():
     with pytest.raises(StoreError) as e:
         SupabaseStore("http://127.0.0.1:9", "k").load()
     assert e.value.status == 502
+
+
+PIECE = dict(name="ملاية", per_set=1, kind="band", piece_w_cm=240, motif_w_cm=5, motif_h_cm=11, minutes="")
+
+
+def test_pieces():
+    row = clean("skus", dict(sku_code="X", pieces=[PIECE]))["pieces"][0]
+    assert row["motif_w_cm"] is None and row["minutes"] is None and row["motif_h_cm"] == 11
+    assert clean("skus", dict(sku_code="X", pieces=[]))["pieces"] == []
+    assert clean("skus", dict(sku_code="X"))["pieces"] is None
+
+
+@pytest.mark.parametrize("bad", ["x", [1], [{}], [{**PIECE, "kind": "z"}], [{**PIECE, "per_set": 0}], [PIECE, PIECE],
+                                 [{**PIECE, "name": " "}], [{**PIECE, "minutes": -1}]])
+def test_bad_pieces(bad):
+    with pytest.raises(StoreError):
+        clean("skus", dict(sku_code="X", pieces=bad))
+
+
+def test_photos(tmp_path):
+    ph = Photos(tmp_path / "a", tmp_path / "b")
+    assert ph.versions() == {}
+    code = "../../حرير 98/A"
+    ph.save(code, b"\xff\xd8\xff1")
+    assert ph.read(code) == b"\xff\xd8\xff1" and list(ph.versions()) == [code]
+    assert [f.parent.name for f in tmp_path.rglob("*.jpg")] == ["a"]
+    for args in ((code, b"<svg>"), ("", b"\xff\xd8\xff")):
+        with pytest.raises(StoreError):
+            ph.save(*args)
+    with pytest.raises(StoreError):
+        ph.read("nope")

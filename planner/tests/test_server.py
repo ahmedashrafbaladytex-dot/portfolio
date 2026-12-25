@@ -6,11 +6,12 @@ import urllib.request
 from http.server import ThreadingHTTPServer
 import pytest
 from server import make_handler
-from store import LocalStore
+from store import LocalStore, Photos
 
 
 def start(tmp_path, password=""):
-    srv = ThreadingHTTPServer(("127.0.0.1", 0), make_handler(LocalStore(tmp_path / "d.json"), password, time_limit=2))
+    srv = ThreadingHTTPServer(("127.0.0.1", 0), make_handler(LocalStore(tmp_path / "d.json"), password, time_limit=2,
+                                                             photos=Photos(tmp_path / "photos")))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
 
     def call(path, method="GET", body=None, **headers):
@@ -37,15 +38,17 @@ def test_sample_plan_and_pin(call):
     assert call("/")[0] == 200
     assert call("/api/data")[1]["mode"] == "sample"
     status, p = call("/api/plan?start=2026-12-27")
-    assert status == 200 and p["uses_sample"] and sum(len(m["jobs"]) for m in p["machines"]) == 7
-    assert [e["code"] for e in p["excluded"]] == ["material"]
-    assert call("/api/orders/DEMO-07", "PUT", {"pinned_machine_id": "EMB-A2", "pinned_seq": 1})[0] == 200
+    assert status == 200 and p["uses_sample"] and p["order_count"] >= 5
+    assert {"material", "no_embroidery", "sku_data"} <= {e["code"] for e in p["excluded"]}
+    job = p["machines"][0]["jobs"][-1]
+    assert call(f"/api/orders/{job['order_code']}", "PUT", {"pinned_machine_id": "FEIYA-60", "pinned_seq": 1})[0] == 200
     p = call("/api/plan?start=2026-12-27")[1]
-    assert p["machines"][1]["jobs"][0]["order_code"] == "DEMO-07"
+    m60 = next(m for m in p["machines"] if m["machine_id"] == "FEIYA-60")
+    assert m60["jobs"][0]["order_code"] == job["order_code"]
 
 
 def test_create_and_errors(call):
-    new = dict(order_code="طلب/1", sku_code="LAVA_BED_CREAM_01", quantity=6, due_date="2027-01-01")
+    new = dict(order_code="طلب/1", sku_code="LAVA 904", quantity=6, due_date="2027-01-01")
     assert call("/api/orders", "POST", new)[0] == 201
     assert call("/api/orders", "POST", new)[0] == 409
     assert call("/api/orders/%D8%B7%D9%84%D8%A8%2F1", "PUT", {"material_ready": True})[0] == 200
@@ -67,4 +70,19 @@ def test_password(tmp_path):
     assert call("/api/data", Authorization=token("x"))[0] == 401
     assert call("/api/data", Authorization="Basic !")[0] == 401
     assert call("/api/data", Authorization=token("سر"))[0] == 200
+    srv.shutdown()
+
+
+def test_photo_upload(tmp_path):
+    srv, call = start(tmp_path)
+    url = f"http://127.0.0.1:{srv.server_port}"
+    put = lambda raw: urllib.request.urlopen(urllib.request.Request(url + "/api/photos/LAVA%20904", method="PUT", data=raw))
+    assert put(b"\xff\xd8\xffabc").status == 200
+    with urllib.request.urlopen(url + "/photos/LAVA%20904") as r:
+        assert r.read() == b"\xff\xd8\xffabc" and r.headers["Content-Type"] == "image/jpeg"
+    assert "LAVA 904" in call("/api/data")[1]["photos"]
+    with pytest.raises(urllib.error.HTTPError) as e:
+        put(b"<svg/>")
+    assert e.value.code == 400
+    assert call("/photos/..%2f..%2fserver.py")[0] == 404
     srv.shutdown()

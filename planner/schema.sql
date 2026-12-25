@@ -14,24 +14,27 @@ create table if not exists machines (
   is_sample          boolean not null default false
 );
 
-create table if not exists skus (
-  sku_code             text primary key,
-  brand                text,
-  category             text,
-  color_code           text,
-  motif_w_cm           numeric check (motif_w_cm > 0),
-  motif_h_cm           numeric check (motif_h_cm > 0),
-  stitch_min_per_batch numeric check (stitch_min_per_batch > 0),         -- دقايق التشغيلة الواحدة على الماكينة
-  lace_sku             text,
-  box_size             text,
-  is_sample            boolean not null default false
+create table if not exists skus (          -- موديلات الأطقم
+  sku_code   text primary key,
+  brand      text,
+  category   text,
+  contents   text,
+  color_code text,                         -- اللون الأساسي، ولون الطلب بيغلبه
+  pieces     jsonb,                        -- قطع الطقم المطرزة. null = لسه مش متسجلة، [] = من غير تطريز
+  lace_sku   text,
+  box_size   text,
+  is_sample  boolean not null default false
 );
+-- لو شغّلت النسخة الأولى من الملف قبل كده:
+alter table skus add column if not exists contents text;
+alter table skus add column if not exists pieces jsonb;
 
 create table if not exists orders (
   order_code        text primary key,
   customer          text,
   sku_code          text not null references skus(sku_code),
-  quantity          integer not null check (quantity > 0),
+  color_code        text,
+  quantity          integer not null check (quantity > 0),               -- عدد الأطقم
   quantity_done     integer not null default 0 check (quantity_done >= 0),
   due_date          date not null,
   priority          text not null default 'normal' check (priority in ('normal', 'urgent')),
@@ -43,6 +46,7 @@ create table if not exists orders (
   is_sample         boolean not null default false,
   created_at        timestamptz not null default now()
 );
+alter table orders add column if not exists color_code text;
 create index if not exists orders_status_due on orders (status, due_date);
 
 -- مفيش أي policy: الوصول من سيرفر المخطط بس (service key)، والمفتاح العام مش هيشوف حاجة.

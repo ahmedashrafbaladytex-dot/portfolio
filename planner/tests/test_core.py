@@ -1,7 +1,7 @@
 from datetime import date
 import random
 import pytest
-from core import build_plan, usable_heads
+from core import build_plan, pieces_per_run
 
 SUN = date(2026, 12, 27)
 FRI = {4}
@@ -12,9 +12,12 @@ def machine(id="M1", **k):
                      shift_minutes=480, changeover_minutes=30, shift_start="08:00", active=True, is_sample=False), **k)
 
 
-def sku(code, color="CREAM", **k):
-    return dict(dict(sku_code=code, brand="Lava", category="ملايات", color_code=color, motif_w_cm=40, motif_h_cm=20,
-                     stitch_min_per_batch=10, is_sample=False), **k)
+def piece(name="خدادية", **k):
+    return dict(dict(name=name, per_set=1, kind="motif", piece_w_cm=10, motif_w_cm=40, motif_h_cm=20, minutes=10), **k)
+
+
+def sku(code, color="CREAM", pieces=None, is_sample=False, **k):
+    return dict(sku_code=code, brand="Lava", color_code=color, is_sample=is_sample, pieces=pieces or [piece(**k)])
 
 
 def order(code, sku_code, qty=60, due="2026-12-31", **k):
@@ -38,13 +41,54 @@ def reasons(p):
 
 @pytest.mark.parametrize("w,heads", [(10, 6), (40, 6), (41, 3), (80, 3), (81, 2), (100, 2)])
 def test_heads_drop_with_motif_width(w, heads):
-    assert usable_heads(machine(), sku("A", motif_w_cm=w)) == heads
+    assert pieces_per_run(machine(), piece(motif_w_cm=w)) == heads
+
+
+def test_factory_machines():
+    m40 = machine(heads=12, head_spacing_cm=40, max_width_cm=40, max_height_cm=75)
+    m60 = machine(heads=12, head_spacing_cm=60, max_width_cm=120, max_height_cm=120)
+    sheet = piece("ملاية", kind="band", piece_w_cm=240, motif_w_cm=None, motif_h_cm=11)
+    cushion = piece(piece_w_cm=75, motif_w_cm=9, motif_h_cm=9)
+    assert (pieces_per_run(m40, sheet), pieces_per_run(m60, sheet)) == (2, 3)
+    assert (pieces_per_run(m40, cushion), pieces_per_run(m60, cushion)) == (6, 6)
+    assert pieces_per_run(m40, piece(motif_w_cm=60)) == 0 and pieces_per_run(m60, piece(motif_w_cm=120)) == 6
+    assert pieces_per_run(m40, piece(motif_h_cm=80)) == 0
+    assert pieces_per_run(machine(), {**sheet, "piece_w_cm": 280}) == 0
+
+
+def test_set_is_split_into_pieces():
+    s = sku("A", pieces=[piece("ملاية", kind="band", piece_w_cm=240, motif_w_cm=None, minutes=30), piece(per_set=2)])
+    p = plan([order("1", "A", qty=9, quantity_done=3)], [s])
+    assert {j["piece"]: (j["sets"], j["count"], j["per_run"], j["runs"], j["minutes"]) for j in p["machines"][0]["jobs"]} == {
+        "ملاية": (6, 6, 1, 6, 180), "خدادية": (6, 12, 6, 2, 20)}
+    assert p["order_count"] == 1
+
+
+def test_whole_set_excluded_when_one_piece_does_not_fit():
+    p = plan([order("1", "A")], [sku("A", pieces=[piece(), piece("ملاية", motif_h_cm=200)])])
+    assert reasons(p) == {"1": "too_big"} and seq(p) == []
+
+
+def test_unknown_and_no_embroidery_are_different():
+    skus = [{**sku("U"), "pieces": None}, {**sku("P"), "pieces": []}]
+    p = plan([order("u", "U"), order("p", "P", material_ready=False)], skus)
+    assert reasons(p) == {"u": "sku_data", "p": "no_embroidery"}
+
+
+def test_order_colour_wins_and_is_required():
+    p = plan([order("1", "A", color_code="NAVY"), order("2", "N")], [sku("A"), sku("N", None)])
+    assert p["machines"][0]["jobs"][0]["color_code"] == "NAVY" and reasons(p) == {"2": "color"}
+
+
+def test_late_set_counts_once():
+    p = plan([order("1", "A", due="2026-12-01")], [sku("A", pieces=[piece(), piece("ملاية")])])
+    assert p["late_count"] == 1 and len(seq(p)) == 2
 
 
 def test_duration_uses_runs_and_remaining_quantity():
     p = plan([order("1", "A", qty=20, quantity_done=7)])  # 13 left / 6 heads = 3 runs
     j = p["machines"][0]["jobs"][0]
-    assert (j["remaining"], j["runs"], j["minutes"]) == (13, 3, 30)
+    assert (j["count"], j["runs"], j["minutes"]) == (13, 3, 30)
     assert j["start"] == "2026-12-27T08:00" and j["finish"] == "2026-12-27T08:30"
 
 
@@ -65,7 +109,7 @@ def test_urgent_before_normal():
 
 
 def test_exclusion_reasons():
-    skus = [sku("A"), sku("BIG", motif_w_cm=101), sku("TALL", motif_h_cm=120), sku("TBD", stitch_min_per_batch=None)]
+    skus = [sku("A"), sku("BIG", motif_w_cm=101), sku("TALL", motif_h_cm=120), sku("TBD", minutes=None)]
     p = plan([order("ok", "A"), order("mat", "A", material_ready=False), order("big", "BIG"), order("tall", "TALL"),
               order("tbd", "TBD"), order("done", "A", quantity_done=60), order("gone", "NOPE"),
               order("pin", "A", pinned_machine_id="M9")], skus)

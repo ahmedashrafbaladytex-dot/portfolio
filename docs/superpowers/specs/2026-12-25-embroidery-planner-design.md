@@ -24,3 +24,9 @@
 
 ## Not in this phase
 WhatsApp intake, light-fabric / export / minimum-colour-batch rules (still TBD), sewing and packing time, deleting `orders-system`.
+
+## Revision (2026-12-25): bed sets only
+- An order counts sets. A model lists its embroidered `pieces`; each piece is a job, and a set with one impossible piece is excluded whole. Colour belongs to the order.
+- `pieces` NULL = not recorded yet; `[]` = no embroidery. A piece is a `band` (continuous across its width) or a `motif` (one per piece).
+- Machines come from the owner-confirmed `factory.md` (Feiya 12 heads at 40 cm and 12 at 60 cm), replacing the 6-head entry of the first brief. **Owner to confirm**, along with unit counts.
+- This replaces the per-SKU motif columns, the towel SKU and the head rule above. Photos live on the server's disk, keyed by model code.

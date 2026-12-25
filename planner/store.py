@@ -62,6 +62,22 @@ def _clock(v):
     return v[:5]
 
 
+def _pieces(v):
+    """قطع الطقم المطرزة. قايمة فاضية = موديل من غير تطريز."""
+    if not isinstance(v, list) or len(v) > 10:
+        raise ValueError
+    out = []
+    for p in v:
+        kind = _choice("motif", "band")(p["kind"])
+        row = {"name": _text(p["name"]), "per_set": _number(1, whole=True, high=50)(p["per_set"]), "kind": kind}
+        for f in ("piece_w_cm", "motif_w_cm", "motif_h_cm", "minutes"):
+            row[f] = None if p.get(f) in (None, "") or (f == "motif_w_cm" and kind == "band") else positive(p[f])
+        out.append(row)
+    if not all(p["name"] for p in out) or len({p["name"] for p in out}) != len(out):
+        raise ValueError
+    return out
+
+
 positive, count = _number(0, strict=True), _number(1, whole=True)
 # العمود: (الاسم بالعربي، الفحص، القيمة الافتراضية). REQUIRED = لازم يتكتب.
 REQUIRED = object()
@@ -74,14 +90,14 @@ COLUMNS = {
         "changeover_minutes": ("دقايق تغيير اللون", _number(0, whole=True), None),
         "active": ("شغالة", _flag, True), "is_sample": ("رقم تجريبي", _flag, False)},
     "skus": {
-        "sku_code": ("كود الصنف", _text, REQUIRED), "brand": ("الماركة", _text, None), "category": ("القسم", _text, None),
-        "color_code": ("اللون", _text, None), "motif_w_cm": ("عرض الرسمة", positive, None),
-        "motif_h_cm": ("ارتفاع الرسمة", positive, None), "stitch_min_per_batch": ("دقايق التشغيلة", positive, None),
-        "lace_sku": ("كود الدانتيل", _text, None), "box_size": ("مقاس العلبة", _text, None),
-        "is_sample": ("رقم تجريبي", _flag, False)},
+        "sku_code": ("كود الموديل", _text, REQUIRED), "brand": ("الماركة", _text, None), "category": ("القسم", _text, None),
+        "contents": ("محتويات الطقم", _text, None), "color_code": ("اللون الأساسي", _text, None),
+        "pieces": ("قطع التطريز (الاسم مايتكررش)", _pieces, None), "lace_sku": ("كود الدانتيل", _text, None),
+        "box_size": ("مقاس العلبة", _text, None), "is_sample": ("رقم تجريبي", _flag, False)},
     "orders": {
         "order_code": ("كود الطلب", _text, None), "customer": ("العميل", _text, None),
-        "sku_code": ("الصنف", _text, REQUIRED), "quantity": ("الكمية", count, REQUIRED),
+        "sku_code": ("الموديل", _text, REQUIRED), "color_code": ("اللون", _text, None),
+        "quantity": ("عدد الأطقم", count, REQUIRED),
         "quantity_done": ("اللي خلص", _number(0, whole=True), 0), "due_date": ("ميعاد التسليم", _day, REQUIRED),
         "priority": ("الأولوية", _choice("normal", "urgent"), "normal"),
         "material_ready": ("الخامة جاهزة", _flag, False),
@@ -108,7 +124,7 @@ def clean(table, row, partial=False):
             continue
         try:
             out[name] = check(v)
-        except (ValueError, TypeError, OverflowError):
+        except (ValueError, TypeError, OverflowError, KeyError):
             raise StoreError(f"{label}: قيمة غير صحيحة") from None
     if table == "orders" and not partial and not out["order_code"]:
         out["order_code"] = f"ORD-{date.today():%y%m%d}-{secrets.token_hex(3).upper()}"
@@ -119,10 +135,41 @@ def clean(table, row, partial=False):
     return out
 
 
+class Photos:
+    """صور الموديلات: JPEG لكل كود. صور المستخدم في data، والجاهزة مع المشروع في photos."""
+
+    def __init__(self, folder=HERE / "data" / "photos", bundled=HERE / "photos"):
+        self.folder, self.bundled = Path(folder), Path(bundled)
+
+    @staticmethod
+    def _name(code):
+        return urllib.parse.quote(code, safe="") + ".jpg"
+
+    def versions(self):
+        return {urllib.parse.unquote(f.stem): int(f.stat().st_mtime)
+                for d in (self.bundled, self.folder) if d.is_dir() for f in d.glob("*.jpg")}
+
+    def read(self, code):
+        for d in (self.folder, self.bundled):
+            if (d / self._name(code)).is_file():
+                return (d / self._name(code)).read_bytes()
+        raise StoreError("مفيش صورة", 404)
+
+    def save(self, code, raw):
+        if not raw.startswith(b"\xff\xd8\xff"):
+            raise StoreError("الصورة لازم تكون JPEG")
+        if not code.strip() or len(self._name(code)) > 200:
+            raise StoreError("كود الموديل غير صحيح")
+        self.folder.mkdir(parents=True, exist_ok=True)
+        tmp = self.folder / (self._name(code) + f".{secrets.token_hex(4)}.tmp")
+        tmp.write_bytes(raw)
+        tmp.replace(self.folder / self._name(code))
+
+
 class LocalStore:
     mode = "sample"
 
-    def __init__(self, path=HERE / "data" / "local.json"):
+    def __init__(self, path=HERE / "data" / "local-sets.json"):
         self.path = Path(path)
         self.lock = threading.Lock()
         if not self.path.exists():
@@ -151,7 +198,7 @@ class LocalStore:
             return
         for field, target in (("sku_code", "skus"), ("pinned_machine_id", "machines")):
             if row.get(field) and row[field] not in {r[KEYS[target]] for r in data[target]}:
-                raise StoreError("كود الصنف أو الماكينة مش متسجل")
+                raise StoreError("كود الموديل أو الماكينة مش متسجل")
 
     def insert(self, table, row):
         with self.lock:
@@ -195,7 +242,7 @@ class SupabaseStore:
                 code = json.loads(e.read()).get("code")
             except (ValueError, AttributeError):
                 code = None
-            known = {"23505": ("الكود ده مستخدم قبل كده", 409), "23503": ("كود الصنف أو الماكينة مش متسجل", 400),
+            known = {"23505": ("الكود ده مستخدم قبل كده", 409), "23503": ("كود الموديل أو الماكينة مش متسجل", 400),
                      "23514": ("قيمة غير مسموح بيها", 400)}
             raise StoreError(*known.get(code, (f"Supabase رفض الطلب ({e.code} {code or ''})", 502))) from None
         except (urllib.error.URLError, TimeoutError):
