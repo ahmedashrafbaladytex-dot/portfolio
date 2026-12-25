@@ -8,11 +8,14 @@ create table if not exists machines (
   max_width_cm       numeric check (max_width_cm > 0),
   max_height_cm      numeric check (max_height_cm > 0),
   shift_start        time not null default '08:00',
-  shift_minutes      integer check (shift_minutes between 1 and 1440),   -- صافي من غير الراحات
-  changeover_minutes integer check (changeover_minutes >= 0),            -- تغيير لون الخيط
+  shift_minutes      integer check (shift_minutes between 1 and 1440),   -- دقايق الشغل في اليوم لكل الورديات
+  changeover_minutes integer check (changeover_minutes >= 0),            -- تغيير أول عمود إبر، والماكينة واقفة
+  stitches_per_min   numeric check (stitches_per_min > 0),               -- لتقدير الوقت من عدد الغرز
   active             boolean not null default true,
   is_sample          boolean not null default false
 );
+
+alter table machines add column if not exists stitches_per_min numeric check (stitches_per_min > 0);
 
 create table if not exists skus (          -- موديلات الأطقم
   sku_code   text primary key,

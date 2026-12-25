@@ -1,14 +1,23 @@
--- موديلات الأطقم من كتالوج المصنع، والماكينات من ملف إمكانيات المصنع.
+-- ماكينات Feiya وموديلات الأطقم زي ما صاحب المصنع أكدها.
+-- تقدير لسه محتاج رقم حقيقي (عشان كده is_sample = true): 10 دقايق لتغيير أول عمود، و650 غرزة في الدقيقة، وبداية اليوم 8 الصبح.
 -- pieces: null = تطريز الموديل لسه مش متسجل، '[]' = موديل مطبوع من غير تطريز.
-insert into machines (machine_id, heads, head_spacing_cm, max_width_cm, max_height_cm) values
-  ('FEIYA-40', 12, 40, 40, 75),
-  ('FEIYA-60', 12, 60, 120, 120)
+insert into machines (machine_id, heads, head_spacing_cm, max_width_cm, max_height_cm, shift_start, shift_minutes, changeover_minutes, stitches_per_min, is_sample) values
+  ('FEIYA-40-12-1', 12, 40, 40, 75, '08:00', 1440, 10, 650, true),
+  ('FEIYA-40-12-2', 12, 40, 40, 75, '08:00', 1440, 10, 650, true),
+  ('FEIYA-40-12-3', 12, 40, 40, 75, '08:00', 1440, 10, 650, true),
+  ('FEIYA-40-12-4', 12, 40, 40, 75, '08:00', 1440, 10, 650, true),
+  ('FEIYA-40-6-1', 6, 40, 40, 75, '08:00', 1440, 10, 650, true),
+  ('FEIYA-40-6-2', 6, 40, 40, 75, '08:00', 1440, 10, 650, true),
+  ('FEIYA-40-6-3', 6, 40, 40, 75, '08:00', 1440, 10, 650, true),
+  ('FEIYA-60-1', 12, 60, 120, 120, '08:00', 1440, 10, 650, true),
+  ('FEIYA-60-2', 12, 60, 120, 120, '08:00', 1440, 10, 650, true),
+  ('FEIYA-60-3', 12, 60, 120, 120, '08:00', 1440, 10, 650, true)
 on conflict do nothing;
 
 insert into skus (sku_code, brand, category, contents, pieces) values
-  ('براويز', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية 240×260، 2 خدادية 75×55', '[{"name": "ملاية", "per_set": 1, "kind": "band", "piece_w_cm": 240, "motif_w_cm": null, "motif_h_cm": 11, "minutes": null}, {"name": "خدادية", "per_set": 2, "kind": "motif", "piece_w_cm": 75, "motif_w_cm": 9, "motif_h_cm": 9, "minutes": null}]'),
-  ('كاروه المحلة', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية مطبوعة 240×275، 2 كيس مخدة 50×70، مخدة طويلة 45×175', '[{"name": "كيس مخدة", "per_set": 2, "kind": "motif", "piece_w_cm": 70, "motif_w_cm": 59, "motif_h_cm": 39, "minutes": null}, {"name": "طرف المخدة الطويلة", "per_set": 2, "kind": "motif", "piece_w_cm": null, "motif_w_cm": 2.1, "motif_h_cm": 45, "minutes": null}]'),
-  ('زهر بري', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية مطبوعة 240×275، 2 كيس مخدة 50×70، مخدة طويلة 45×175', '[{"name": "كيس مخدة", "per_set": 2, "kind": "motif", "piece_w_cm": 70, "motif_w_cm": 18, "motif_h_cm": 31, "minutes": null}, {"name": "طرف المخدة الطويلة", "per_set": 2, "kind": "motif", "piece_w_cm": null, "motif_w_cm": 13.1, "motif_h_cm": 25.2, "minutes": null}]'),
+  ('براويز', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية 240×260، 2 خدادية 75×55', '[{"name": "ملاية", "per_set": 1, "kind": "band", "piece_w_cm": 240, "motif_w_cm": null, "motif_h_cm": 11, "minutes": null, "stitches": 25200}, {"name": "خدادية", "per_set": 2, "kind": "motif", "piece_w_cm": 75, "motif_w_cm": 9, "motif_h_cm": 9, "minutes": null}]'),
+  ('كاروه المحلة', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية مطبوعة 240×275، 2 كيس مخدة 50×70، مخدة طويلة 45×175', '[{"name": "كيس مخدة", "per_set": 2, "kind": "motif", "piece_w_cm": 70, "motif_w_cm": 59, "motif_h_cm": 39, "minutes": null, "stitches": 20000}, {"name": "طرف المخدة الطويلة", "per_set": 2, "kind": "motif", "piece_w_cm": 45, "motif_w_cm": 45, "motif_h_cm": 2.1, "minutes": null, "stitches": 4750}]'),
+  ('زهر بري', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية مطبوعة 240×275، 2 كيس مخدة 50×70، مخدة طويلة 45×175', '[{"name": "كيس مخدة", "per_set": 2, "kind": "motif", "piece_w_cm": 70, "motif_w_cm": 18, "motif_h_cm": 31, "minutes": null, "stitches": 6000}, {"name": "طرف المخدة الطويلة", "per_set": 2, "kind": "motif", "piece_w_cm": 45, "motif_w_cm": 25.2, "motif_h_cm": 13.1, "minutes": null, "stitches": 5500}]'),
   ('LAVA 701', 'LAVA', 'ملايات كبار', null, null),
   ('LAVA 900', 'LAVA', 'ملايات كبار', null, null),
   ('LAVA 901', 'LAVA', 'ملايات كبار', null, null),
@@ -65,3 +74,6 @@ insert into skus (sku_code, brand, category, contents, pieces) values
   ('ARYA 606', 'ARYA', 'أطفال', null, null),
   ('ARYA 607', 'ARYA', 'أطفال', null, null)
 on conflict do nothing;
+
+-- من نسخة قديمة من الملف ده: اتبدلوا بالماكينات العشرة
+update machines set active = false where machine_id in ('FEIYA-40', 'FEIYA-60', 'EMB-A1');

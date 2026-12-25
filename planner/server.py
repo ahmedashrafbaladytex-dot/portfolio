@@ -148,7 +148,7 @@ def main():
                            float(os.environ.get("SOLVE_SECONDS", 12)))
     server = ThreadingHTTPServer(("0.0.0.0" if password else "127.0.0.1", port), handler)
     print(f"المخطط شغال: http://localhost:{port}")
-    print("البيانات: " + ("Supabase" if store.mode == "supabase" else "تجريبية على الجهاز ده (data/local-sets.json)"))
+    print("البيانات: " + ("Supabase" if store.mode == "supabase" else "تجريبية على الجهاز ده (data/local-feiya.json)"))
     if password:
         try:
             print(f"من أجهزة الشبكة: http://{socket.gethostbyname(socket.gethostname())}:{port}")

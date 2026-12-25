@@ -2,6 +2,7 @@
 from datetime import date, datetime, timedelta
 from math import ceil
 import random
+import re
 import time
 
 from ortools.sat.python import cp_model
@@ -27,13 +28,36 @@ def pieces_per_run(machine, piece):
     return min(ceil(machine["heads"] / stride), max(1, int(frame // piece["piece_w_cm"])))
 
 
+def run_minutes(machine, piece):
+    """(دقايق التشغيلة، هل هي تقدير). المكتوب بالإيد الأول، وإلا من عدد الغرز وسرعة الماكينة."""
+    if piece.get("minutes") is not None:
+        return piece["minutes"], False
+    speed = machine.get("stitches_per_min")
+    if piece.get("stitches") is None or not speed:
+        return None, False
+    # في الشريط المتصل كل راس بتطرز حتة بعرض المسافة بين الرؤوس
+    share = min(1, machine["head_spacing_cm"] / piece["piece_w_cm"]) if piece["kind"] == "band" else 1
+    return piece["stitches"] * share / speed, True
+
+
+def threads(text):
+    """ألوان الخيط بالترتيب. الأول هو اللي التصميم بيبدأ بيه."""
+    return [t.strip().casefold() for t in re.split(r"[+،,/]", text or "") if t.strip()]
+
+
+def needs_change(before, after):
+    """الماكينة بتقف بس لو أول لون مش متركب. باقي الإبر بتتغير والماكينة شغالة."""
+    return threads(after["color"])[0] not in threads(before["color"])
+
+
 def _missing(sku):
     """اللي ناقص في بيانات تطريز الموديل، أو None لو كاملة."""
     if sku.get("pieces") is None:
         return "قطع التطريز لسه مش متسجلة للموديل"
     gaps = [f"{p['name']} ({'، '.join(gap)})" for p in sku["pieces"]
             if (gap := [ar for f, ar in PIECE_NEEDS.items()
-                        if p.get(f) is None and not (f == "motif_w_cm" and p["kind"] == "band")])]
+                        if p.get(f) is None and not (f == "motif_w_cm" and p["kind"] == "band")
+                        and not (f == "minutes" and p.get("stitches") is not None)])]
     return "ناقص في " + "، ".join(gaps) if gaps else None
 
 
@@ -99,14 +123,19 @@ def _screen(data, machines):
             drop("nothing_left", "الأطقم خلصت، اقفل الطلب")
         elif gap := _missing(s):
             drop("sku_data", gap)
-        elif not color:
+        elif not threads(color):
             drop("color", "لون الطلب مش مكتوب")
         elif not machines:
             drop("no_machine", "مفيش ماكينة شغالة بياناتها كاملة")
         else:
             made = []
             for p in s["pieces"]:
-                per_run = {m["machine_id"]: n for m in machines if (n := pieces_per_run(m, p))}
+                fit = [(m, n) for m in machines if (n := pieces_per_run(m, p))]
+                minutes = {m["machine_id"]: t for m, _ in fit if (t := run_minutes(m, p))[0]}
+                per_run = {m["machine_id"]: n for m, n in fit if m["machine_id"] in minutes}
+                if fit and not per_run:
+                    drop("sku_data", f"وقت {p['name']} محتاج دقايق التشغيلة، أو سرعة الماكينة مع عدد الغرز")
+                    break
                 if not per_run:
                     drop("too_big", f"تطريز {p['name']} أكبر من كل الماكينات الشغالة")
                     break
@@ -116,8 +145,9 @@ def _screen(data, machines):
                 count, time = sets * p["per_set"], {}
                 for k in [pin] if pin else per_run:
                     runs = ceil(count / per_run[k])
-                    time[k] = (runs, ceil(runs * p["minutes"]))
+                    time[k] = (runs, max(1, ceil(runs * minutes[k][0])))
                 made.append(dict(o=o, s=s, piece=p, sets=sets, count=count, color=color, per_run=per_run, time=time,
+                                 estimated=any(e for _, e in minutes.values()),
                                  due=date.fromisoformat(o["due_date"][:10]), urgent=o["priority"] == "urgent",
                                  front=o.get("pinned_seq") if pin else None))
             else:
@@ -126,7 +156,7 @@ def _screen(data, machines):
 
 
 def _setup(machine, a, b):
-    return machine["changeover_minutes"] if a["color"] != b["color"] else 0
+    return machine["changeover_minutes"] if needs_change(a, b) else 0
 
 
 def _times(machine, jobs, seq):
@@ -162,16 +192,17 @@ def _improve(machines, jobs, cal, seqs, seconds):
     day = max(m["shift_minutes"] for m in machines)
     due = {k: [cal.workdays_until(x["due"]) * m["shift_minutes"] for x in jobs] for k, m in by_id.items()}
     fixed = {k: len(_front(jobs, k)) for k in by_id}
+    changed = [[needs_change(a, b) for b in jobs] for a in jobs]
 
     def cost(k, seq):
         t = tard = urgent = changes = total = 0
         prev = None
         for j in seq:
             x = jobs[j]
-            if prev not in (None, x["color"]):
+            if prev is not None and changed[prev][j]:
                 t += by_id[k]["changeover_minutes"]
                 changes += 1
-            prev = x["color"]
+            prev = j
             t += x["time"][k][1]
             over = t - due[k][j]
             if over > 0:
@@ -278,7 +309,7 @@ def _solve(machines, jobs, cal, time_limit):
                 arcs.append((0 if i is None else i + 1, j + 1, b))
                 gap = 0 if i is None else _setup(m, jobs[i], jobs[j])
                 model.add(end[j] >= (0 if i is None else end[i]) + gap + dur).only_enforce_if(b)
-                if gap or (i is not None and jobs[i]["color"] != jobs[j]["color"]):
+                if i is not None and needs_change(jobs[i], jobs[j]):
                     changes.append(b)
             last = lit[j, None] = model.new_bool_var(f"z{k}_{j}")
             arcs.append((j + 1, 0, last))
@@ -347,17 +378,17 @@ def build_plan(data, start, days_off=frozenset({4}), time_limit=12.0):
         for j, (a, b) in _times(m, jobs, seqs[k]).items():
             x = jobs[j]
             o, color = x["o"], x["color"]
-            change = prev is not None and prev != color
-            prev = color
+            change = prev is not None and needs_change(prev, x)
+            prev = x
             finish = cal.clock(m, b, True)
-            done_on = date.fromisoformat(finish[:10])
+            done_on = cal.day((b - 1) // m["shift_minutes"])  # وردية الليل تبع اليوم اللي بدأت فيه
             risk = "late" if done_on > x["due"] else "tight" if done_on == x["due"] else "ok"
             changeovers += change
             risks.setdefault(o["order_code"], set()).add(risk)
             rows.append(dict(order_code=o["order_code"], customer=o.get("customer"), sku_code=o["sku_code"],
                              piece=x["piece"]["name"], color_code=color, priority=o["priority"], due_date=o["due_date"],
                              sets=x["sets"], count=x["count"], per_run=x["per_run"][k], runs=x["time"][k][0],
-                             minutes=b - a, start_min=a, end_min=b, start=cal.clock(m, a, False), finish=finish,
+                             minutes=b - a, estimated=x["estimated"], start_min=a, end_min=b, start=cal.clock(m, a, False), finish=finish,
                              color_change=change, risk=risk, pinned_machine_id=o.get("pinned_machine_id"),
                              pinned_seq=o.get("pinned_seq")))
         out.append(dict(machine_id=k, changeover_minutes=m["changeover_minutes"], jobs=rows))

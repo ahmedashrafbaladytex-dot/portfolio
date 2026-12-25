@@ -70,7 +70,7 @@ def _pieces(v):
     for p in v:
         kind = _choice("motif", "band")(p["kind"])
         row = {"name": _text(p["name"]), "per_set": _number(1, whole=True, high=50)(p["per_set"]), "kind": kind}
-        for f in ("piece_w_cm", "motif_w_cm", "motif_h_cm", "minutes"):
+        for f in ("piece_w_cm", "motif_w_cm", "motif_h_cm", "minutes", "stitches"):
             row[f] = None if p.get(f) in (None, "") or (f == "motif_w_cm" and kind == "band") else positive(p[f])
         out.append(row)
     if not all(p["name"] for p in out) or len({p["name"] for p in out}) != len(out):
@@ -88,15 +88,16 @@ COLUMNS = {
         "max_height_cm": ("أقصى ارتفاع", positive, None), "shift_start": ("بداية الوردية", _clock, "08:00"),
         "shift_minutes": ("دقايق الوردية", _number(1, whole=True, high=1440), None),
         "changeover_minutes": ("دقايق تغيير اللون", _number(0, whole=True), None),
+        "stitches_per_min": ("سرعة الماكينة", positive, None),
         "active": ("شغالة", _flag, True), "is_sample": ("رقم تجريبي", _flag, False)},
     "skus": {
         "sku_code": ("كود الموديل", _text, REQUIRED), "brand": ("الماركة", _text, None), "category": ("القسم", _text, None),
-        "contents": ("محتويات الطقم", _text, None), "color_code": ("اللون الأساسي", _text, None),
+        "contents": ("محتويات الطقم", _text, None), "color_code": ("ألوان الخيط", _text, None),
         "pieces": ("قطع التطريز (الاسم مايتكررش)", _pieces, None), "lace_sku": ("كود الدانتيل", _text, None),
         "box_size": ("مقاس العلبة", _text, None), "is_sample": ("رقم تجريبي", _flag, False)},
     "orders": {
         "order_code": ("كود الطلب", _text, None), "customer": ("العميل", _text, None),
-        "sku_code": ("الموديل", _text, REQUIRED), "color_code": ("اللون", _text, None),
+        "sku_code": ("الموديل", _text, REQUIRED), "color_code": ("ألوان الخيط", _text, None),
         "quantity": ("عدد الأطقم", count, REQUIRED),
         "quantity_done": ("اللي خلص", _number(0, whole=True), 0), "due_date": ("ميعاد التسليم", _day, REQUIRED),
         "priority": ("الأولوية", _choice("normal", "urgent"), "normal"),
@@ -169,7 +170,7 @@ class Photos:
 class LocalStore:
     mode = "sample"
 
-    def __init__(self, path=HERE / "data" / "local-sets.json"):
+    def __init__(self, path=HERE / "data" / "local-feiya.json"):
         self.path = Path(path)
         self.lock = threading.Lock()
         if not self.path.exists():

@@ -40,10 +40,10 @@ def test_sample_plan_and_pin(call):
     status, p = call("/api/plan?start=2026-12-27")
     assert status == 200 and p["uses_sample"] and p["order_count"] >= 5
     assert {"material", "no_embroidery", "sku_data"} <= {e["code"] for e in p["excluded"]}
-    job = p["machines"][0]["jobs"][-1]
-    assert call(f"/api/orders/{job['order_code']}", "PUT", {"pinned_machine_id": "FEIYA-60", "pinned_seq": 1})[0] == 200
+    job = next(j for m in p["machines"] for j in m["jobs"])
+    assert call(f"/api/orders/{job['order_code']}", "PUT", {"pinned_machine_id": "FEIYA-60-2", "pinned_seq": 1})[0] == 200
     p = call("/api/plan?start=2026-12-27")[1]
-    m60 = next(m for m in p["machines"] if m["machine_id"] == "FEIYA-60")
+    m60 = next(m for m in p["machines"] if m["machine_id"] == "FEIYA-60-2")
     assert m60["jobs"][0]["order_code"] == job["order_code"]
 
 

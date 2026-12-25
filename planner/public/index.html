@@ -53,6 +53,7 @@ dialog::backdrop{background:#0006}
 .piece{border:1px solid var(--line);border-radius:8px;padding:10px;margin:0 0 10px} .piece legend{font-weight:600;padding:0 6px}
 .piece .fields{margin:4px 0 8px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px} [hidden]{display:none!important}
 @media print{header,.bar,.noprint{display:none!important} body{background:#fff;font-size:13px} main{padding:0} section{break-inside:avoid}}
+  .code { white-space:nowrap }
 </style>
 </head>
 <body>
@@ -72,21 +73,21 @@ const RISK = {late:'هيتأخر', tight:'على آخر يوم', ok:'في الم
 // الحقل: [العمود، الاسم، النوع، لازم؟]
 const T = {
   orders:{title:'الطلبات', one:'طلب', key:'order_code', fields:[['order_code','كود الطلب (سيبه فاضي وهيتعمل لوحده)'],['customer','العميل'],
-    ['sku_code','الموديل','sku',1],['color_code','اللون (لو فاضي ياخد لون الموديل)'],['quantity','عدد الأطقم','number',1],['quantity_done','الأطقم اللي خلصت','number'],['due_date','ميعاد التسليم','date',1],
+    ['sku_code','الموديل','sku',1],['color_code','ألوان الخيط بالترتيب، بينها + (لو فاضي ياخد ألوان الموديل)'],['quantity','عدد الأطقم','number',1],['quantity_done','الأطقم اللي خلصت','number'],['due_date','ميعاد التسليم','date',1],
     ['priority','الأولوية',{normal:'عادي',urgent:'عاجل'}],['status','الحالة',{open:'مفتوح',done:'خلص',cancelled:'ملغي'}],['notes','ملاحظات'],
     ['material_ready','الخامة جاهزة','check'],['is_sample','بيانات تجريبية','check']],
     cols:['order_code','customer','sku_code','color_code','quantity','quantity_done','due_date','priority','material_ready']},
   skus:{title:'الموديلات', one:'موديل', key:'sku_code',
-    fields:[['sku_code','كود الموديل','',1],['brand','الماركة'],['category','القسم'],['contents','محتويات الطقم'],['color_code','اللون الأساسي'],
+    fields:[['sku_code','كود الموديل','',1],['brand','الماركة'],['category','القسم'],['contents','محتويات الطقم'],['color_code','ألوان الخيط بالترتيب، بينها +'],
     ['lace_sku','كود الدانتيل'],['box_size','مقاس العلبة'],['is_sample','أرقام تجريبية','check']]},
   machines:{title:'الماكينات', one:'ماكينة', key:'machine_id', tbd:['heads','head_spacing_cm','max_width_cm','max_height_cm','shift_minutes','changeover_minutes'],
     fields:[['machine_id','كود الماكينة','',1],['heads','عدد الرؤوس','number'],['head_spacing_cm','المسافة بين الرؤوس (سم)','number'],
     ['max_width_cm','أقصى عرض رسمة (سم)','number'],['max_height_cm','أقصى ارتفاع رسمة (سم)','number'],['shift_start','بداية الوردية','time'],
-    ['shift_minutes','دقايق الوردية (من غير الراحات)','number'],['changeover_minutes','دقايق تغيير اللون','number'],
+    ['shift_minutes','دقايق الشغل في اليوم (كل الورديات)','number'],['changeover_minutes','دقايق تغيير أول عمود إبر','number'],['stitches_per_min','السرعة الفعلية (غرزة في الدقيقة)','number'],
     ['active','شغالة','check'],['is_sample','أرقام تجريبية','check']],
-    cols:['machine_id','heads','head_spacing_cm','shift_start','shift_minutes','changeover_minutes','active']}
+    cols:['machine_id','heads','head_spacing_cm','shift_start','shift_minutes','changeover_minutes','stitches_per_min','active']}
 };
-const EMPTY = {name:'', per_set:1, kind:'motif', piece_w_cm:null, motif_w_cm:null, motif_h_cm:null, minutes:null};
+const EMPTY = {name:'', per_set:1, kind:'motif', piece_w_cm:null, motif_w_cm:null, motif_h_cm:null, minutes:null, stitches:null};
 let data = null, plan = null, brand = '', find = '', tab = 'plan', start = iso(new Date()), ticket = 0;
 
 async function api(path, method = 'GET', body) {
@@ -128,10 +129,10 @@ function planView() {
   for (const m of plan.machines) {
     h += `<section><div class="head"><h2><bdi>${esc(m.machine_id)}</bdi></h2><span class="muted">${m.jobs.length ? 'آخر شغل: ' + at(m.jobs.at(-1).finish) : ''}</span></div>`;
     h += m.jobs.length ? `<div class="scroll"><table><thead><tr><th>#</th><th>الطلب</th><th>القطعة والموديل</th><th>الكمية</th><th>البداية</th><th>النهاية</th><th>التسليم</th><th class="noprint">تثبيت</th></tr></thead><tbody>` +
-      m.jobs.map((j, i) => (j.color_change ? `<tr class="change"><td colspan="8">تغيير لون إلى <bdi>${esc(j.color_code)}</bdi> (${m.changeover_minutes} دقيقة)</td></tr>` : '') +
+      m.jobs.map((j, i) => (j.color_change ? `<tr class="change"><td colspan="8">تغيير أول لون إلى <bdi>${esc(j.color_code.split(/[+،,\/]/).map(t => t.trim()).find(Boolean))}</bdi> (${m.changeover_minutes} دقيقة)</td></tr>` : '') +
       `<tr><td>${i + 1}</td><td><strong><bdi>${esc(j.order_code)}</bdi></strong> ${j.priority === 'urgent' ? '<span class="tag urgent">عاجل</span>' : ''}<div class="muted">${esc(j.customer)}</div></td>
       <td><div class="with-img">${thumb(j.sku_code)}<div><strong>${esc(j.piece)}</strong><div class="muted"><bdi>${esc(j.sku_code)}</bdi>، <bdi>${esc(j.color_code)}</bdi></div></div></div></td>
-      <td class="n">${j.count} قطعة (${j.sets} طقم)<div class="muted">${j.runs} تشغيلة × ${j.per_run} قطع، ${hours(j.minutes)}</div></td><td class="n">${at(j.start)}</td><td class="n">${at(j.finish)}</td>
+      <td class="n">${j.count} قطعة (${j.sets} طقم)<div class="muted">${j.runs} تشغيلة × ${j.per_run} قطع، ${hours(j.minutes)}${j.estimated ? ' (تقدير)' : ''}</div></td><td class="n">${at(j.start)}</td><td class="n">${at(j.finish)}</td>
       <td class="n">${day(j.due_date)}<div><span class="tag ${j.risk}">${RISK[j.risk]}</span></div></td>
       <td class="noprint n"><button data-pin="${esc(j.order_code)}">${j.pinned_machine_id ? 'متثبت' + (j.pinned_seq ? ` (${j.pinned_seq})` : '') : 'ثبّت'}</button></td></tr>`).join('') + '</tbody></table></div>'
       : '<div class="empty">مفيش شغل على الماكينة دي.</div>';
@@ -141,7 +142,7 @@ function planView() {
   if (plan.excluded.length) h += `<section><div class="head"><h2>طلبات مستبعدة</h2></div><div class="scroll"><table><thead><tr><th>الطلب</th><th>الموديل</th><th>التسليم</th><th>السبب</th><th class="noprint"></th></tr></thead><tbody>` +
     plan.excluded.map(e => `<tr><td><strong><bdi>${esc(e.order_code)}</bdi></strong><div class="muted">${esc(e.customer)}</div></td><td><div class="with-img">${thumb(e.sku_code)}<bdi>${esc(e.sku_code)}</bdi></div></td><td class="n">${day(e.due_date)}</td><td>${esc(e.reason)}</td>
     <td class="noprint n"><button data-fix="${esc(e.order_code)}" data-code="${e.code}">${e.code === 'pin' ? 'عدّل التثبيت' : 'عدّل'}</button></td></tr>`).join('') + '</tbody></table></div></section>';
-  return h + '<p class="muted">الأوقات تقريبية لأن الوردية محسوبة من غير الراحات.</p>';
+  return h + '<p class="muted">الأوقات تقريبية. وردية الليل محسوبة على اليوم اللي بدأت فيه، و«تقدير» معناها إن الوقت محسوب من عدد الغرز من غير وقت التحميل.</p>';
 }
 
 function show(table, f, row) {
@@ -158,7 +159,7 @@ const thumb = code => photo(code) ? `<img class="thumb" src="${esc(photo(code))}
 function embroidery(m) {
   if (m.pieces == null) return '<span class="tag tbd">التطريز مش متسجل</span>';
   if (!m.pieces.length) return '<span class="tag">من غير تطريز</span>';
-  const full = m.pieces.every(p => p.piece_w_cm && p.motif_h_cm && p.minutes && (p.kind === 'band' || p.motif_w_cm));
+  const full = m.pieces.every(p => p.piece_w_cm && p.motif_h_cm && (p.minutes || p.stitches) && (p.kind === 'band' || p.motif_w_cm));
   return `<span class="muted">${esc(m.pieces.map(p => `${p.per_set} ${p.name}`).join(' + '))}</span>${full ? '' : ' <span class="tag tbd">أرقام ناقصة</span>'}`;
 }
 function modelsView() {
@@ -199,7 +200,7 @@ function pieceForm(p, i) {
   const num = (n, label) => `<label ${n === 'motif_w_cm' ? `data-motif ${p.kind === 'band' ? 'hidden' : ''}` : ''}>${label}<input data-p="${n}" type="number" min="0" step="any" value="${esc(p[n])}"></label>`;
   return `<fieldset class="piece"><legend>قطعة ${i + 1}</legend><div class="fields"><label>الاسم<input data-p="name" list="names" required value="${esc(p.name)}"></label>${num('per_set', 'العدد في الطقم')}
     <label>نوع التطريز<select data-p="kind">${options([['motif', 'رسمة لكل قطعة'], ['band', 'شريط متصل بعرض القطعة']], p.kind)}</select></label>${num('piece_w_cm', 'عرض القطعة (سم)')}
-    ${num('motif_w_cm', 'عرض الرسمة (سم)')}${num('motif_h_cm', 'ارتفاع التطريز (سم)')}${num('minutes', 'دقايق التشغيلة الواحدة')}</div><button type="button" data-do="drop-piece">شيل القطعة</button></fieldset>`;
+    ${num('motif_w_cm', 'عرض الرسمة (سم)')}${num('motif_h_cm', 'ارتفاع التطريز (سم)')}${num('minutes', 'دقايق التشغيلة الواحدة')}${num('stitches', 'أو عدد غرز القطعة')}</div><button type="button" data-do="drop-piece">شيل القطعة</button></fieldset>`;
 }
 const readPieces = form => [...form.querySelectorAll('.piece')].map(box => Object.fromEntries([...box.querySelectorAll('[data-p]')].map(e => [e.dataset.p, e.type === 'number' ? (e.value === '' ? null : Number(e.value)) : e.value])));
 function drawPieces(list) { $('#pieces').innerHTML = list.map(pieceForm).join(''); }
@@ -207,8 +208,8 @@ function tableView(t) {
   if (!data) return '<p class="muted">بيحمّل…</p>';
   const c = T[t], fields = c.cols.map(n => c.fields.find(f => f[0] === n));
   return `<div class="bar"><button class="main" data-edit="">ضيف ${c.one}</button></div><section>` + (data[t].length ?
-    `<div class="scroll"><table><thead><tr>${fields.map(f => `<th>${f[1].replace(/ \(سيبه.*/, '')}</th>`).join('')}<th></th></tr></thead><tbody>` +
-    data[t].map(r => `<tr>${fields.map(f => `<td>${show(t, f, r)}${f[0] === c.key && r.is_sample ? ' <span class="tag tbd">تجريبي</span>' : ''}</td>`).join('')}<td><button data-edit="${esc(r[c.key])}">عدّل</button></td></tr>`).join('') +
+    `<div class="scroll"><table><thead><tr>${fields.map(f => `<th>${f[1].replace(/ \(سيبه.*|، بينها.*/, '')}</th>`).join('')}<th></th></tr></thead><tbody>` +
+    data[t].map(r => `<tr>${fields.map(f => `<td${f[0] === c.key ? ' class="code"' : ''}>${show(t, f, r)}${f[0] === c.key && r.is_sample ? ' <span class="tag tbd">تجريبي</span>' : ''}</td>`).join('')}<td><button data-edit="${esc(r[c.key])}">عدّل</button></td></tr>`).join('') +
     '</tbody></table></div>' : `<div class="empty" style="border:0">مفيش بيانات لسه. ابدأ بـ «ضيف ${c.one}».</div>`) + '</section>';
 }
 

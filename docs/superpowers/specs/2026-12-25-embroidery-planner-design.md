@@ -28,6 +28,13 @@ WhatsApp intake, light-fabric / export / minimum-colour-batch rules (still TBD),
 ## Revision (2026-12-25): bed sets only
 - An order counts sets. A model lists its embroidered `pieces`; each piece is a job, and a set with one impossible piece is excluded whole. Colour belongs to the order.
 - `pieces` NULL = not recorded yet; `[]` = no embroidery. A piece is a `band` (continuous across its width) or a `motif` (one per piece).
-- Machines come from the owner-confirmed `factory.md` (Feiya 12 heads at 40 cm and 12 at 60 cm), replacing the 6-head entry of the first brief. Owner confirmed Feiya on 2026-12-25; how many of each run is still open.
+- Machines come from the owner-confirmed `factory.md` (Feiya 12 heads at 40 cm and 12 at 60 cm), replacing the 6-head entry of the first brief. Owner confirmed Feiya on 2026-12-25.
 - Karoh and Zahr use the dimensions in their 5-piece production files (2026-12-16). Each long-pillow end is counted separately; how it is loaded, and all run times, are still open.
 - This replaces the per-SKU motif columns, the towel SKU and the head rule above. Photos live on the server's disk, keyed by model code.
+
+## Revision (2026-12-25): the real floor
+- Ten Feiyas: 4 x 12-head at 40 cm, 3 x 6-head at 40 cm, 3 x 12-head at 60 cm (every other head for motifs up to 120 x 120). Three 8-hour shifts, 1440 minutes a day; a night shift counts toward the day it started. The 6-head frame depth is assumed to be 75 cm like the 12-head.
+- Only the first needle column is changed with the machine stopped. A job costs a change only if its first thread is not among the previous job's threads.
+- Run time is entered, or estimated as stitches / effective speed. 10 min per change and 650 stitches/min are our estimates, so those machines are flagged `is_sample`.
+- A long pillow is sewn lengthwise, one per head, each end hooped separately: 45 cm lies across the head. Karoh's full-width strip therefore fits only the 60 cm machines, unlike its spec sheet. **Owner to confirm.**
+- An order's piece is not split across machines yet.

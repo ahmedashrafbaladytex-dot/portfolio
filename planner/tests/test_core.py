@@ -1,7 +1,10 @@
 from datetime import date
+import json
+import pathlib
 import random
+import time
 import pytest
-from core import build_plan, pieces_per_run
+from core import build_plan, needs_change, pieces_per_run, run_minutes
 
 SUN = date(2026, 12, 27)
 FRI = {4}
@@ -207,11 +210,57 @@ def test_matches_brute_force_on_small_plans(seed):
     assert score([int(c) for c in seq(p)]) == min(map(score, permutations(range(6))))
 
 
+SAMPLE = pathlib.Path(__file__).parents[1] / "sample.json"
+
+
 def test_catalogue_sizes_on_feiya():
-    import json, pathlib
-    data = json.loads((pathlib.Path(__file__).parents[1] / "sample.json").read_text("utf-8"))
-    m40, m60 = data["machines"]
-    pillow = {s["sku_code"]: s["pieces"][0] for s in data["skus"] if s["pieces"]}
-    # ملف مواصفات الكاروه: كيس المخدة على الفييا 60 بس، والزهر ينفع على الـ 40
-    assert (pieces_per_run(m40, pillow["كاروه المحلة"]), pieces_per_run(m60, pillow["كاروه المحلة"])) == (0, 6)
-    assert pieces_per_run(m40, pillow["زهر بري"]) == 6
+    data = json.loads(SAMPLE.read_text("utf-8"))
+    kinds = {m["machine_id"].rsplit("-", 1)[0]: m for m in data["machines"]}
+    assert len(data["machines"]) == 10
+    m12, m6, m60 = kinds["FEIYA-40-12"], kinds["FEIYA-40-6"], kinds["FEIYA-60"]
+    pieces = {s["sku_code"]: s["pieces"] for s in data["skus"]}
+    runs = lambda p: tuple(pieces_per_run(m, p) for m in (m12, m6, m60))
+    assert runs(pieces["براويز"][0]) == (2, 1, 3) and runs(pieces["براويز"][1]) == (6, 3, 6)
+    # كيس مخدة الكاروه وشريط المخدة الطويلة (45 سم على راس واحدة) على الـ 60 بس
+    assert [runs(p) for p in pieces["كاروه المحلة"]] == [(0, 0, 6), (0, 0, 12)]
+    assert [runs(p) for p in pieces["زهر بري"]] == [(6, 3, 6), (6, 3, 12)]
+
+
+def test_only_first_thread_stops_the_machine():
+    a, b = dict(color="كافيه + أوف وايت"), dict(color="أوف وايت، زيتي")
+    assert not needs_change(a, b) and needs_change(b, a)
+    p = plan([order("1", "A", color_code="كافيه+أبيض"), order("2", "A", color_code="أبيض + زيتي")])
+    assert seq(p) == ["1", "2"] and p["changeovers"] == 0
+    assert plan([order("1", "A", color_code=" + ")], [sku("A", None)])["excluded"][0]["code"] == "color"
+
+
+def test_time_from_stitches():
+    m = machine(stitches_per_min=500)
+    assert run_minutes(m, piece(minutes=None, stitches=5000)) == (10, True)
+    assert run_minutes(m, piece(minutes=7, stitches=5000)) == (7, False)
+    band = piece(kind="band", piece_w_cm=240, minutes=None, stitches=30000)
+    assert run_minutes(m, band) == (10, True) and run_minutes({**m, "head_spacing_cm": 60}, band) == (15, True)
+    s = [sku("A", minutes=None, stitches=5000)]
+    assert plan([order("1", "A")], s, [m])["machines"][0]["jobs"][0]["estimated"]
+    assert reasons(plan([order("1", "A")], s)) == {"1": "sku_data"}
+
+
+def test_night_shift_belongs_to_its_day():
+    m = machine(shift_minutes=1440)
+    j = plan([order("1", "A", 780, "2026-12-27")], machines=[m])["machines"][0]["jobs"][0]  # 1300 دقيقة
+    assert j["finish"] == "2026-12-28T05:40" and j["risk"] == "tight"
+    j = plan([order("1", "A", 870, "2026-12-27")], machines=[m])["machines"][0]["jobs"][0]  # 1450 دقيقة
+    assert j["risk"] == "late"
+
+
+def test_ten_machines_stay_fast_and_on_time():
+    data = json.loads(SAMPLE.read_text("utf-8"))
+    r = random.Random(2)
+    skus = [sku(f"S{i}", c, pieces=[piece("ملاية", kind="band", piece_w_cm=240, motif_w_cm=None, minutes=40),
+                                    piece(per_set=2, piece_w_cm=75, motif_w_cm=30, minutes=20)])
+            for i, c in enumerate(["CREAM", "SAGE", "PINK + CREAM", "NAVY"])]
+    orders = [order(f"O{i}", f"S{r.randrange(4)}", r.randint(20, 80), f"2027-01-0{r.randint(2, 6)}") for i in range(40)]
+    began = time.monotonic()
+    p = build_plan(dict(machines=data["machines"], skus=skus, orders=orders), SUN, FRI, 6)
+    assert time.monotonic() - began < 10
+    assert p["order_count"] == 40 and p["late_count"] == 0
