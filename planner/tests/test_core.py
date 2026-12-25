@@ -238,6 +238,8 @@ def test_time_from_stitches():
     m = machine(stitches_per_min=500)
     assert run_minutes(m, piece(minutes=None, stitches=5000)) == (10, True)
     assert run_minutes(m, piece(minutes=7, stitches=5000)) == (7, False)
+    slow = lambda v: run_minutes(m, piece(minutes=None, stitches=5000, stitches_per_min=v))[0]
+    assert slow(250) == 20 and slow(900) == 10  # سرعة القطعة بتبطّأ بس
     band = piece(kind="band", piece_w_cm=240, minutes=None, stitches=30000)
     assert run_minutes(m, band) == (10, True) and run_minutes({**m, "head_spacing_cm": 60}, band) == (15, True)
     s = [sku("A", minutes=None, stitches=5000)]

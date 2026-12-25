@@ -87,7 +87,7 @@ const T = {
     ['active','شغالة','check'],['is_sample','أرقام تجريبية','check']],
     cols:['machine_id','heads','head_spacing_cm','shift_start','shift_minutes','changeover_minutes','stitches_per_min','active']}
 };
-const EMPTY = {name:'', per_set:1, kind:'motif', piece_w_cm:null, motif_w_cm:null, motif_h_cm:null, minutes:null, stitches:null};
+const EMPTY = {name:'', per_set:1, kind:'motif', piece_w_cm:null, motif_w_cm:null, motif_h_cm:null, minutes:null, stitches:null, stitches_per_min:null};
 let data = null, plan = null, brand = '', find = '', tab = 'plan', start = iso(new Date()), ticket = 0;
 
 async function api(path, method = 'GET', body) {
@@ -200,7 +200,7 @@ function pieceForm(p, i) {
   const num = (n, label) => `<label ${n === 'motif_w_cm' ? `data-motif ${p.kind === 'band' ? 'hidden' : ''}` : ''}>${label}<input data-p="${n}" type="number" min="0" step="any" value="${esc(p[n])}"></label>`;
   return `<fieldset class="piece"><legend>قطعة ${i + 1}</legend><div class="fields"><label>الاسم<input data-p="name" list="names" required value="${esc(p.name)}"></label>${num('per_set', 'العدد في الطقم')}
     <label>نوع التطريز<select data-p="kind">${options([['motif', 'رسمة لكل قطعة'], ['band', 'شريط متصل بعرض القطعة']], p.kind)}</select></label>${num('piece_w_cm', 'عرض القطعة (سم)')}
-    ${num('motif_w_cm', 'عرض الرسمة (سم)')}${num('motif_h_cm', 'ارتفاع التطريز (سم)')}${num('minutes', 'دقايق التشغيلة الواحدة')}${num('stitches', 'أو عدد غرز القطعة')}</div><button type="button" data-do="drop-piece">شيل القطعة</button></fieldset>`;
+    ${num('motif_w_cm', 'عرض الرسمة (سم)')}${num('motif_h_cm', 'ارتفاع التطريز (سم)')}${num('minutes', 'دقايق التشغيلة الواحدة')}${num('stitches', 'أو عدد غرز القطعة')}${num('stitches_per_min', 'سرعة أقل للغرزة العريضة')}</div><button type="button" data-do="drop-piece">شيل القطعة</button></fieldset>`;
 }
 const readPieces = form => [...form.querySelectorAll('.piece')].map(box => Object.fromEntries([...box.querySelectorAll('[data-p]')].map(e => [e.dataset.p, e.type === 'number' ? (e.value === '' ? null : Number(e.value)) : e.value])));
 function drawPieces(list) { $('#pieces').innerHTML = list.map(pieceForm).join(''); }

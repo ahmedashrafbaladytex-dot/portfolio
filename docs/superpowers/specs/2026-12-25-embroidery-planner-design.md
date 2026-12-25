@@ -33,8 +33,8 @@ WhatsApp intake, light-fabric / export / minimum-colour-batch rules (still TBD),
 - This replaces the per-SKU motif columns, the towel SKU and the head rule above. Photos live on the server's disk, keyed by model code.
 
 ## Revision (2026-12-25): the real floor
-- Ten Feiyas: 4 x 12-head at 40 cm, 3 x 6-head at 40 cm, 3 x 12-head at 60 cm (every other head for motifs up to 120 x 120). Three 8-hour shifts, 1440 minutes a day; a night shift counts toward the day it started. The 6-head frame depth is assumed to be 75 cm like the 12-head.
+- Ten Feiyas: 4 x 12-head at 40 cm, 3 x 6-head at 40 cm, 3 x 12-head at 60 cm (every other head for motifs up to 120 x 120). Three 8-hour shifts, 1440 minutes a day; a night shift counts toward the day it started. The 6-head frame depth is 75 cm like the 12-head (owner confirmed).
 - Only the first needle column is changed with the machine stopped. A job costs a change only if its first thread is not among the previous job's threads.
-- Run time is entered, or estimated as stitches / effective speed. 10 min per change and 650 stitches/min are our estimates, so those machines are flagged `is_sample`.
+- Run time is entered, or estimated as stitches / effective speed. Owner figures: 10 min per change, 700 stitches/min, dropping to 550 depending on stitch shape and width. A piece can carry its own lower speed. Which designs need it is still open; none is set.
 - The long pillow is not embroidered (owner, 2026-12-25), although the 5-piece design files show embroidery on it. In Karoh and Zahr only the 2 cushions are.
 - An order's piece is not split across machines yet.

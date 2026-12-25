@@ -1,17 +1,17 @@
 -- ماكينات Feiya وموديلات الأطقم زي ما صاحب المصنع أكدها.
--- تقدير لسه محتاج رقم حقيقي (عشان كده is_sample = true): 10 دقايق لتغيير أول عمود، و650 غرزة في الدقيقة، وبداية اليوم 8 الصبح.
+-- السرعة 700 غرزة في الدقيقة، وبتنزل لـ 550 حسب الغرزة (بتتكتب على القطعة نفسها).
 -- pieces: null = تطريز الموديل لسه مش متسجل، '[]' = موديل مطبوع من غير تطريز.
 insert into machines (machine_id, heads, head_spacing_cm, max_width_cm, max_height_cm, shift_start, shift_minutes, changeover_minutes, stitches_per_min, is_sample) values
-  ('FEIYA-40-12-1', 12, 40, 40, 75, '08:00', 1440, 10, 650, true),
-  ('FEIYA-40-12-2', 12, 40, 40, 75, '08:00', 1440, 10, 650, true),
-  ('FEIYA-40-12-3', 12, 40, 40, 75, '08:00', 1440, 10, 650, true),
-  ('FEIYA-40-12-4', 12, 40, 40, 75, '08:00', 1440, 10, 650, true),
-  ('FEIYA-40-6-1', 6, 40, 40, 75, '08:00', 1440, 10, 650, true),
-  ('FEIYA-40-6-2', 6, 40, 40, 75, '08:00', 1440, 10, 650, true),
-  ('FEIYA-40-6-3', 6, 40, 40, 75, '08:00', 1440, 10, 650, true),
-  ('FEIYA-60-1', 12, 60, 120, 120, '08:00', 1440, 10, 650, true),
-  ('FEIYA-60-2', 12, 60, 120, 120, '08:00', 1440, 10, 650, true),
-  ('FEIYA-60-3', 12, 60, 120, 120, '08:00', 1440, 10, 650, true)
+  ('FEIYA-40-12-1', 12, 40, 40, 75, '08:00', 1440, 10, 700, false),
+  ('FEIYA-40-12-2', 12, 40, 40, 75, '08:00', 1440, 10, 700, false),
+  ('FEIYA-40-12-3', 12, 40, 40, 75, '08:00', 1440, 10, 700, false),
+  ('FEIYA-40-12-4', 12, 40, 40, 75, '08:00', 1440, 10, 700, false),
+  ('FEIYA-40-6-1', 6, 40, 40, 75, '08:00', 1440, 10, 700, false),
+  ('FEIYA-40-6-2', 6, 40, 40, 75, '08:00', 1440, 10, 700, false),
+  ('FEIYA-40-6-3', 6, 40, 40, 75, '08:00', 1440, 10, 700, false),
+  ('FEIYA-60-1', 12, 60, 120, 120, '08:00', 1440, 10, 700, false),
+  ('FEIYA-60-2', 12, 60, 120, 120, '08:00', 1440, 10, 700, false),
+  ('FEIYA-60-3', 12, 60, 120, 120, '08:00', 1440, 10, 700, false)
 on conflict do nothing;
 
 insert into skus (sku_code, brand, category, contents, pieces) values
@@ -77,3 +77,4 @@ on conflict do nothing;
 
 -- من نسخة قديمة من الملف ده: اتبدلوا بالماكينات العشرة
 update machines set active = false where machine_id in ('FEIYA-40', 'FEIYA-60', 'EMB-A1');
+update machines set stitches_per_min = 700, is_sample = false where is_sample and stitches_per_min = 650 and machine_id like 'FEIYA-%';

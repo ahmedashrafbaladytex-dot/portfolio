@@ -70,7 +70,7 @@ def _pieces(v):
     for p in v:
         kind = _choice("motif", "band")(p["kind"])
         row = {"name": _text(p["name"]), "per_set": _number(1, whole=True, high=50)(p["per_set"]), "kind": kind}
-        for f in ("piece_w_cm", "motif_w_cm", "motif_h_cm", "minutes", "stitches"):
+        for f in ("piece_w_cm", "motif_w_cm", "motif_h_cm", "minutes", "stitches", "stitches_per_min"):
             row[f] = None if p.get(f) in (None, "") or (f == "motif_w_cm" and kind == "band") else positive(p[f])
         out.append(row)
     if not all(p["name"] for p in out) or len({p["name"] for p in out}) != len(out):

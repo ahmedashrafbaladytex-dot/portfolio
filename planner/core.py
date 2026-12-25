@@ -33,6 +33,8 @@ def run_minutes(machine, piece):
     if piece.get("minutes") is not None:
         return piece["minutes"], False
     speed = machine.get("stitches_per_min")
+    if speed and piece.get("stitches_per_min"):  # غرزة عريضة بتبطّأ الماكينة، وعمرها ما بتسرّعها
+        speed = min(speed, piece["stitches_per_min"])
     if piece.get("stitches") is None or not speed:
         return None, False
     # في الشريط المتصل كل راس بتطرز حتة بعرض المسافة بين الرؤوس
