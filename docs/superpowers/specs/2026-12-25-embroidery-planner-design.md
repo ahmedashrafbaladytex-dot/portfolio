@@ -35,8 +35,8 @@ WhatsApp intake, light-fabric / export / minimum-colour-batch rules (still TBD),
 ## Revision (2026-12-25): the real floor
 - Ten Feiyas: 4 x 12-head at 40 cm, 3 x 6-head at 40 cm, 3 x 12-head at 60 cm (every other head for motifs up to 120 x 120). Three 8-hour shifts, 1440 minutes a day; a night shift counts toward the day it started. The 6-head frame depth is 75 cm like the 12-head (owner confirmed).
 - Only the first needle column is changed with the machine stopped. A job costs a change only if its first thread is not among the previous job's threads.
-- Run time is entered, or estimated as stitches / effective speed. Owner figures: 10 min per change, 700 stitches/min, dropping to 550 depending on stitch shape and width. A piece can carry its own lower speed. Which designs need it is still open; none is set.
+- Run time is entered, or estimated as stitches / effective speed. Owner figures: 10 min per change, 700 stitches/min, dropping to 550 depending on stitch shape and width. A piece can carry its own lower speed. Zahr is set to 550 (owner).
 - The long pillow is not embroidered (owner, 2026-12-25), although the 5-piece design files show embroidery on it. In Karoh and Zahr only the 2 cushions are.
 - An order's piece is not split across machines yet.
 - Loading is added to every run. The owner gave 5 to 15 minutes; 10 is our midpoint, editable per machine.
-- Which pieces are embroidered depends on the design (usually the cushions whenever the sheet is), so it stays per model. Karoh and Zahr cushions are 50 x 70 (owner confirmed).
+- Which pieces are embroidered depends on the design (usually the cushions whenever the sheet is), so it stays per model. Karoh, Zahr and Baraweez cushions are 50 x 70 (owner confirmed).

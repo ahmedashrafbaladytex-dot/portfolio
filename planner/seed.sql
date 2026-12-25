@@ -15,9 +15,9 @@ insert into machines (machine_id, heads, head_spacing_cm, max_width_cm, max_heig
 on conflict do nothing;
 
 insert into skus (sku_code, brand, category, contents, pieces) values
-  ('براويز', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية 240×260، 2 خدادية 75×55', '[{"name": "ملاية", "per_set": 1, "kind": "band", "piece_w_cm": 240, "motif_w_cm": null, "motif_h_cm": 11, "minutes": null, "stitches": 25200}, {"name": "خدادية", "per_set": 2, "kind": "motif", "piece_w_cm": 75, "motif_w_cm": 9, "motif_h_cm": 9, "minutes": null}]'),
+  ('براويز', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية 240×260، 2 خدادية 50×70', '[{"name": "ملاية", "per_set": 1, "kind": "band", "piece_w_cm": 240, "motif_w_cm": null, "motif_h_cm": 11, "minutes": null, "stitches": 25200}, {"name": "خدادية", "per_set": 2, "kind": "motif", "piece_w_cm": 70, "motif_w_cm": 9, "motif_h_cm": 9, "minutes": null, "stitches": 1000}]'),
   ('كاروه المحلة', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية مطبوعة 240×275، 2 خدادية 50×70 مطرزة، مخدة طويلة 45×175 سادة', '[{"name": "خدادية", "per_set": 2, "kind": "motif", "piece_w_cm": 70, "motif_w_cm": 59, "motif_h_cm": 39, "minutes": null, "stitches": 20000}]'),
-  ('زهر بري', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية مطبوعة 240×275، 2 خدادية 50×70 مطرزة، مخدة طويلة 45×175 سادة', '[{"name": "خدادية", "per_set": 2, "kind": "motif", "piece_w_cm": 70, "motif_w_cm": 18, "motif_h_cm": 31, "minutes": null, "stitches": 6000}]'),
+  ('زهر بري', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية مطبوعة 240×275، 2 خدادية 50×70 مطرزة، مخدة طويلة 45×175 سادة', '[{"name": "خدادية", "per_set": 2, "kind": "motif", "piece_w_cm": 70, "motif_w_cm": 18, "motif_h_cm": 31, "minutes": null, "stitches": 6000, "stitches_per_min": 550}]'),
   ('LAVA 701', 'LAVA', 'ملايات كبار', null, null),
   ('LAVA 900', 'LAVA', 'ملايات كبار', null, null),
   ('LAVA 901', 'LAVA', 'ملايات كبار', null, null),

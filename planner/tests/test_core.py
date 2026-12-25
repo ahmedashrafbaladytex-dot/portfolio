@@ -224,6 +224,9 @@ def test_catalogue_sizes_on_feiya():
     # المطرز في الطقمين دول الـ 2 خدادية بس، ورسمة الكاروه على الـ 60 بس
     assert [runs(p) for p in pieces["كاروه المحلة"]] == [(0, 0, 6)]
     assert [runs(p) for p in pieces["زهر بري"]] == [(6, 3, 6)]
+    # التلاتة ليهم وقت محسوب، والزهر على 550
+    assert all(run_minutes(m60, p)[0] for c in ("براويز", "كاروه المحلة", "زهر بري") for p in pieces[c])
+    assert run_minutes(m12, pieces["زهر بري"][0])[0] == 6000 / 550
 
 
 def test_only_first_thread_stops_the_machine():
