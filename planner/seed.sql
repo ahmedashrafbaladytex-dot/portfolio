@@ -7,8 +7,8 @@ on conflict do nothing;
 
 insert into skus (sku_code, brand, category, contents, pieces) values
   ('براويز', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية 240×260، 2 خدادية 75×55', '[{"name": "ملاية", "per_set": 1, "kind": "band", "piece_w_cm": 240, "motif_w_cm": null, "motif_h_cm": 11, "minutes": null}, {"name": "خدادية", "per_set": 2, "kind": "motif", "piece_w_cm": 75, "motif_w_cm": 9, "motif_h_cm": 9, "minutes": null}]'),
-  ('كاروه المحلة', 'بلدي', 'طقم كوفرتة', null, null),
-  ('زهر بري', 'بلدي', 'طقم كوفرتة', null, null),
+  ('كاروه المحلة', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية مطبوعة 240×275، 2 كيس مخدة 50×70، مخدة طويلة 45×175', '[{"name": "كيس مخدة", "per_set": 2, "kind": "motif", "piece_w_cm": 70, "motif_w_cm": 59, "motif_h_cm": 39, "minutes": null}, {"name": "طرف المخدة الطويلة", "per_set": 2, "kind": "motif", "piece_w_cm": null, "motif_w_cm": 2.1, "motif_h_cm": 45, "minutes": null}]'),
+  ('زهر بري', 'بلدي', 'طقم كوفرتة', 'كوفرتة 240×260، ملاية مطبوعة 240×275، 2 كيس مخدة 50×70، مخدة طويلة 45×175', '[{"name": "كيس مخدة", "per_set": 2, "kind": "motif", "piece_w_cm": 70, "motif_w_cm": 18, "motif_h_cm": 31, "minutes": null}, {"name": "طرف المخدة الطويلة", "per_set": 2, "kind": "motif", "piece_w_cm": null, "motif_w_cm": 13.1, "motif_h_cm": 25.2, "minutes": null}]'),
   ('LAVA 701', 'LAVA', 'ملايات كبار', null, null),
   ('LAVA 900', 'LAVA', 'ملايات كبار', null, null),
   ('LAVA 901', 'LAVA', 'ملايات كبار', null, null),

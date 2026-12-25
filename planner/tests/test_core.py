@@ -205,3 +205,13 @@ def test_matches_brute_force_on_small_plans(seed):
     p = plan(orders, skus)
     assert p["proven"]
     assert score([int(c) for c in seq(p)]) == min(map(score, permutations(range(6))))
+
+
+def test_catalogue_sizes_on_feiya():
+    import json, pathlib
+    data = json.loads((pathlib.Path(__file__).parents[1] / "sample.json").read_text("utf-8"))
+    m40, m60 = data["machines"]
+    pillow = {s["sku_code"]: s["pieces"][0] for s in data["skus"] if s["pieces"]}
+    # ملف مواصفات الكاروه: كيس المخدة على الفييا 60 بس، والزهر ينفع على الـ 40
+    assert (pieces_per_run(m40, pillow["كاروه المحلة"]), pieces_per_run(m60, pillow["كاروه المحلة"])) == (0, 6)
+    assert pieces_per_run(m40, pillow["زهر بري"]) == 6
