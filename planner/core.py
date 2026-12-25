@@ -135,6 +135,7 @@ def _screen(data, machines):
                 fit = [(m, n) for m in machines if (n := pieces_per_run(m, p))]
                 minutes = {m["machine_id"]: t for m, _ in fit if (t := run_minutes(m, p))[0]}
                 per_run = {m["machine_id"]: n for m, n in fit if m["machine_id"] in minutes}
+                load = {m["machine_id"]: m.get("loading_minutes") or 0 for m, _ in fit}  # فك وتركيب مع كل تشغيلة
                 if fit and not per_run:
                     drop("sku_data", f"وقت {p['name']} محتاج دقايق التشغيلة، أو سرعة الماكينة مع عدد الغرز")
                     break
@@ -147,7 +148,7 @@ def _screen(data, machines):
                 count, time = sets * p["per_set"], {}
                 for k in [pin] if pin else per_run:
                     runs = ceil(count / per_run[k])
-                    time[k] = (runs, max(1, ceil(runs * minutes[k][0])))
+                    time[k] = (runs, max(1, ceil(runs * (minutes[k][0] + load[k]))))
                 made.append(dict(o=o, s=s, piece=p, sets=sets, count=count, color=color, per_run=per_run, time=time,
                                  estimated=any(e for _, e in minutes.values()),
                                  due=date.fromisoformat(o["due_date"][:10]), urgent=o["priority"] == "urgent",

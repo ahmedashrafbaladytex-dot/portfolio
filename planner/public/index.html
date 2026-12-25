@@ -83,9 +83,9 @@ const T = {
   machines:{title:'الماكينات', one:'ماكينة', key:'machine_id', tbd:['heads','head_spacing_cm','max_width_cm','max_height_cm','shift_minutes','changeover_minutes'],
     fields:[['machine_id','كود الماكينة','',1],['heads','عدد الرؤوس','number'],['head_spacing_cm','المسافة بين الرؤوس (سم)','number'],
     ['max_width_cm','أقصى عرض رسمة (سم)','number'],['max_height_cm','أقصى ارتفاع رسمة (سم)','number'],['shift_start','بداية الوردية','time'],
-    ['shift_minutes','دقايق الشغل في اليوم (كل الورديات)','number'],['changeover_minutes','دقايق تغيير أول عمود إبر','number'],['stitches_per_min','السرعة الفعلية (غرزة في الدقيقة)','number'],
+    ['shift_minutes','دقايق الشغل في اليوم (كل الورديات)','number'],['changeover_minutes','دقايق تغيير أول عمود إبر','number'],['stitches_per_min','السرعة الفعلية (غرزة في الدقيقة)','number'],['loading_minutes','دقايق التحميل لكل تشغيلة','number'],
     ['active','شغالة','check'],['is_sample','أرقام تجريبية','check']],
-    cols:['machine_id','heads','head_spacing_cm','shift_start','shift_minutes','changeover_minutes','stitches_per_min','active']}
+    cols:['machine_id','heads','head_spacing_cm','shift_start','shift_minutes','changeover_minutes','stitches_per_min','loading_minutes','active']}
 };
 const EMPTY = {name:'', per_set:1, kind:'motif', piece_w_cm:null, motif_w_cm:null, motif_h_cm:null, minutes:null, stitches:null, stitches_per_min:null};
 let data = null, plan = null, brand = '', find = '', tab = 'plan', start = iso(new Date()), ticket = 0;
@@ -142,7 +142,7 @@ function planView() {
   if (plan.excluded.length) h += `<section><div class="head"><h2>طلبات مستبعدة</h2></div><div class="scroll"><table><thead><tr><th>الطلب</th><th>الموديل</th><th>التسليم</th><th>السبب</th><th class="noprint"></th></tr></thead><tbody>` +
     plan.excluded.map(e => `<tr><td><strong><bdi>${esc(e.order_code)}</bdi></strong><div class="muted">${esc(e.customer)}</div></td><td><div class="with-img">${thumb(e.sku_code)}<bdi>${esc(e.sku_code)}</bdi></div></td><td class="n">${day(e.due_date)}</td><td>${esc(e.reason)}</td>
     <td class="noprint n"><button data-fix="${esc(e.order_code)}" data-code="${e.code}">${e.code === 'pin' ? 'عدّل التثبيت' : 'عدّل'}</button></td></tr>`).join('') + '</tbody></table></div></section>';
-  return h + '<p class="muted">الأوقات تقريبية. وردية الليل محسوبة على اليوم اللي بدأت فيه، و«تقدير» معناها إن الوقت محسوب من عدد الغرز من غير وقت التحميل.</p>';
+  return h + '<p class="muted">الأوقات تقريبية. وردية الليل محسوبة على اليوم اللي بدأت فيه، و«تقدير» معناها إن وقت التطريز محسوب من عدد الغرز. وقت التحميل بيتضاف لكل تشغيلة.</p>';
 }
 
 function show(table, f, row) {
@@ -200,7 +200,7 @@ function pieceForm(p, i) {
   const num = (n, label) => `<label ${n === 'motif_w_cm' ? `data-motif ${p.kind === 'band' ? 'hidden' : ''}` : ''}>${label}<input data-p="${n}" type="number" min="0" step="any" value="${esc(p[n])}"></label>`;
   return `<fieldset class="piece"><legend>قطعة ${i + 1}</legend><div class="fields"><label>الاسم<input data-p="name" list="names" required value="${esc(p.name)}"></label>${num('per_set', 'العدد في الطقم')}
     <label>نوع التطريز<select data-p="kind">${options([['motif', 'رسمة لكل قطعة'], ['band', 'شريط متصل بعرض القطعة']], p.kind)}</select></label>${num('piece_w_cm', 'عرض القطعة (سم)')}
-    ${num('motif_w_cm', 'عرض الرسمة (سم)')}${num('motif_h_cm', 'ارتفاع التطريز (سم)')}${num('minutes', 'دقايق التشغيلة الواحدة')}${num('stitches', 'أو عدد غرز القطعة')}${num('stitches_per_min', 'سرعة أقل للغرزة العريضة')}</div><button type="button" data-do="drop-piece">شيل القطعة</button></fieldset>`;
+    ${num('motif_w_cm', 'عرض الرسمة (سم)')}${num('motif_h_cm', 'ارتفاع التطريز (سم)')}${num('minutes', 'دقايق التشغيلة (من غير التحميل)')}${num('stitches', 'أو عدد غرز القطعة')}${num('stitches_per_min', 'سرعة أقل للغرزة العريضة')}</div><button type="button" data-do="drop-piece">شيل القطعة</button></fieldset>`;
 }
 const readPieces = form => [...form.querySelectorAll('.piece')].map(box => Object.fromEntries([...box.querySelectorAll('[data-p]')].map(e => [e.dataset.p, e.type === 'number' ? (e.value === '' ? null : Number(e.value)) : e.value])));
 function drawPieces(list) { $('#pieces').innerHTML = list.map(pieceForm).join(''); }

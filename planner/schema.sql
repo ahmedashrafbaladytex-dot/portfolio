@@ -11,10 +11,12 @@ create table if not exists machines (
   shift_minutes      integer check (shift_minutes between 1 and 1440),   -- دقايق الشغل في اليوم لكل الورديات
   changeover_minutes integer check (changeover_minutes >= 0),            -- تغيير أول عمود إبر، والماكينة واقفة
   stitches_per_min   numeric check (stitches_per_min > 0),               -- لتقدير الوقت من عدد الغرز
+  loading_minutes    numeric check (loading_minutes >= 0),               -- فك القطع وتركيب الجديدة مع كل تشغيلة
   active             boolean not null default true,
   is_sample          boolean not null default false
 );
 
+alter table machines add column if not exists loading_minutes numeric check (loading_minutes >= 0);
 alter table machines add column if not exists stitches_per_min numeric check (stitches_per_min > 0);
 
 create table if not exists skus (          -- موديلات الأطقم

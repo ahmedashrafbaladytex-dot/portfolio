@@ -247,6 +247,13 @@ def test_time_from_stitches():
     assert reasons(plan([order("1", "A")], s)) == {"1": "sku_data"}
 
 
+def test_loading_is_added_to_every_run():
+    job = lambda **k: plan([order("1", "A", 60)], machines=[machine(**k)])["machines"][0]["jobs"][0]
+    plain, loaded = job(), job(loading_minutes=10)
+    assert loaded["runs"] == plain["runs"] > 1
+    assert loaded["minutes"] == plain["minutes"] + 10 * plain["runs"]
+
+
 def test_night_shift_belongs_to_its_day():
     m = machine(shift_minutes=1440)
     j = plan([order("1", "A", 780, "2026-12-27")], machines=[m])["machines"][0]["jobs"][0]  # 1300 دقيقة

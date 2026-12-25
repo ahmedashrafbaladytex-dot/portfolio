@@ -38,3 +38,5 @@ WhatsApp intake, light-fabric / export / minimum-colour-batch rules (still TBD),
 - Run time is entered, or estimated as stitches / effective speed. Owner figures: 10 min per change, 700 stitches/min, dropping to 550 depending on stitch shape and width. A piece can carry its own lower speed. Which designs need it is still open; none is set.
 - The long pillow is not embroidered (owner, 2026-12-25), although the 5-piece design files show embroidery on it. In Karoh and Zahr only the 2 cushions are.
 - An order's piece is not split across machines yet.
+- Loading is added to every run. The owner gave 5 to 15 minutes; 10 is our midpoint, editable per machine.
+- Which pieces are embroidered depends on the design (usually the cushions whenever the sheet is), so it stays per model. Karoh and Zahr cushions are 50 x 70 (owner confirmed).

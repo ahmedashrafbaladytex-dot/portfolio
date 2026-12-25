@@ -89,6 +89,7 @@ COLUMNS = {
         "shift_minutes": ("دقايق الوردية", _number(1, whole=True, high=1440), None),
         "changeover_minutes": ("دقايق تغيير اللون", _number(0, whole=True), None),
         "stitches_per_min": ("سرعة الماكينة", positive, None),
+        "loading_minutes": ("دقايق التحميل", _number(0), None),
         "active": ("شغالة", _flag, True), "is_sample": ("رقم تجريبي", _flag, False)},
     "skus": {
         "sku_code": ("كود الموديل", _text, REQUIRED), "brand": ("الماركة", _text, None), "category": ("القسم", _text, None),
