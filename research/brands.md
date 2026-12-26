@@ -13,13 +13,15 @@
 | Linens | ملايات فاخرة، مناشف، جوبير | https://www.linens.com.tr (فتح 2026-12-15) — أطفال: https://www.linens.com.tr/bebek-cocuk (أغلبه مرخص) — Tencel: https://www.linens.com.tr/tencel-koleksiyon-urunleri — Mix&Match: https://www.linens.com.tr/linens-mixmatch-koleksiyonu | اتأكدنا 2026-12-15 |
 | Chakra | ملايات قطن، مناشف | https://www.chakra.com.tr/bebek-cocuk/bebek-nevresimi/ (كانت فاضية 2026-12-08) — مناشف: https://www.chakra.com.tr/havlu | اتأكدنا 2026-12-09 |
 | Bella Maison | ملايات، كوفرتات | موقعه مافتحش، بس منتجاته على Karaca: https://www.karaca.com/urun/bella-maison-100-pamuk-daisy-jakarli-cift-kisilik-yatak-ortusu-seti-bej-240x260-cm-bej (قطن جاكار 5,599.99 TL) | Karaca اتأكد 2026-12-19 |
+| Akakçe كوفرتات (كل البراندات) | كوفرتات | «الأكتر شعبية»: https://www.akakce.com/yatak-ortusu.html (القايمة في JSON: ItemList «En Popüler Yatak Örtüsü Fiyatları»، والصور على cdn.akakce.com/z/<براند>/<اسم>.jpg بتتحمل). صفحة /yatak-ortusu/jakarli.html طلعت 404 | اتأكدنا 2026-12-26 |
+| Çapa Ev | كوفرتات | على Akakçe بس (Pano Desen 240×260، #2 و#16، الصور محجوبة) | Akakçe اتأكد 2026-12-26 |
 
 ## تركي – براندات الجهاز والمطرز (Denizli / Buldan) — أضافها صاحب الشغل 2026-12-08
 دي أقرب براندات لشغلنا: قطن ساتان أو بوبلين، وتطريز، وطقم جهاز. **لازم يدخل منهم براند على الأقل في كل تشغيلة** فيها ملايات أو كوفرتات أو مناشف.
 
 | البراند | الأقسام | الرابط | الحالة |
 |---|---|---|---|
-| Pupilla Collection (Üçkoç Tekstil) | نيفريسم، بيكيه، مناشف، برانس | https://www.pupillacollection.com/yatak-grubu — بيكيه: https://pupillacollection.com/pike — نيفريسم مطبوع (Botanica، Mimoza، Marla): https://www.pupillacollection.com/yatak-grubu (اتأكدنا 2026-12-14) — مناشف: https://www.pupillacollection.com/havlu (الأسعار مابتظهرش في القراية الآلية) | اتأكدنا 2026-12-12 |
+| Pupilla Collection (Üçkoç Tekstil) | نيفريسم، بيكيه، مناشف، برانس | https://www.pupillacollection.com/yatak-grubu — بيكيه: https://pupillacollection.com/pike (اتأكدنا تاني 2026-12-26: Uniq وParadise وMonica وClarins، والمحتوى بالإنجليزي في JSON الصفحة) — نيفريسم مطبوع (Botanica، Mimoza، Marla): https://www.pupillacollection.com/yatak-grubu (اتأكدنا 2026-12-14) — مناشف: https://www.pupillacollection.com/havlu (الأسعار مابتظهرش في القراية الآلية) | اتأكدنا 2026-12-12 |
 | Maribor Home (Yastıkcı Tekstil Nakış، Denizli) | نيفريسم مطرز، مفارش، مناشف بامبو، أطفال (طقم حمام بس) | https://maribor.com.tr/eng/product/ceyiz/nevresim.html (صفحة havlu.html طلعت 404 في 2026-12-09) | اتأكدنا 2026-12-08 (الكتالوج قديم، الصور مرفوعة 2020) |
 | Dantela / Dantela Vita | نيفريسم قطن ساتان مطرز ومشغول بالدانتيل | مالقيناش موقع رسمي (البايع على Hepsiburada اسمه «dantelastore»). بنتابعه على Akakçe: https://www.akakce.com/nevresim-takimi/dantela,4.html | الموقع الرسمي لسه (Akakçe اتأكد 2026-12-10) |
 | Tivolyo Home | بيكيه، نيفريسم | https://tivolyohome.com (ظهر في البحث، مافتحناهوش) | لسه |
@@ -63,7 +65,7 @@
 | Yves Delorme | فرنسا | مابيفتحش مرتين (2026-12-08 و 2026-12-10). يتشال من الدور لحد ما الشبكة تسمح |
 | Linens (الخط الفاخر) | تركيا | اتأكدنا 2026-12-15: https://www.linens.com.tr (بريميوم من مجموعة Zorlu/Taç أكتر منه فاخر). اتدرس 2026-12-15. الجاي في الدور: Frette تاني (صفحة أطفال مفيش: /en_US/kids طلعت 410)، أو Alexandre Turpault |
 | Chakra | تركيا | اتأكدنا 2026-12-10: https://www.chakra.com.tr/yatak-odasi. اتدرس 2026-12-10 (بريميوم أكتر منه فاخر) |
-| Descamps | فرنسا | اتأكدنا 2026-12-12: https://www.descamps.com/fr/univers-descamps/descamps/notre-savoir-faire. اتدرس 2026-12-12، والملايات 2026-12-20، و**المناشف 2026-12-23**: https://www.descamps.com/fr/linge-de-bain/bain/draps-de-bain (Playwright، والرابط /fr/linge-de-bain-descamps/tous بيقول «Produit non disponible»). الجاي في الدور: Alexandre Turpault أو Frette (جوبير/ملايات بدانتيل)، أو D. Porthault لو الشبكة سمحت |
+| Descamps | فرنسا | اتأكدنا 2026-12-12: https://www.descamps.com/fr/univers-descamps/descamps/notre-savoir-faire. **البلايد المنسوج اتدرس 2026-12-26**: https://www.descamps.com/fr/decoration/plaids (Playwright؛ صفحات /fr/decoration/couvre-lits و/plaids-et-couvre-lits بتقول «Produit non disponible»). اتدرس 2026-12-12، والملايات 2026-12-20، و**المناشف 2026-12-23**: https://www.descamps.com/fr/linge-de-bain/bain/draps-de-bain (Playwright، والرابط /fr/linge-de-bain-descamps/tous بيقول «Produit non disponible»). الجاي في الدور: Alexandre Turpault أو Frette (جوبير/ملايات بدانتيل)، أو D. Porthault لو الشبكة سمحت |
 | — براندات مصرية فاخرة — | مصر | **الفريق يدوّر عليها ويضيفها** بعد ما يتأكد من موقعها الرسمي ومنتجاتها. ماحطّتش أسماء لأني مش متأكد منها |
 
 ## توزيع البراندات على أيام الأسبوع
