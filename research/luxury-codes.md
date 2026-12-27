@@ -168,3 +168,24 @@
 - **أسماء الألوان طبيعية:** Nymphéa، وSilex (صوان)، وCannelle، وRose des sables، وOrge (شعير)، وAmbre، وPerle، وRubis، وTabac، وTaupe.
 - **التصوير:** البلايد مفرود لوحده على أبيض (Florilège وDaphnis)، أو متطبق بطيّة مايلة بتبيّن الشراشيب واللون التاني (Double)، أو على كرسي في أوضة فاضية (Armand). ماشفناش التغليف: غير مؤكد.
 - **الدرس لينا:** (1) نكتب **اسم الوحدة ومقاسها** على الكارتة. (2) **الشراشيب وغرزة البطانية** تتكتب كتشطيب. (3) **التركيبة «لون + إكرو»** للخداديات والملاية جنب الكوفرتة.
+
+## Alexandre Turpault – التطريز المتحط في مكانه والأبليك (اتدرس 2026-12-27، يوم الملايات المطرزة)
+المصادر (Playwright): https://www.alexandre-turpault.com/fr/linge-de-lit/parure-de-lit.html ، https://www.alexandre-turpault.com/fr/parure-de-lit-en-satin-de-coton-biologique-gots-saison.html ، https://www.alexandre-turpault.com/fr/parure-en-satin-de-coton-biologique-marceau.html ، https://www.alexandre-turpault.com/fr/parure-de-lit-en-satin-de-coton-biologique-gots-charme.html ، https://www.alexandre-turpault.com/fr/parure-en-satin-de-coton-biologique-nobel.html ، https://www.alexandre-turpault.com/fr/parure-de-lit-memoire.html
+- **التطريز قليل ومتحط في مكانه، وخيطه لون معدن مطفي:** «rehaussée de feuilles brodées en fils mordorés»، و«broderie placée «feuilles»» (Saison، من 600 €، أغلى طقم في الصفحة). يعني ورق بس متطرز فوق رسمة مطبوعة.
+- **مكان التطريز بيتكتب كقيمة:** «Tissage : Pakistan / Ennoblissement : Italie / Broderie : France / Confection : France».
+- **الأبليك في برواز:**
+  - «Taie d'oreiller, volant 5,5cm avec bandes appliquées de 4,5cm en encadré, coins capuchons, insertion ruban tressé».
+  - والملاية «bandes appliquées de 4,5cm, insertion ruban tressé en bord» (Marceau، 539 € → 215.60 €).
+  - ومكتوب «personnaliser les couleurs des bandes»، يعني العميل يختار لون الشريط.
+- **أنواع الشريط المدسوس:** «ruban picot» (Charme)، و«ruban tressé» (Marceau)، و«ruban en satin de coton bio» (Nobel). دايمًا خط واحد رفيع في الحرف.
+- **الطقم السادة الفاخر تفصيلته واحدة بس:** Nobel «Face et dos unis»، والزخرفة كلها شريط مدسوس.
+- **الجاكار في الوش بس:** Mémoire «Face jacquard « Damas à grandes fleurs » / Dos uni en satin».
+- **الكثافة مكتوبة تحت الاسم:** «SATIN DE COTON BIOLOGIQUE 120 FILS/CM²».
+- **التصوير:**
+  - Saison: أوضة بيضا وستارة كتان، وأغصان ناشفة، وبطانية كاميل بشراشيب.
+  - Marceau: حيطة بلونين غامقين (برجندي وكحلي) ورا مخدات بيضا ببرواز.
+- **الخصم الموسمي:** «Blanc d'Hiver | Jusqu'à -60%».
+- **التغليف:** ماشفناهوش في الصفحات دي، غير مؤكد.
+- **الدرس:**
+  - التطريز الفاخر = حتة واحدة متحطة في مكانها، بلون خيط واحد مطفي (كاميل أو برونز).
+  - الشريط المركّب في برواز بيدي مساحة لون **من غير Fill**، وده مناسب للـ Feiya مع الليزر اللي عندنا.

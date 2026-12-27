@@ -61,7 +61,7 @@
 | Society Limonta | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
 | Bellora | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
 | D. Porthault | فرنسا | مابيفتحش 2026-12-21 (البروكسي رافض). اتأكدنا 2026-12-13: https://dporthaultparis.com/collections/bed-linens-all/Embroidered-Bed-Linens (مفروشات مطرزة ومطبوعة ومناشف). اتدرس 2026-12-13. صور المنتجات ماتحملتش |
-| Alexandre Turpault | فرنسا | المطبوع اتدرس 2026-12-21 (Jardin d'Hiver وBucolique). اتأكدنا 2026-12-09: https://www.alexandre-turpault.com/fr/linge-de-bain/serviettes-de-bain.html (مفروشات ومناشف). اتدرس 2026-12-09 (مناشف)، و2026-12-17 (ملايات: https://www.alexandre-turpault.com/fr/linge-de-lit.html ، صفحات المنتجات بترجع 406 للقراية العادية وبتفتح في متصفح). الجاي في الدور: Descamps (ملايات بدانتيل «dentelles appliquées») أو Frette — الكوفرتات اتدرست 2026-12-19: https://www.alexandre-turpault.com/fr/decoration-textile/couvre-lits.html (curl بيرجع 406، بيفتح في Playwright). الجاي في الدور: Descamps لو اتفتح في متصفح، أو Frette |
+| Alexandre Turpault | فرنسا | **التطريز المتحط في مكانه والأبليك اتدرس 2026-12-27** (Saison وMarceau). الجاي في الدور: Frette أو Descamps. المطبوع اتدرس 2026-12-21 (Jardin d'Hiver وBucolique). اتأكدنا 2026-12-09: https://www.alexandre-turpault.com/fr/linge-de-bain/serviettes-de-bain.html (مفروشات ومناشف). اتدرس 2026-12-09 (مناشف)، و2026-12-17 (ملايات: https://www.alexandre-turpault.com/fr/linge-de-lit.html ، صفحات المنتجات بترجع 406 للقراية العادية وبتفتح في متصفح). الجاي في الدور: Descamps (ملايات بدانتيل «dentelles appliquées») أو Frette — الكوفرتات اتدرست 2026-12-19: https://www.alexandre-turpault.com/fr/decoration-textile/couvre-lits.html (curl بيرجع 406، بيفتح في Playwright). الجاي في الدور: Descamps لو اتفتح في متصفح، أو Frette |
 | Yves Delorme | فرنسا | مابيفتحش مرتين (2026-12-08 و 2026-12-10). يتشال من الدور لحد ما الشبكة تسمح |
 | Linens (الخط الفاخر) | تركيا | اتأكدنا 2026-12-15: https://www.linens.com.tr (بريميوم من مجموعة Zorlu/Taç أكتر منه فاخر). اتدرس 2026-12-15. الجاي في الدور: Frette تاني (صفحة أطفال مفيش: /en_US/kids طلعت 410)، أو Alexandre Turpault |
 | Chakra | تركيا | اتأكدنا 2026-12-10: https://www.chakra.com.tr/yatak-odasi. اتدرس 2026-12-10 (بريميوم أكتر منه فاخر) |
@@ -136,3 +136,9 @@
 - Dantela صورة صغيرة: https://cdn.akakce.com/dantela/dantela-valeria-vita-pamuk-saten-x.jpg (نسخة /z/ طلعت 404).
 - **براندات جديدة:** Çeyiz Diyarı، وTomira، وYekpare (صورهم محجوبة على iis-akakce.akamaized.net).
 - Frette دانتيل: Balance Lace وForever Lace (فوق، Playwright).
+
+## روابط الملايات المطرزة (اتأكدنا 2026-12-27)
+- Akakçe «En Popüler Nakışlı Nevresim Takımı»: https://www.akakce.com/nevresim-takimi/nakisli-nevresim-takimi.html (ld+json ItemList، 32 منتج). أول 5: Cotton Box Puff Liya، وLuna 3D، و**Limi Summit Yatak Örtülü**، وPuff Mirely، وDantela Nival. الصور الكبيرة على cdn.akakce.com/z/<براند>/<اسم>.jpg بتتحمل (Karaca، وCotton Box، وÖzdilek، وMadame Coco، وVarol).
+- **براند جديد:** **Varol** (Marmaris Serisi Kızılbük King Size، #22، قطن ساتان، ملاية 280×280). الموقع الرسمي لسه.
+- محجوب: صور Dantela (statics-mp.boyner.com.tr، وmandastekstil.com عن طريق iis-akakce.akamaized.net)، وKaraca Canela وNancy (img.pzrmcdn.com).
+- Alexandre Turpault ملايات (Playwright): https://www.alexandre-turpault.com/fr/linge-de-lit/parure-de-lit.html (35 طقم). صفحات المنتجات: /fr/parure-de-lit-<slug>.html أو /fr/parure-en-satin-de-coton-biologique-<slug>.html.

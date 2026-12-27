@@ -98,7 +98,7 @@
 | مرجاني (Coral) | `#E8806A` | Maribor (صورة) | 1 |
 | تركواز (Turquoise) | `#5FA8A0` | Maribor (صورة)، Chakra (Turkuaz، من القايمة) | 2 |
 | فوشيا (Fuşya) | `#C2407E` | Dantela (Valeria Vita) | 1 |
-| أخضر بترولي (Petrol Yeşili) | `#2F5E5E` | English Home (Atelier Stitch، من الاسم بس، 2026-12-13) | 1 |
+| أخضر بترولي (Petrol Yeşili) | `#2F5E5E` | English Home (Atelier Stitch، من الاسم بس، 2026-12-13)، وDescamps (Sublime Sycomore، الاسم، 2026-12-20)، وCotton Box (Kerja، بالعين، 2026-12-27). **مرشح لشغال** | 3 |
 | برجندي / بوردو (Bordo) | `#6E2A30` | Linens (Velona Bordo)، وTaç (Glory Bordo)، من خيارات اللون (2026-12-26) | 2 |
 | أسود (Siyah) | `#1E1E1E` | Yekpare (Lüx Fransız Güpürlü Siyah، Dantelli #27، من الاسم، 2026-12-24) | 1 |
 | دهبي (Gold، كخيط تطريز على أبيض) | `#C9A96E` | English Home (Chain Beyaz – Gold، من الاسم بس، 2026-12-13) | 1 |
@@ -207,3 +207,17 @@
 | 5 | مُردُم ← الموف الغامق بتاعنا | `#857680` | شغال (مُردُم) | 7 منتجات، 5 براندات | النهارده: Taç Glory (الصورة مُردُم)، وÖzdilek Loseta (صورة) |
 | 6 | طوبي (Kiremit/Brick) | `#B5653F` | شغال | 9 منتجات، 6 براندات | النهارده: Dantela Luna Brick، وPupilla Uniq Kiremit. **مش من الخمسة**، للملاية المطبوعة بس |
 **موجود جديد:** Bordo (Linens Velona، وTaç Glory). **الفاخر:** Descamps بأسماء طبيعية (Nymphéa، وSilex، وCannelle، وRose des sables، وOrge، وAmbre).
+
+## باليتة 2026-12-27 (ملايات مطرزة)
+**المصدر:** 12 مشاهدة النهارده (9 من Akakçe «الأكتر شعبية» في المطرز، و3 من Alexandre Turpault)، والإجمالي 261 مشاهدة. الكود تقريبي، من أسماء الألوان في الصفحات أو بالعين من الصور، مش من كتالوج صبغة.
+| # | الاسم | HEX تقريبي | القايمة | النهارده | البراندات |
+|---|---|---|---|---|---|
+| 1 | أوف وايت (استيكر Off White) | `#F8F5EF` | شغال | Merletto «Beyaz» (الاسم)، وDornel، وLilas، وVarol (صورة) | +Varol (براند جديد) |
+| 2 | بيج (استيكر Beige / Soft Brown فاتح) | `#D6C2B2` | شغال | Liliana «Bej» (الاسم)، وKerja «Bej» (اسم عند بايع) | Özdilek، وCotton Box |
+| 3 | طوبي وردي (عيلة Kiremit) | `#B4675A` | شغال | ورد Merletto وDornel (صورة)، وMirely «Siyah-Kiremit» (الاسم) | **+Karaca (بالعين)**، فبقى 7 براندات و12 منتج |
+| 4 | أنتراسيت / جرانيت | `#5B5E5E` | شغال | Lilas «Antrasit» (اسم عند بايع)، وخط Varol (صورة) | **+Varol**، فبقى 7 براندات |
+| 5 | أخضر بترولي (Petrol / Sycomore) | `#2F5E5E` | **مرشح لشغال** (كان «موجود») | Cotton Box Kerja (بالعين) | English Home (الاسم)، وDescamps Sycomore (الاسم)، وCotton Box (بالعين). يترقّى لما يظهر بالاسم مرة كمان |
+| 6 | كاميل / مُردوريه (خيط تطريز) | `#C4A27A` | موضة (3 براندات، 2 منهم فاخر) | Alexandre Turpault Saison «feuilles brodées en fils mordorés» | Frette، وEnglish Home «Gold»، وAlexandre Turpault |
+
+- **أزرق / Mavi:** +Karaca Roanne (الاسم، لبني فاتح). **وSage/مريمي:** +Cotton Box Limi Summit (صورة).
+- **ملاحظة:** المطرز الهادي الأكتر شعبية النهارده كله **أرضية بيضا + لون خيط واحد** (Merletto، وDornel، وLilas، وVarol). والملتي الفاقع لسه في Cotton Box Puff بس.
