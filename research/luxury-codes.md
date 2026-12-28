@@ -189,3 +189,15 @@
 - **الدرس:**
   - التطريز الفاخر = حتة واحدة متحطة في مكانها، بلون خيط واحد مطفي (كاميل أو برونز).
   - الشريط المركّب في برواز بيدي مساحة لون **من غير Fill**، وده مناسب للـ Feiya مع الليزر اللي عندنا.
+
+## Descamps – المطبوع (اتدرس 2026-12-28، يوم الملايات المطبوعة)
+**ليه:** Frette كانت عليها الدور، بس صفحة https://www.frette.com/en_US/bed-linens-shop-all كلها سادة وجاكار وتطريز ومفيهاش مطبوع (Playwright، 2026-12-28). المصادر (Playwright): https://www.descamps.com/fr/linge-de-lit-descamps/tous ، و/tous/drap-plat-amazonia-foret ، و/tous/parure-de-lit-panorama-pralin ، و/tous/housse-de-couette-porcelaine-mariee ، و/tous/housse-de-couette-tandem-tempete
+- **رسمة كبيرة على أرضية غامقة، والضهر لون في لون:** «face grand motif végétal fond vert, dos motif végétal ton sur ton» (Amazonia Forêt، drap plat 175 €).
+- **الشريط المدسوس في المخدة وحرف الملاية:** «Taie d'oreiller : volant de 2 cm, ruban inséré»، و«Drap plat : Grand motif végétal, ruban inséré en bord». («volant» عندهم = حرف مسطح.)
+- **السادة اللي بيمشي معاه باسم خط معروف:** «Drap housse associé : Sublime Sycomore, Crème».
+- **مطبوع من غير موتيف:** «Motif placé multicolore, tel une composition de grands aplats colorés et aquarellés. Dos uni coloris beige Pralin» (Panorama، كفر 300 → 201 € أوتلت).
+- **خط تاني أرخص بنفس الذوق:** Jardin Secret «Percale 80 fils/cm²… Finition «Extra Easy Care»»، و«Taie d'oreiller volant 4 cm, finition rayée blanche et bleu insérée»، و«Drap plat : Imprimé, finition rayée au bord» (Porcelaine Mariée، من 140 €). والخط الأساسي «Satin 110 fils/cm²… Finition anti-pilling».
+- **أسماء ألوان طبيعية:** Forêt، وPralin، وTempête، وMariée، وBosphore، وMordoré، وPivoine.
+- **التصوير (صورة):** حيطة بيضا ببانوهات، وراس سرير منجد بيج، ولمبة، والمطبوع لوحده.
+- **الأوكازيون:** «Découvrez le Blanc : réductions jusqu'à -40%» قبل يناير.
+- **الدرس لينا:** (1) **الضهر رسمة لون في لون** بيرفع المطبوع. (2) **الحرف المقلّم أو الشريط المدسوس** تفصيلة خياطة رخيصة وفاخرة. (3) المطبوع ممكن يبقى **ألوان متحطة** من غير موتيف. اتاخدوا في «خِرْوَع» و«شَفَق» و«هِلال».

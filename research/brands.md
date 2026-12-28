@@ -55,7 +55,7 @@
 
 | البراند | البلد | الحالة |
 |---|---|---|
-| Frette | إيطاليا | اتأكدنا 2026-12-08: https://www.frette.com/en_US/bed-linens (بيعمل مفروشات ومناشف، وبيحوّل على /en_US/bed-linens-shop-all وبيفتح في Playwright 2026-12-22). اتدرس 2026-12-08، وخط Grace والتطريز الجديد 2026-12-22، و**الدانتيل (Balance Lace وForever Lace) 2026-12-24**: https://www.frette.com/en_US/bed-linens-shop-all?prefn1=family&prefv1=Forever%20Lace. مفيش قسم أطفال. الجاي في الدور يوم الجوبير الجاي: Alexandre Turpault أو Descamps («dentelles appliquées»). الجاي في الدور: Descamps (مناشف أو كوفرتات) | المناشف اتدرست 2026-12-16: https://www.frette.com/en_US/best-sellers-bath (صفحة /en_US/bath بترجع 410). الجاي في الدور: Alexandre Turpault (ملايات) أو Descamps
+| Frette | إيطاليا | **مفيش مطبوع خالص** في /en_US/bed-linens-shop-all (Playwright، 2026-12-28)، فمايدخلش في دور يوم الطباعة. اتأكدنا 2026-12-08: https://www.frette.com/en_US/bed-linens (بيعمل مفروشات ومناشف، وبيحوّل على /en_US/bed-linens-shop-all وبيفتح في Playwright 2026-12-22). اتدرس 2026-12-08، وخط Grace والتطريز الجديد 2026-12-22، و**الدانتيل (Balance Lace وForever Lace) 2026-12-24**: https://www.frette.com/en_US/bed-linens-shop-all?prefn1=family&prefv1=Forever%20Lace. مفيش قسم أطفال. الجاي في الدور يوم الجوبير الجاي: Alexandre Turpault أو Descamps («dentelles appliquées»). الجاي في الدور: Descamps (مناشف أو كوفرتات) | المناشف اتدرست 2026-12-16: https://www.frette.com/en_US/best-sellers-bath (صفحة /en_US/bath بترجع 410). الجاي في الدور: Alexandre Turpault (ملايات) أو Descamps
 | Pratesi | إيطاليا | مابيفتحش مرتين (2026-12-09، و2026-12-13: /en/bed-linens طلعت 404). يتشال من الدور |
 | Rivolta Carmignani | إيطاليا | اتأكدنا 2026-12-13: https://www.rivoltacarmignani.com ، والكولكشنز: https://www.rivoltacarmignani.com/collezioni/collezioni-casa/lounge/ (اتأكدنا 2026-12-14). اتدرس 2026-12-14. الجاي في الدور: Linens (الخط الفاخر) لو فتح، أو Frette تاني |
 | Society Limonta | إيطاليا | مابيفتحش 2026-12-10 (البروكسي رافض) |
@@ -65,7 +65,7 @@
 | Yves Delorme | فرنسا | مابيفتحش مرتين (2026-12-08 و 2026-12-10). يتشال من الدور لحد ما الشبكة تسمح |
 | Linens (الخط الفاخر) | تركيا | اتأكدنا 2026-12-15: https://www.linens.com.tr (بريميوم من مجموعة Zorlu/Taç أكتر منه فاخر). اتدرس 2026-12-15. الجاي في الدور: Frette تاني (صفحة أطفال مفيش: /en_US/kids طلعت 410)، أو Alexandre Turpault |
 | Chakra | تركيا | اتأكدنا 2026-12-10: https://www.chakra.com.tr/yatak-odasi. اتدرس 2026-12-10 (بريميوم أكتر منه فاخر) |
-| Descamps | فرنسا | اتأكدنا 2026-12-12: https://www.descamps.com/fr/univers-descamps/descamps/notre-savoir-faire. **البلايد المنسوج اتدرس 2026-12-26**: https://www.descamps.com/fr/decoration/plaids (Playwright؛ صفحات /fr/decoration/couvre-lits و/plaids-et-couvre-lits بتقول «Produit non disponible»). اتدرس 2026-12-12، والملايات 2026-12-20، و**المناشف 2026-12-23**: https://www.descamps.com/fr/linge-de-bain/bain/draps-de-bain (Playwright، والرابط /fr/linge-de-bain-descamps/tous بيقول «Produit non disponible»). الجاي في الدور: Alexandre Turpault أو Frette (جوبير/ملايات بدانتيل)، أو D. Porthault لو الشبكة سمحت |
+| Descamps | فرنسا | **المطبوع اتدرس 2026-12-28** (Amazonia Forêt، وPanorama Pralin، وPorcelaine Mariée، وTandem Tempête، صفحات /fr/linge-de-lit-descamps/tous/<slug>، Playwright). الجاي في الدور: Alexandre Turpault أو Frette (مش في يوم الطباعة). اتأكدنا 2026-12-12: https://www.descamps.com/fr/univers-descamps/descamps/notre-savoir-faire. **البلايد المنسوج اتدرس 2026-12-26**: https://www.descamps.com/fr/decoration/plaids (Playwright؛ صفحات /fr/decoration/couvre-lits و/plaids-et-couvre-lits بتقول «Produit non disponible»). اتدرس 2026-12-12، والملايات 2026-12-20، و**المناشف 2026-12-23**: https://www.descamps.com/fr/linge-de-bain/bain/draps-de-bain (Playwright، والرابط /fr/linge-de-bain-descamps/tous بيقول «Produit non disponible»). الجاي في الدور: Alexandre Turpault أو Frette (جوبير/ملايات بدانتيل)، أو D. Porthault لو الشبكة سمحت |
 | — براندات مصرية فاخرة — | مصر | **الفريق يدوّر عليها ويضيفها** بعد ما يتأكد من موقعها الرسمي ومنتجاتها. ماحطّتش أسماء لأني مش متأكد منها |
 
 ## توزيع البراندات على أيام الأسبوع
@@ -142,3 +142,10 @@
 - **براند جديد:** **Varol** (Marmaris Serisi Kızılbük King Size، #22، قطن ساتان، ملاية 280×280). الموقع الرسمي لسه.
 - محجوب: صور Dantela (statics-mp.boyner.com.tr، وmandastekstil.com عن طريق iis-akakce.akamaized.net)، وKaraca Canela وNancy (img.pzrmcdn.com).
 - Alexandre Turpault ملايات (Playwright): https://www.alexandre-turpault.com/fr/linge-de-lit/parure-de-lit.html (35 طقم). صفحات المنتجات: /fr/parure-de-lit-<slug>.html أو /fr/parure-en-satin-de-coton-biologique-<slug>.html.
+
+## روابط الملايات المطبوعة (اتأكدنا 2026-12-28)
+- Akakçe «En Popüler Baskılı Nevresim Takımı»: https://www.akakce.com/nevresim-takimi/baskili-nevresim-takimi.html (ld+json ItemList). أول 10: Madame Coco Ancelina، وTaç Galatasaray، وKaraca Loretta، وYataş Amy، وKaraca Herbal. والصور الكبيرة على cdn.akakce.com/z/<براند>/<اسم>.jpg بتتحمل (Rumily وEtoile طلعوا 404).
+- Karaca نيفريسم: https://www.karaca.com/nevresim-takimi (ItemList 30 منتج، أوله **Helios Terra Cota**). صور 1000×1000 على cdn.karaca.com/rcman/cw1000h1000q90gm/… بتتحمل، والمواصفات في «Ürün Bilgileri» و«İçerik».
+- **براند جديد:** **Monohome** (Tabby 3D، ديجيتال فوتوغرافي). الموقع الرسمي لسه.
+- Pupilla مطبوع: Rubie وErnest (Pamuk Saten، 4,745 TL)، وMarla (Poplin، 3,875 TL). الصور (cdn.myikas.com) محجوبة.
+- Descamps مطبوع (Playwright): https://www.descamps.com/fr/linge-de-lit-descamps/tous/drap-plat-amazonia-foret ، و/parure-de-lit-panorama-pralin ، و/housse-de-couette-porcelaine-mariee ، و/housse-de-couette-tandem-tempete.

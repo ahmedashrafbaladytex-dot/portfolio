@@ -9,7 +9,9 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-26 (249 مشاهدة من 16 تشغيلة، 44 براند). النهارده (كوفرتات) زاد: **Gül Kurusu 2** (English Home Belle Grace #1 في الأكتر شعبية، من الخصائص، وÇapa Ev Pano #16، من الاسم) فبقى عند **4 براندات** (مع Chakra وClasy) و**اترقّى لـ «شغال»**، و**Bordo 2** (Linens Velona، وTaç Glory) لأول مرة («موجود»)، و**Kiremit/Brick 2** (Dantela Luna، وPupilla Uniq) فالطوبي بقى 6 براندات، و**Kahverengi 1** (Linens Velona) فالكافيه بقى 6، و**Mürdüm 1** (Taç Glory، خيار لون، والصورة مُردُم) فبقى 5، و**Antrasit 3** (Karaca Liora، وTaç Glory، وYataş Faint) فبقى 9، و**Gri 4** (Liora صورة، وVelona، وNova، وYataş Faint صورة)، و**أوف وايت/Ekru/Beyaz 5** (Velona صورة، وNova صورة، وLiora Beyaz، وPupilla Uniq وParadise Ekru)، و**Bej 2** (Çapa Ev، وLiora)، و**Mavi 3** (Bella Maison Paisley، وYataş Faint، وÖzdilek Nova Indigo)، و**Lila 1** وCamel 1 (Taç Glory). والفاخر: Descamps (Nymphéa، وCamel، وOrge، وSilex، وCannelle، وRose des sables، وPerle/Ecru، وAmbre/Ecru، وRubis). براندات جديدة: Çapa Ev، وDescamps بلايد (نفس البراند)، وYataş كوفرتات.
+**آخر تحديث:** 2026-12-28 (279 مشاهدة من 18 تشغيلة، 46 براند). النهارده (ملايات مطبوعة) زاد: **تيراكوتا 3** (Karaca Helios «Terra Cota» من الاسم، رقم 1 في صفحة نيفريسم Karaca، وMadame Coco Ancelina صورة، رقم 1 في المطبوع على Akakçe، وبيكيه Mizu صورة) فالطوبي بقى 15 منتج و7 براندات، و**أخضر غابة/بترولي 1** (Descamps Amazonia Forêt «fond vert»، الوصف والصورة) فبقى 4 منتجات عند 3 براندات و**اترقّى لـ «شغال»**، و**أزرق 4** (Karaca Vivere «Mavi»، وMadame Coco Nuage صورة، وDescamps Tandem Tempête وPorcelaine Mariée صورة)، و**أوف وايت 4** (Mizu، وAlesya، وLisa «Offwhite»، وPorcelaine)، و**بيج 2** (Descamps «Pralin»، وKaşmir Lisa «Bej»)، و**Lila 1** (Kaşmir Home Alesya، براند رابع)، و**Kırmızı 2** (Karaca Cool Stripe، وMadame Coco Etoile)، و**Yeşil 1** (Madame Coco Rumily، الدرجة مش معروفة)، وأنتراسيت 1 وبينك 2 (Tappeto وVivere، صورة). براند جديد: Monohome.
+
+**التحديث اللي قبله:** 2026-12-27 (261 مشاهدة). و2026-12-26 (249 مشاهدة من 16 تشغيلة، 44 براند). النهارده (كوفرتات) زاد: **Gül Kurusu 2** (English Home Belle Grace #1 في الأكتر شعبية، من الخصائص، وÇapa Ev Pano #16، من الاسم) فبقى عند **4 براندات** (مع Chakra وClasy) و**اترقّى لـ «شغال»**، و**Bordo 2** (Linens Velona، وTaç Glory) لأول مرة («موجود»)، و**Kiremit/Brick 2** (Dantela Luna، وPupilla Uniq) فالطوبي بقى 6 براندات، و**Kahverengi 1** (Linens Velona) فالكافيه بقى 6، و**Mürdüm 1** (Taç Glory، خيار لون، والصورة مُردُم) فبقى 5، و**Antrasit 3** (Karaca Liora، وTaç Glory، وYataş Faint) فبقى 9، و**Gri 4** (Liora صورة، وVelona، وNova، وYataş Faint صورة)، و**أوف وايت/Ekru/Beyaz 5** (Velona صورة، وNova صورة، وLiora Beyaz، وPupilla Uniq وParadise Ekru)، و**Bej 2** (Çapa Ev، وLiora)، و**Mavi 3** (Bella Maison Paisley، وYataş Faint، وÖzdilek Nova Indigo)، و**Lila 1** وCamel 1 (Taç Glory). والفاخر: Descamps (Nymphéa، وCamel، وOrge، وSilex، وCannelle، وRose des sables، وPerle/Ecru، وAmbre/Ecru، وRubis). براندات جديدة: Çapa Ev، وDescamps بلايد (نفس البراند)، وYataş كوفرتات.
 
 **التحديث اللي قبله:** 2026-12-24 (230 مشاهدة من 15 تشغيلة، 41 براند). النهارده (جوبير) زاد: **أوف وايت/أبيض 5** (Karaca Teora Beyaz وMia، وRicamo كريمي صورة، وTomira Krem، وFrette Milk وWhite)، و**Pudra 1** (Karaca Teora #5، دانتيل لون في لون)، و**Cappucino 1** (Çeyiz Diyarı Hüsna، براند جديد) فالكابتشينو بقى 5 براندات، و**Bej 2** (Çeyiz Diyarı Puka Sade، وTomira Krem Bej) فالبيج بقى 11 براند، و**Antrasit 1** (Tomira Krem Antrasit، من الاسم) فبقى 7، و**Fuşya** (Dantela Valeria، تاني مرة)، و**Siyah** لأول مرة (Yekpare، «موجود»). براندات جديدة: Çeyiz Diyarı، وTomira، وYekpare.
 
@@ -70,7 +72,7 @@
 | أخضر نعناعي / Sage (Green / Mint / Eucalyptus / Seladon / Çağla / Adaçayı) | `#A9BFA0` | 9 | IKEA، Dunelm، Maribor (صورة)، Dantela (Mint، و Veria Mint 2026-12-13)، Chakra (Seladon)، Pupilla (Mint، و Freya Haki)، English Home (Petrol Yeşili من الاسم) (+ Eucalyptus عند Alexandre Turpault)، و**Kaşmir Home (Papillon وMario Çağla)، وKaraca (Carlo Adaçayı)، 2026-12-21** | 13 | 2026-12-08 |
 | أزرق / كحلي (Blue / Lacivert / Koyu Mavi / Minuit / İndigo / Saphir) | `#2E3B5C` (للخط الهادي ساڤير `#5E6F8E`) | 8 | IKEA، Dunelm، Dantela، Özdilek، Madame Coco (Alher Lacivert وChapele Mavi، 2026-12-21)، **Kaşmir Home (Belina وBenito İndigo)، وKaraca (Neos Mavi)، وAlexandre Turpault (Teophile Saphir، وشريط Jardin d'Hiver)، 2026-12-21** | 13 | 2026-12-08 (اتثبت 2026-12-21) |
 | رمادي حجري فاتح (Slate / Açık Gri / Soft Gri / Sıcak Gri / Soğuk Gri / Gris galet / Taş) | `#B9B6AE` | 6 | Frette، Madame Coco، Özdilek، Chakra، Alexandre Turpault، Karaca (Carmine Gri، و Kaşmir Home Freya Taş و Infinity Gri)، و Madame Coco Modena Gri | 13 | 2026-12-08 |
-| طوبي قرفة (Kiremit / Tarçın / Argile / Turuncu) | `#B5653F` (للأطفال الهادي `#B97A57`) | 4 | Madame Coco، Chakra، Alexandre Turpault، Cotton Box (Clever Turuncu وبايبينج Kiddo، صور 2026-12-15) | 7 | 2026-12-09 |
+| طوبي قرفة (Kiremit / Tarçın / Argile / Turuncu) | `#B5653F` (للأطفال الهادي `#B97A57`) | 7 | Madame Coco، Chakra، Alexandre Turpault، Cotton Box (Clever Turuncu وبايبينج Kiddo، صور 2026-12-15)، وDantela (Luna Brick)، وPupilla (Uniq Kiremit)، وKaraca (Merletto وDornel بالعين، وHelios «Terra Cota» 2026-12-28) | 15 (+Karaca Helios «Terra Cota» #1، وMadame Coco Ancelina #1 صورة، وبيكيه Mizu صورة، 2026-12-28) | 2026-12-09 |
 | فيزون / موكا / كابتشينو (Vizon / Kapiçino / Kahve / Kahverengi / Cappucino) | `#9C8473` (كابتشينو الكوفرتات `#A78C74`) | 5 | Dantela، Chakra، Pupilla (Vita Ekru-Kapiçino وKahve-Açıkbej، 2026-12-23)، Karaca (Anisa Kahverengi، صورة، 2026-12-23)، **Çeyiz Diyarı (Hüsna Cappucino، Dantelli #4، 2026-12-24)** | 7 | 2026-12-08 |
 | أنتراسيت / جرانيت (Antrasit / Graphite / Granit) | `#3E4042` (للمناشف جرانيت `#5B5E5E`) | 6 | Madame Coco (من القايمة)، Alexandre Turpault (اسم لون)، Dantela (Veria و Efra من القايمة)، **Descamps (Florilège Granit)، وSarev (Soho Antrasit)، وKaraca (Eliza Antrasit)، 2026-12-23** | 7 | 2026-12-09 (اترقّى 2026-12-10) |
 | أصفر / مسطردة (Yellow / Sarı / Hardal / Jaune pollen) | `#F3DC8C` (للباليتة الهادية `#E9CF7A`، والمسطردة `#C99A3E`) | 6 | IKEA، Alexandre Turpault (اسم لون)، Dantela (Lavinya Sarı من القايمة)، Karaca (Loretta Sarı، 2026-12-14) (+ Pupilla «Mimoza» من الاسم بس)، و**Ecocotton (Larina Hardal)، وCasadora (Happy Bee Sarı)، 2026-12-22** | 6 | 2026-12-08 (اترقّى 2026-12-10، واتثبت 2026-12-14) |
@@ -80,6 +82,7 @@
 | خوخي / سومون (Somon / Peach) | `#EED9CC` | 3 | Madame Coco (Fabrice Somon، 2026-12-19)، Yataş (ملايات Boone وWonderland السادة، صورة، 2026-12-22)، Cotton Box (Rapeti Somon، من اسم القايمة، 2026-12-22) | 4 | 2026-12-19 (اترقّى 2026-12-22) |
 | ليلكي (Lila / Lavanta) | `#B9A6C9` | 3 | Pupilla (Vita Lila-Bej، 2026-12-23)، وChakra (Lillia Lavanta)، وSoley (Piano Lila، 2026-12-23) | 4 | 2026-12-08 (اترقّى 2026-12-23، ومش هو الموف الغامق بتاعنا) |
 | ورد رمادي / ورد ناشف (Gül Kurusu / Küllü Gül) | `#C9A9A6` | 4 | Chakra (بيكيه Lillia، ونيفريسم Bambu)، وClasy (Britta Gül Kurusu، 2026-12-17)، و**English Home (Belle Grace، #1 في كوفرتات Akakçe الأكتر شعبية، 2026-12-26)**، و**Çapa Ev (Pano Desen #16، 2026-12-26)** | 5 | 2026-12-10 (اترقّى 2026-12-26). HEX من معنى الاسم وصورة Belle Grace. **أقرب حاجة للكشمير بتاعنا** |
+| أخضر غابة / بترولي (Petrol Yeşili / Sycomore / Forêt) | `#2F5E5E` (للأرضية الغامقة `#2F5249`) | 3 | English Home (Atelier Stitch، الاسم)، وDescamps (Sublime Sycomore الاسم، و**Amazonia Forêt «fond vert»، 2026-12-28**)، وCotton Box (Kerja، بالعين) | 4 | 2026-12-13 (اترقّى 2026-12-28) |
 
 ## موضة
 | اللون | HEX تقريبي | البراندات | ملاحظة |
@@ -98,7 +101,6 @@
 | مرجاني (Coral) | `#E8806A` | Maribor (صورة) | 1 |
 | تركواز (Turquoise) | `#5FA8A0` | Maribor (صورة)، Chakra (Turkuaz، من القايمة) | 2 |
 | فوشيا (Fuşya) | `#C2407E` | Dantela (Valeria Vita) | 1 |
-| أخضر بترولي (Petrol Yeşili) | `#2F5E5E` | English Home (Atelier Stitch، من الاسم بس، 2026-12-13)، وDescamps (Sublime Sycomore، الاسم، 2026-12-20)، وCotton Box (Kerja، بالعين، 2026-12-27). **مرشح لشغال** | 3 |
 | برجندي / بوردو (Bordo) | `#6E2A30` | Linens (Velona Bordo)، وTaç (Glory Bordo)، من خيارات اللون (2026-12-26) | 2 |
 | أسود (Siyah) | `#1E1E1E` | Yekpare (Lüx Fransız Güpürlü Siyah، Dantelli #27، من الاسم، 2026-12-24) | 1 |
 | دهبي (Gold، كخيط تطريز على أبيض) | `#C9A96E` | English Home (Chain Beyaz – Gold، من الاسم بس، 2026-12-13) | 1 |
@@ -221,3 +223,15 @@
 
 - **أزرق / Mavi:** +Karaca Roanne (الاسم، لبني فاتح). **وSage/مريمي:** +Cotton Box Limi Summit (صورة).
 - **ملاحظة:** المطرز الهادي الأكتر شعبية النهارده كله **أرضية بيضا + لون خيط واحد** (Merletto، وDornel، وLilas، وVarol). والملتي الفاقع لسه في Cotton Box Puff بس.
+
+## باليتة 2026-12-28 (ملايات مطبوعة)
+**المصدر:** 18 مشاهدة النهارده (6 من Akakçe «الأكتر شعبية» في المطبوع، و6 من صفحة نيفريسم Karaca، و2 من Pupilla من غير صور، و4 من Descamps)، والإجمالي 279. الكود تقريبي، من أسماء الألوان في الصفحات أو بالعين من الصور، مش من كتالوج صبغة.
+| # | الاسم | HEX تقريبي | القايمة | النهارده | البراندات |
+|---|---|---|---|---|---|
+| 1 | هِرمين / أوف وايت (الأرضية) | `#F5F0E6` | شغال | Mizu، وAlesya، وLisa «Offwhite»، وPorcelaine Mariée | 16+ |
+| 2 | تيراكوتا (عيلة الطوبي) | `#B4644A` | شغال | **Karaca Helios «Terra Cota» (#1)**، وAncelina (#1، صورة)، وبيكيه Mizu | 7 براندات، 15 منتج |
+| 3 | أخضر غابة / بترولي | `#2F5249` | **شغال (اترقّى النهارده)** | Descamps Amazonia Forêt «fond vert» | English Home، وDescamps، وCotton Box |
+| 4 | برالين / بيج | `#CDB79E` | شغال | Descamps «Pralin»، وKaşmir Lisa «Bej» | 11+ |
+| 5 | ساڤير هادي | `#5E6F8E` | شغال | Vivere «Mavi»، وNuage (صورة)، وTandem Tempête وPorcelaine Mariée (صورة) | 8 |
+| 6 | كاميل (خط وخيط تطريز) | `#C4A27A` | موضة | مخدات Ancelina الكاراميل (صورة) | Frette، وEnglish Home، وAlexandre Turpault |
+- **ملاحظة:** الأرضيات الملونة رجعت في المطبوع (تيراكوتا، وأنتراسيت، وأزرق فاتح، وأخضر غامق). والليلكي بقى عند 4 براندات (+Kaşmir Home Alesya)، والأحمر 5 منتجات عند 3 براندات.
