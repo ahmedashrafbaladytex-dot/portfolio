@@ -201,3 +201,15 @@
 - **التصوير (صورة):** حيطة بيضا ببانوهات، وراس سرير منجد بيج، ولمبة، والمطبوع لوحده.
 - **الأوكازيون:** «Découvrez le Blanc : réductions jusqu'à -40%» قبل يناير.
 - **الدرس لينا:** (1) **الضهر رسمة لون في لون** بيرفع المطبوع. (2) **الحرف المقلّم أو الشريط المدسوس** تفصيلة خياطة رخيصة وفاخرة. (3) المطبوع ممكن يبقى **ألوان متحطة** من غير موتيف. اتاخدوا في «خِرْوَع» و«شَفَق» و«هِلال».
+
+## Alexandre Turpault – المطبوع الهادي والضهر السادة (اتدرس 2026-12-29، يوم الأطفال)
+**ليه:** مالقيناش خط أطفال عند Alexandre Turpault ولا Descamps (بحث، 2026-12-29)، وD. Porthault البروكسي رفضه تاني. فدرسنا المطبوع الرقيق عند Alexandre Turpault، لأنه أقرب حاجة لطباعة الأطفال الهادية. المصادر (Playwright): /fr/parure-de-lit-fine-fleur.html ، و/fr/parure-de-lit-promenade.html ، و/fr/parure-de-lit-en-satin-de-coton-biologique-gots-matin.html ، و/fr/parure-de-lit-closerie.html
+- **الوش مطبوع والضهر سادة باسم لون:** «Le revers uni « hermine », blanc cassé lumineux» (Fine Fleur)، و«L'uni beige « gazelle » au revers apaise l'intensité florale» (Closerie).
+- **أو الضهر رسمة صغيرة:** «Dos imprimé d'un micro motif géométrique» (Promenade)، و«Dos imprimé «effets ikat»» (Matin).
+- **البايبينج بلون من الرسمة:** «passepoil kaki» (Fine Fleur)، و«passepoil tressé Cognac» (Promenade)، و«passepoil doré» (Closerie)، وكمان «inséré en bord de drap».
+- **رسم «grisaille» بلمسة لون:** «traités en grisaille… pétales légèrement teintés de vert, de rose et de blanc cassé».
+- **حكاية في سطر:** «l'âme poétique d'un Paris végétal, au fil de la Seine».
+- **المخدة:** «volant 3cm, double rabat» (احنا بنحط فلانش مسطح مكان الـ volant).
+- **الخامة والمنشأ:** ساتان عضوي 120 فتلة/سم²، GOTS، و«Tissage : Pakistan, Ennoblissement : Italie».
+- **السعر:** 470 € للطقم، و-30% لـ 329 €، وأوتلت -60% في «Blanc d'Hiver» لحد 02/02/2027.
+- **الدرس لينا:** (1) **البايبينج بلون مسحوب من الرسمة** أرخص تفصيلة بتدّي فخامة. (2) **رسم خطي محايد + لمسة لون صغيرة** بدل الكارتون الملون في الأطفال. (3) **اسم لون + حكاية سطرين** على كل طقم.

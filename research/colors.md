@@ -9,7 +9,9 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-28 (279 مشاهدة من 18 تشغيلة، 46 براند). النهارده (ملايات مطبوعة) زاد: **تيراكوتا 3** (Karaca Helios «Terra Cota» من الاسم، رقم 1 في صفحة نيفريسم Karaca، وMadame Coco Ancelina صورة، رقم 1 في المطبوع على Akakçe، وبيكيه Mizu صورة) فالطوبي بقى 15 منتج و7 براندات، و**أخضر غابة/بترولي 1** (Descamps Amazonia Forêt «fond vert»، الوصف والصورة) فبقى 4 منتجات عند 3 براندات و**اترقّى لـ «شغال»**، و**أزرق 4** (Karaca Vivere «Mavi»، وMadame Coco Nuage صورة، وDescamps Tandem Tempête وPorcelaine Mariée صورة)، و**أوف وايت 4** (Mizu، وAlesya، وLisa «Offwhite»، وPorcelaine)، و**بيج 2** (Descamps «Pralin»، وKaşmir Lisa «Bej»)، و**Lila 1** (Kaşmir Home Alesya، براند رابع)، و**Kırmızı 2** (Karaca Cool Stripe، وMadame Coco Etoile)، و**Yeşil 1** (Madame Coco Rumily، الدرجة مش معروفة)، وأنتراسيت 1 وبينك 2 (Tappeto وVivere، صورة). براند جديد: Monohome.
+**آخر تحديث:** 2026-12-29 (291 مشاهدة من 19 تشغيلة، 48 براند). النهارده (ملايات أطفال) زاد: **بودرة 3** (Yataş Nuala «Pudra» من اسم البايع، وCotton Box Lucky Pembe، وKomfort Home Victoria، صورة) فبقى 9 براندات، و**أزرق رمادي فاتح 2** (IKEA Guldvavare «mavi-beyaz»، وCotton Box Bear Mavi، صورة)، و**أصفر/مسطردة 3** (زهر Guldvavare، وقمر Bear Mavi، وMaxstyle Babies، صورة)، و**كاكي 2** (Alexandre Turpault Fine Fleur «passepoil kaki» وCloserie «kaki»، من الوصف)، و**غزال/بيج 2** (Alexandre Turpault «gazelle»). والأحمر +1 (Özdilek Winter Friends) والفوشيا +1 (Komfort Victoria)، والاتنين برة ذوقنا.
+
+**التحديث اللي قبله:** 2026-12-28 (279 مشاهدة من 18 تشغيلة، 46 براند). النهارده (ملايات مطبوعة) زاد: **تيراكوتا 3** (Karaca Helios «Terra Cota» من الاسم، رقم 1 في صفحة نيفريسم Karaca، وMadame Coco Ancelina صورة، رقم 1 في المطبوع على Akakçe، وبيكيه Mizu صورة) فالطوبي بقى 15 منتج و7 براندات، و**أخضر غابة/بترولي 1** (Descamps Amazonia Forêt «fond vert»، الوصف والصورة) فبقى 4 منتجات عند 3 براندات و**اترقّى لـ «شغال»**، و**أزرق 4** (Karaca Vivere «Mavi»، وMadame Coco Nuage صورة، وDescamps Tandem Tempête وPorcelaine Mariée صورة)، و**أوف وايت 4** (Mizu، وAlesya، وLisa «Offwhite»، وPorcelaine)، و**بيج 2** (Descamps «Pralin»، وKaşmir Lisa «Bej»)، و**Lila 1** (Kaşmir Home Alesya، براند رابع)، و**Kırmızı 2** (Karaca Cool Stripe، وMadame Coco Etoile)، و**Yeşil 1** (Madame Coco Rumily، الدرجة مش معروفة)، وأنتراسيت 1 وبينك 2 (Tappeto وVivere، صورة). براند جديد: Monohome.
 
 **التحديث اللي قبله:** 2026-12-27 (261 مشاهدة). و2026-12-26 (249 مشاهدة من 16 تشغيلة، 44 براند). النهارده (كوفرتات) زاد: **Gül Kurusu 2** (English Home Belle Grace #1 في الأكتر شعبية، من الخصائص، وÇapa Ev Pano #16، من الاسم) فبقى عند **4 براندات** (مع Chakra وClasy) و**اترقّى لـ «شغال»**، و**Bordo 2** (Linens Velona، وTaç Glory) لأول مرة («موجود»)، و**Kiremit/Brick 2** (Dantela Luna، وPupilla Uniq) فالطوبي بقى 6 براندات، و**Kahverengi 1** (Linens Velona) فالكافيه بقى 6، و**Mürdüm 1** (Taç Glory، خيار لون، والصورة مُردُم) فبقى 5، و**Antrasit 3** (Karaca Liora، وTaç Glory، وYataş Faint) فبقى 9، و**Gri 4** (Liora صورة، وVelona، وNova، وYataş Faint صورة)، و**أوف وايت/Ekru/Beyaz 5** (Velona صورة، وNova صورة، وLiora Beyaz، وPupilla Uniq وParadise Ekru)، و**Bej 2** (Çapa Ev، وLiora)، و**Mavi 3** (Bella Maison Paisley، وYataş Faint، وÖzdilek Nova Indigo)، و**Lila 1** وCamel 1 (Taç Glory). والفاخر: Descamps (Nymphéa، وCamel، وOrge، وSilex، وCannelle، وRose des sables، وPerle/Ecru، وAmbre/Ecru، وRubis). براندات جديدة: Çapa Ev، وDescamps بلايد (نفس البراند)، وYataş كوفرتات.
 
@@ -235,3 +237,15 @@
 | 5 | ساڤير هادي | `#5E6F8E` | شغال | Vivere «Mavi»، وNuage (صورة)، وTandem Tempête وPorcelaine Mariée (صورة) | 8 |
 | 6 | كاميل (خط وخيط تطريز) | `#C4A27A` | موضة | مخدات Ancelina الكاراميل (صورة) | Frette، وEnglish Home، وAlexandre Turpault |
 - **ملاحظة:** الأرضيات الملونة رجعت في المطبوع (تيراكوتا، وأنتراسيت، وأزرق فاتح، وأخضر غامق). والليلكي بقى عند 4 براندات (+Kaşmir Home Alesya)، والأحمر 5 منتجات عند 3 براندات.
+
+## باليتة 2026-12-29 (ملايات أطفال)
+**المصدر:** 12 مشاهدة النهارده (8 من Akakçe بيبي «الأكتر شعبية» والمطرز، و4 من Alexandre Turpault)، والإجمالي 291. الكود تقريبي، من أسماء الألوان في الصفحات أو بالعين من الصور، مش من كتالوج صبغة.
+| # | الاسم | HEX تقريبي | القايمة | النهارده | البراندات |
+|---|---|---|---|---|---|
+| 1 | هِرمين / أوف وايت (الأرضية) | `#F5F0E6` | شغال | أرضية Nuala، وشريط Bear Mavi، وAT «hermine» | 16+ |
+| 2 | بودرة / Pudra | `#E9CFC9` | شغال | Nuala «Pudra»، وLucky Pembe، وVictoria | 9 |
+| 3 | أزرق رمادي فاتح | `#9FB3BD` | شغال (عيلة الأزرق) | Guldvavare «mavi»، وBear Mavi | 8+ |
+| 4 | مسطردة هادية | `#C99A3E` | شغال (عيلة الأصفر) | زهر Guldvavare، وقمر Bear Mavi، وMaxstyle | 7 |
+| 5 | كاكي (خيط وبايبينج) | `#7A7A4E` | شغال (عيلة الزيتي) | AT Fine Fleur «passepoil kaki» | 5+ |
+| 6 | غزال / بيج | `#CDB79E` | شغال | AT «gazelle» (Fine Fleur وCloserie) | 11+ |
+- **ملاحظة:** الكارتون البينك والأحمر لسه في الأكتر شعبية (Victoria، وWinter Friends، وLucky Pembe)، والهادي (Nuala وGuldvavare) على أبيض أو أزرق رمادي. والخط «غزال غامق» `#8C7B6B` اتاخد من الـ grisaille بتاعة Fine Fleur للرسم الخطي.
