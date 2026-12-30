@@ -213,3 +213,16 @@
 - **الخامة والمنشأ:** ساتان عضوي 120 فتلة/سم²، GOTS، و«Tissage : Pakistan, Ennoblissement : Italie».
 - **السعر:** 470 € للطقم، و-30% لـ 329 €، وأوتلت -60% في «Blanc d'Hiver» لحد 02/02/2027.
 - **الدرس لينا:** (1) **البايبينج بلون مسحوب من الرسمة** أرخص تفصيلة بتدّي فخامة. (2) **رسم خطي محايد + لمسة لون صغيرة** بدل الكارتون الملون في الأطفال. (3) **اسم لون + حكاية سطرين** على كل طقم.
+
+## Alexandre Turpault – أطقم الحمام «Ensemble» (اتدرس 2026-12-30، يوم المناشف؛ المناشف كقطع اتدرست 2026-12-09)
+المصادر: https://www.alexandre-turpault.com/fr/linge-de-bain/serviettes-de-bain.html ، https://www.alexandre-turpault.com/fr/ensemble-complet-de-linge-de-bain-en-coton-biologique-gots-essentiel.html ، https://www.alexandre-turpault.com/fr/ensemble-de-linge-de-bain-convives-en-coton-biologique-gots-essentiel.html ، https://www.alexandre-turpault.com/fr/ensemble-de-linge-de-bain-bien-etre-en-coton-biologique-gots-essentiel.html ، https://www.alexandre-turpault.com/fr/at-essentiel-svi-serviette-invite-en-coton-biologique-gots-essentiel.html (curl، 2026-12-30)
+- **الطقم ليه اسم بيقول هو لمين:** «Convives» (الضيوف: 100×160 + 70×140 + 2 gants 16×21، والوصف بيزود «deux carrés visage»، مش متطابق)، و«Bien-être» (70×140 + 60×100 + 2 gants + 3 carrés 30×30)، و«Complet» (100×160 + دواسة «tapis de bain Ess-cadre» 60×90 + 70×140 + 60×100 + gant + carré).
+- **لون واحد للطقم كله، و18 لون للاختيار:** Blanc، وMeringue، وGris galet، وCarrare، وGazelle، وBiche، وGraphite، وMaquis، وEucalyptus، وAurore، وJaune pollen، وIslande، وNude، وErable، وOmbre، وMinuit، وArgile، وCosmos.
+- **الدواسة بإطار (cadre)** قطعة بتكبّر الطقم من غير زخرفة.
+- **التشطيب:** حرف **natté** مسطح بنفس لون الوبرة (لون في لون، صورة zoom). مفيش شريط ملون ولا تطريز.
+- **الخامة والمنشأ مكتوبين:** «Éponge 650g/m²»، و«coton peigné longues fibres»، وGOTS بشهادة Ecocert «n° 64046»، و«Tissage : Portugal, Ennoblissement : Portugal, Confection : Portugal». والجاكار الخفيف Croisière «360g/m²» أبيض بس بـ 79 €.
+- **الأسعار:** Complet 314 €، وConvives 195 €، وBien-être 168 €، و-60% لحد 02/02/2027 (125.60 و78 و67.20 €). والـ serviette invité 25 €.
+- **التصوير:** رصّة فوط بألوان ترابية على كرسي خشب فاتح، والحرف المطبّق باين. وصورة الطقم «détourée» على أبيض، كل القطع بنفس اللون.
+- **التغليف:** «Des emballages éco-conçus» مكتوبة، والشكل ماشفناهوش: غير مؤكد.
+- **الدرس لينا:** (1) **اسم الطقم بيبيع** («طقم الضيوف»، «طقم العروسة»). (2) **دواسة بإطار** تكبّر الطقم. (3) **الحرف المسطح لون في لون** أشيك من الشريط الملون.
+
