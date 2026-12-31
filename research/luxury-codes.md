@@ -226,3 +226,12 @@
 - **التغليف:** «Des emballages éco-conçus» مكتوبة، والشكل ماشفناهوش: غير مؤكد.
 - **الدرس لينا:** (1) **اسم الطقم بيبيع** («طقم الضيوف»، «طقم العروسة»). (2) **دواسة بإطار** تكبّر الطقم. (3) **الحرف المسطح لون في لون** أشيك من الشريط الملون.
 
+
+## Descamps – الطقم السادة ومكان الزخرفة + Alexandre Turpault – الدانتيل المطبوع (اتدرس 2026-12-31، يوم الجوبير)
+المصادر: https://www.descamps.com/fr/linge-de-lit-descamps/tous/housse-de-couette-sublime-sycomore ، https://www.descamps.com/fr/linge-de-lit-descamps/tous/taie-d-oreiller-sublime-sycomore ، https://www.alexandre-turpault.com/fr/at-lourmarin-to-taie-d-oreiller-en-lin-lourmarin.html (Playwright، 2026-12-31)
+- **Descamps مفيهاش دانتيل خالص** في كتالوج الملايات (البحث عن «dentelle» 404، والكتالوج ساتان وبيركال ومطبوع). فالدرس عن **مكان الزخرفة**.
+- **الخط الوحيد في الكفر على 80 سم من فوق:** «Finition double passe biais à 80 cm du bord haut et coins capucins». يعني الزخرفة بتتحط **على خط ثنية القلبة** على السرير، مش على الحرف.
+- **الملاية: «parement double de 7 cm»** (قلبة مزدوجة 7 سم)، والمخدة فلانش **بخياطتين متوازيتين** وركن مشطوف 45° (ماكرو). (المخدة كمان «4 volants de 5 cm»، ودي كرانيش، مش لينا.)
+- **الخامة بالرقم:** «Satin 110 fils/cm²، 100% coton peigné longues fibres، anti-pilling». ولون واحد غامق (Sycomore بترولي) للطقم كله.
+- **Alexandre Turpault Lourmarin: الدانتيل كرسمة طباعة.** «"Dentelle et Bleuets" en impression digitale sur un lin d'été (140g/m²)»، وضهر «micro motif»، وحرف «passepoil picot». الصورة: شبكة دانتيل رمادي فاتح وزهرة رمادي غامق على أبيض. ده أول «دانتيل» نشوفه عند AT (البحث طلع منتجين بس: Lourmarin ومفرش Lierre).
+- **الدرس لينا:** (1) **الشريط العريض يتحط على خط الثنية** (60 سم من حرف ملاية 260 عندنا، يتأكد على السرير). (2) **فلانش بخياطتين + ركن مشطوف** بدل الدانتيل السايب. (3) **دانتيل مطبوع** على الضهر بيكمّل الدانتيل المطرز في الوش بتكلفة أقل.

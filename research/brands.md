@@ -164,3 +164,11 @@
 - **براندات جديدة (المواقع الرسمية لسه):** **Mürdüm Home** (Leaf Çift Renk Jakarlı)، و**Hazangülü Collection** («Buldan Üretimi Çeyizlik»، جهاز)، و**Güldestan** (Nakışlı Ayak)، و**Polo Life** (Kutulu Nakışlı Kadife)، و**Sevim** (Bambu Püsküllü).
 - **محجوب:** Abyss & Habidecor (abyssandhabidecor.com والبروكسي رافض، 2026-12-30)، وcdn.myikas.com، وiis-akakce.akamaized.net.
 
+
+## روابط الجوبير (اتأكدنا 2026-12-31)
+- Akakçe «Dantelli» الأكتر شعبية: الرابط القديم `.../dantelli-nevresim-takimi,11.html` بقى بيحوّل (301) على https://www.akakce.com/nevresim-takimi/dantelli-nevresim-takimi.html (177 منتج). الـ ld+json بقى جوه بيانات الصفحة (Astro) ومتشفّر HTML، فلازم html.unescape قبل القراية. أول 10: Nazik Blenda وJuliette، وDantela Valeria Fuşya والأبيض، وÇeyiz Diyarı Hüsna، وKaraca Teora Pudra، وKaraca Luisa (Mavi وYeşil وأبيض)، وÇeyiz Diyarı Seda.
+- **كوفرتات الدانتيل:** https://www.akakce.com/yatak-ortusu/dantelli-yatak-ortusu.html (أول 10: Karaca Alina، وÇeyiz Diyarı Lunox بـ 5 ألوان، وBrillant Home، وSimirna، وLimena). صورة Lunox على cdn.akakce.com/z/ceyiz-diyari/… **بتتحمل**.
+- **Cotton Box Chi Chi Silva** (Pikeli، 4 ألوان، #27–30): صور cdn.akakce.com/z/cotton-box/… بتتحمل.
+- محجوب: cdn-s3.pttavm.com (صور Nazik)، وproductimages.hepsiburada.net. وصورة Dantela Fuşya على cdn.akakce.com/z و/x طلعت 404.
+- **Descamps:** مفيش دانتيل في كتالوج الملايات (https://www.descamps.com/fr/recherche?q=dentelle بترجع 404، 2026-12-31). اتدرس النهارده Sublime Sycomore (مكان الزخرفة). **الجاي في الدور يوم الجوبير:** Frette تاني أو Alexandre Turpault، مش Descamps.
+- **Alexandre Turpault:** البحث https://www.alexandre-turpault.com/fr/catalogsearch/result/?q=dentelle بيفتح في Playwright (منتجين: Lourmarin، ونابة Lierre). اتدرس Lourmarin 2026-12-31. صفحة parure-de-lit-nobel.html طلعت 404.
