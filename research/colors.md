@@ -9,7 +9,9 @@
 
 **تنبيه:** الـ HEX تقريبي، ومأخوذ من أسماء الألوان في الصفحات، أو بالعين من الصور لما يتكتب «صورة». مش من كتالوج صبغة، ولازم يتطابق على كارتة ألوان قبل الصباغة.
 
-**آخر تحديث:** 2026-12-31 (323 مشاهدة من 21 تشغيلة، 53 براند). النهارده (جوبير) زاد: **بودرة 4** (Nazik Blenda «Pudra» #1، وKaraca Elaria «Pudra»، وCotton Box Chi Chi Silva «Pudra»، وÇeyiz Diyarı Lunox «Pudra») فبقى **10 براندات** (زاد Çeyiz Diyarı)، و**كابتشينو 2** (Chi Chi Silva «Cappucino» صورة، وLunox «Cappuccino») فبقى **8 براندات** (زاد Cotton Box)، و**مُردُم 1** (Lunox «Mürdüm») فبقى 5 براندات (زاد Çeyiz Diyarı)، و**أنتراسيت 1** (Lunox «Antrasit») فبقى 7، و**كريم/أبيض 4** (Elaria Beyaz صورة، وChi Chi Silva Krem، وLunox Krem، وNazik Juliette Krem)، و**Mavi 2** (Karaca Luisa كاروه لبني صورة، وKaraca Alina، والاتنين برة ذوقنا)، و**Yeşil 1** (Luisa Yeşil)، و**Fuşya 1** (Dantela Valeria، تاني منتج). والفاخر: Descamps Sycomore (بترولي غامق، صورة)، وAlexandre Turpault Lourmarin (أبيض برمادي، صورة).
+**آخر تحديث:** 2027-01-02 (337 مشاهدة من 22 تشغيلة، 53 براند). النهارده (كوفرتات) زاد: **أوف وايت/كريم 3** (Bella Maison Daisy صورة، وSoley Cuadro صورة، وPupilla Valentina Ekru)، و**بيج 3** (Linens Glace Bej صورة، وPupilla Royal Bej، وFilipin Bej)، و**رمادي حجري 3** (Linens Gorgeous صورة، وGlace Gri، وPupilla Eliz Gri)، و**مريمية 2** (English Home Belle Bloom صورة، وKaraca Nelly «Yeşil» من الاسم)، و**ورد ناشف 1** (Pupilla Eliz «Gül Kurusu») فبقى **5 براندات**، و**كحلي 2** (Madame Coco Relinda صورة، وGlace Lacivert)، و**بودرة/Pembe 2** (Glace Pembe، وPupilla Royal Pudra)، و**Somon 1** (Nelly)، و**مسطردة 1** (صورة Nelly)، و**أنتراسيت 1** (Pupilla Filipin). والفاخر: Alexandre Turpault Nomade «sans teinture, en poils naturels» (لون طبيعي من غير صبغة).
+
+**التحديث اللي قبله:** 2026-12-31 (323 مشاهدة من 21 تشغيلة، 53 براند). النهارده (جوبير) زاد: **بودرة 4** (Nazik Blenda «Pudra» #1، وKaraca Elaria «Pudra»، وCotton Box Chi Chi Silva «Pudra»، وÇeyiz Diyarı Lunox «Pudra») فبقى **10 براندات** (زاد Çeyiz Diyarı)، و**كابتشينو 2** (Chi Chi Silva «Cappucino» صورة، وLunox «Cappuccino») فبقى **8 براندات** (زاد Cotton Box)، و**مُردُم 1** (Lunox «Mürdüm») فبقى 5 براندات (زاد Çeyiz Diyarı)، و**أنتراسيت 1** (Lunox «Antrasit») فبقى 7، و**كريم/أبيض 4** (Elaria Beyaz صورة، وChi Chi Silva Krem، وLunox Krem، وNazik Juliette Krem)، و**Mavi 2** (Karaca Luisa كاروه لبني صورة، وKaraca Alina، والاتنين برة ذوقنا)، و**Yeşil 1** (Luisa Yeşil)، و**Fuşya 1** (Dantela Valeria، تاني منتج). والفاخر: Descamps Sycomore (بترولي غامق، صورة)، وAlexandre Turpault Lourmarin (أبيض برمادي، صورة).
 
 **التحديث اللي قبله:** 2026-12-30 (312 مشاهدة من 20 تشغيلة، 53 براند). النهارده (مناشف) زاد: **كابتشينو 2** (Güldestan «Cappucino»، وPolo Life «Cappucino»، من الاسم) فبقى **7 براندات**، و**خوخي/سومون 2** (Taç Casabel صورة، وSevim «Somon» من الاسم) فبقى 5 براندات، و**نعناعي/Mint 2** (Karaca Anna «Mint» صورة، وMürdüm Home «Yeşil-Krem»)، و**رمادي/Taş 3** (Özdilek Elissa «Taş» و«Gri»، وYataş Angelina «Gri»)، و**Antrasit 1** (Özdilek Ditsy «Antrasit Gri»، #1 في الفوط)، و**Pudra 2** (Elissa، وPolo Life)، و**Mürdüm 1** (Pupilla Luiza)، و**Lila 1** (Pupilla Lizaro)، و**Marine 1** (Soley Piano)، وكريم/أوف وايت كتير (Elissa، وGüldestan، وPolo Life، وLuiza Ekru، وLizaro Krem). والفاخر: Alexandre Turpault Essentiel بـ 18 لون، والجديد عن 12-09: **Carrare، وMaquis، وAurore، وIslande، وNude، وErable، وOmbre، وCosmos** («موضة»، الدرجة من الاسم بس). براندات جديدة: Mürdüm Home، وHazangülü Collection، وGüldestan، وPolo Life، وSevim.
 
@@ -87,7 +89,7 @@
 | أحمر (Red / Kırmızı) | `#C8323C` (للبدايل طوبي `#A8423A`) | 3 | IKEA، Madame Coco (Billie، من القايمة)، Karaca (Carlo Kırmızı، 2026-12-21) | 3 | 2026-12-08 (اترقّى من «موجود» 2026-12-21، ومش في ذوقنا الهادي) |
 | خوخي / سومون (Somon / Peach) | `#EED9CC` | 5 | Madame Coco (Fabrice Somon، 2026-12-19)، Yataş (ملايات Boone وWonderland السادة، صورة، 2026-12-22)، Cotton Box (Rapeti Somon، من اسم القايمة، 2026-12-22)، و**Taç (Casabel، صورة) وSevim (Bambu Somon، الاسم)، مناشف 2026-12-30** | 6 | 2026-12-19 (اترقّى 2026-12-22) |
 | ليلكي (Lila / Lavanta) | `#B9A6C9` | 3 | Pupilla (Vita Lila-Bej، 2026-12-23)، وChakra (Lillia Lavanta)، وSoley (Piano Lila، 2026-12-23) | 4 | 2026-12-08 (اترقّى 2026-12-23، ومش هو الموف الغامق بتاعنا) |
-| ورد رمادي / ورد ناشف (Gül Kurusu / Küllü Gül) | `#C9A9A6` | 4 | Chakra (بيكيه Lillia، ونيفريسم Bambu)، وClasy (Britta Gül Kurusu، 2026-12-17)، و**English Home (Belle Grace، #1 في كوفرتات Akakçe الأكتر شعبية، 2026-12-26)**، و**Çapa Ev (Pano Desen #16، 2026-12-26)** | 5 | 2026-12-10 (اترقّى 2026-12-26). HEX من معنى الاسم وصورة Belle Grace. **أقرب حاجة للكشمير بتاعنا** |
+| ورد رمادي / ورد ناشف (Gül Kurusu / Küllü Gül) | `#C9A9A6` | 5 | Chakra (بيكيه Lillia، ونيفريسم Bambu)، وClasy (Britta Gül Kurusu، 2026-12-17)، و**English Home (Belle Grace، #1 في كوفرتات Akakçe الأكتر شعبية، 2026-12-26)**، و**Çapa Ev (Pano Desen #16، 2026-12-26)**، و**Pupilla (Eliz Havlu Pike Gül Kurusu، 2027-01-02)** | 6 | 2026-12-10 (اترقّى 2026-12-26). HEX من معنى الاسم وصورة Belle Grace. **أقرب حاجة للكشمير بتاعنا** |
 | أخضر غابة / بترولي (Petrol Yeşili / Sycomore / Forêt) | `#2F5E5E` (للأرضية الغامقة `#2F5249`) | 3 | English Home (Atelier Stitch، الاسم)، وDescamps (Sublime Sycomore الاسم، و**Amazonia Forêt «fond vert»، 2026-12-28**)، وCotton Box (Kerja، بالعين) | 4 | 2026-12-13 (اترقّى 2026-12-28) |
 
 ## موضة
@@ -281,3 +283,16 @@
 | 6 | مُردُم | `#74586A` | شغال | Lunox Mürdüm | 5 |
 - «زهر السمسم» بودرة على بودرة وسداة كابتشينو. و«بواكي» بالخمس ألوان المعتمدة (الدانتيل بلون الكوفرتة، والرصاصي بخيط أنتراسيت). و«توقيع» أوف وايت `#F8F5EF` بخيط كابتشينو غامق `#6B5646`. و«تُلّ الجدّة» بودرة فاتحة `#F2E6E2` بورد ناشف `#C9A9A6` وكابتشينو.
 - **ملاحظة:** اللبني الكاروه (Karaca Luisa Mavi، #7) ممنوع عندنا، فاتسجل ومادخلش الباليتة.
+
+## باليتة 2027-01-02 (كوفرتات)
+**المصدر:** 15 مشاهدة النهارده (Akakçe «En Popüler» كوفرتات، وPupilla، وAlexandre Turpault)، والإجمالي 337. الكود تقريبي، من أسماء الألوان في الصفحات أو بالعين من 7 صور، مش من كتالوج صبغة. **ألوان الكوفرتات نفسها ثابتة (الخمسة المعتمدين)**، والباليتة دي للملاية المطبوعة والبدايل.
+| # | الاسم | HEX تقريبي | القايمة | النهارده | البراندات |
+|---|---|---|---|---|---|
+| 1 | أوف وايت / كريم | `#F5F0E6` | شغال | Daisy، وCuadro، وValentina Ekru | 16 |
+| 2 | بيج رملي | `#CDB79E` | شغال | Glace Bej، وRoyal Bej، وFilipin Bej | 11 |
+| 3 | رمادي حجري | `#B9B6AE` | شغال | Gorgeous، وGlace Gri، وEliz Gri | 6 |
+| 4 | مريمية | `#A9BFA0` | شغال | Belle Bloom (صورة)، وNelly «Yeşil» | 10 |
+| 5 | ورد ناشف | `#C9A9A6` | شغال | Pupilla Eliz «Gül Kurusu» | **5** |
+| 6 | كحلي هادي | `#5E6F8E` | شغال | Relinda (صورة)، وGlace Lacivert | 8 |
+- «خيزران» أوف وايت `#ECE6DB`/`#F8F5EF`، و«شيش» موف `#857680`/`#EDE8EB`، و«عُقدة» كافيه `#A78C74`/`#EFE7DC` (كلهم بالخمس ألوان). البدايل: زهر الفول كريم `#EDE4D3`، وإبرة بيج `#CDB79E`، وحلفا مريمية `#A9BFA0`، وجنكة مسطردة `#D9B45A` ورمادي `#A9ADB0`.
+- **قرار لسه مفتوح:** الكشمير `#D6C2B2` نقرّبه للورد الناشف `#C9A9A6`؟

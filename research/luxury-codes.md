@@ -235,3 +235,12 @@
 - **الخامة بالرقم:** «Satin 110 fils/cm²، 100% coton peigné longues fibres، anti-pilling». ولون واحد غامق (Sycomore بترولي) للطقم كله.
 - **Alexandre Turpault Lourmarin: الدانتيل كرسمة طباعة.** «"Dentelle et Bleuets" en impression digitale sur un lin d'été (140g/m²)»، وضهر «micro motif»، وحرف «passepoil picot». الصورة: شبكة دانتيل رمادي فاتح وزهرة رمادي غامق على أبيض. ده أول «دانتيل» نشوفه عند AT (البحث طلع منتجين بس: Lourmarin ومفرش Lierre).
 - **الدرس لينا:** (1) **الشريط العريض يتحط على خط الثنية** (60 سم من حرف ملاية 260 عندنا، يتأكد على السرير). (2) **فلانش بخياطتين + ركن مشطوف** بدل الدانتيل السايب. (3) **دانتيل مطبوع** على الضهر بيكمّل الدانتيل المطرز في الوش بتكلفة أقل.
+
+## Alexandre Turpault – موسم «Blanc d'Hiver» والإضافات (اتدرس 2027-01-02، يوم الكوفرتات)
+**ليه:** Frette رجّعت Cloudflare (403)، فرجعنا لـ Alexandre Turpault ودورنا على **الجديد من بعد 12-19** بس. المصادر (curl): https://www.alexandre-turpault.com/fr/decoration-textile/couvre-lits.html ، وصفحات Poésie وMerveille، وhttps://www.alexandre-turpault.com/fr/at-nomade-pl-plaid-en-baby-alpaga-nomade.html
+- **موسم الأبيض في يناير:** «Blanc d'Hiver | Jusqu'à -60% sur une sélection jusqu'au 02/02/2027»، و«Ventes Privées» لحد 05/01/2027. **الأساسي بيتخصم أكتر** (Poésie 450 → 180 €، -60%) **والمميز أقل** (Merveille بوشين 450 → 315 €، -30%).
+- **الإضافات جنب زرار الشرا:** «Boîte Cadeau Alexandre Turpault»، و«CARTE MERCI MESANGES»، و«DEPLIANT Hôtel Particulier». **العلبة والكارتة اختيارية وبتتباع لوحدها**، والمنتج نفسه «emballages éco-conçus».
+- **وصف الملمس بكلمة:** «motif subtil… offre un **effet tressé**»، و«produits chics, simples et élégants **dont on ne se lasse pas**».
+- **الخامة الخام والوزن في أول سطر:** «Plaid frangé 100% Baby Alpaga (**225gr/m²**)»، و«**Produit sans teinture, en poils naturels**»، 130×180، 360 €.
+- **المنشأ بالمرحلة:** «Tissage : Pakistan / Ennoblissement : Italie / Confection : Tunisie / Bulgarie».
+- **اللي اتاخد عندنا:** كارتة الطقم فيها الوزن جم/م² و«نسيج وصباغة وخياطة في المحلة»، والعلبة + كارتة الشكر **إضافة بسعر** (تغليف 2027-01-02). وحرف «شيش» بخياطتين (double piqûre من 12-19).

@@ -172,3 +172,10 @@
 - محجوب: cdn-s3.pttavm.com (صور Nazik)، وproductimages.hepsiburada.net. وصورة Dantela Fuşya على cdn.akakce.com/z و/x طلعت 404.
 - **Descamps:** مفيش دانتيل في كتالوج الملايات (https://www.descamps.com/fr/recherche?q=dentelle بترجع 404، 2026-12-31). اتدرس النهارده Sublime Sycomore (مكان الزخرفة). **الجاي في الدور يوم الجوبير:** Frette تاني أو Alexandre Turpault، مش Descamps.
 - **Alexandre Turpault:** البحث https://www.alexandre-turpault.com/fr/catalogsearch/result/?q=dentelle بيفتح في Playwright (منتجين: Lourmarin، ونابة Lierre). اتدرس Lourmarin 2026-12-31. صفحة parure-de-lit-nobel.html طلعت 404.
+
+## روابط الكوفرتات (اتأكدنا 2027-01-02)
+- Akakçe «En Popüler Yatak Örtüsü»: https://www.akakce.com/yatak-ortusu.html (ld+json متشفّر، html.unescape). أول 12: English Home Belle Grace، وYataş Marsel، و**Karaca Nelly Müslin**، وEnglish Home **Belle Bloom**، وMadame Coco Medus، وÇapa Ev Pano، وLinens Velona Kahverengi، و**Bella Maison Daisy**، وÖzdilek Loseta، وBella Maison Paisley، وKaraca Branley (Fırfırlı)، و**Bella Maison Forest** (Jakarlı Pamuk). صور /z/ اتحملت: Belle Bloom، وNelly، وDaisy، وLinens Glace وGorgeous، وMadame Coco Relinda، وSoley Cuadro. وطلعوا 404: Bella Maison Forest، وÖzdilek Morena.
+- Pupilla بيكيه: https://www.pupillacollection.com/pike (جديد: Valentina 7 Parça، وRoyal 6 Parça Oda Kokulu، و**Eliz Havlu Pike**، و**Filipin Kadife Havlu Pike**). الوصف في JSON بيتلخبط بين المنتجات، والأسعار مش متربطة بكل منتج.
+- Alexandre Turpault كوفرتات: https://www.alexandre-turpault.com/fr/decoration-textile/couvre-lits.html **بقى بيفتح بـ curl** (Poésie، وMerveille، وCourtepointe Lin & Soie)، والبلايد: https://www.alexandre-turpault.com/fr/decoration-textile/plaids.html (Nomade).
+- **Frette:** https://www.frette.com/en_US/bed-linens-shop-all رجّعت Cloudflare «Just a moment» (403) في Playwright 2027-01-02. **الجاي في الدور يوم الكوفرتات الجاي:** Descamps (بلايد/كوفرتات) أو Frette لو اتفتحت.
+- محجوب على شبكتنا (2027-01-02): sferra.com، وpeacockalley.com، وscandiahome.com، وfinelinens.com، وlingeparticulier.com.
